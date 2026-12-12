@@ -1,0 +1,427 @@
+{
+  "_note": "Échelles et listes de la saisie du jour. Ce ne sont pas des informations médicales : seulement des mots simples pour décrire sa journée. Textes en français facile (FALC).",
+  "echelles": {
+    "energie": [
+      {
+        "valeur": "0",
+        "emoji": "🪫",
+        "texte": {
+          "fr": "Très faible",
+          "en": "Very low"
+        }
+      },
+      {
+        "valeur": "1",
+        "emoji": "😮‍💨",
+        "texte": {
+          "fr": "Faible",
+          "en": "Low"
+        }
+      },
+      {
+        "valeur": "2",
+        "emoji": "😐",
+        "texte": {
+          "fr": "Moyenne",
+          "en": "Medium"
+        }
+      },
+      {
+        "valeur": "3",
+        "emoji": "🙂",
+        "texte": {
+          "fr": "Bonne",
+          "en": "Good"
+        }
+      },
+      {
+        "valeur": "4",
+        "emoji": "🔋",
+        "texte": {
+          "fr": "Très bonne",
+          "en": "Very good"
+        }
+      }
+    ],
+    "douleur": [
+      {
+        "valeur": "0",
+        "emoji": "😌",
+        "texte": {
+          "fr": "Pas de douleur",
+          "en": "No pain"
+        }
+      },
+      {
+        "valeur": "1",
+        "emoji": "🙂",
+        "texte": {
+          "fr": "Un peu",
+          "en": "A little"
+        }
+      },
+      {
+        "valeur": "2",
+        "emoji": "😕",
+        "texte": {
+          "fr": "Moyenne",
+          "en": "Medium"
+        }
+      },
+      {
+        "valeur": "3",
+        "emoji": "😣",
+        "texte": {
+          "fr": "Forte",
+          "en": "Strong"
+        }
+      },
+      {
+        "valeur": "4",
+        "emoji": "😫",
+        "texte": {
+          "fr": "Très forte",
+          "en": "Very strong"
+        }
+      }
+    ],
+    "fatigue": [
+      {
+        "valeur": "0",
+        "emoji": "😃",
+        "texte": {
+          "fr": "Pas de fatigue",
+          "en": "Not tired"
+        }
+      },
+      {
+        "valeur": "1",
+        "emoji": "🙂",
+        "texte": {
+          "fr": "Un peu",
+          "en": "A little"
+        }
+      },
+      {
+        "valeur": "2",
+        "emoji": "😐",
+        "texte": {
+          "fr": "Moyenne",
+          "en": "Medium"
+        }
+      },
+      {
+        "valeur": "3",
+        "emoji": "😴",
+        "texte": {
+          "fr": "Forte",
+          "en": "Strong"
+        }
+      },
+      {
+        "valeur": "4",
+        "emoji": "🛌",
+        "texte": {
+          "fr": "Très forte",
+          "en": "Very strong"
+        }
+      }
+    ],
+    "humeur": [
+      {
+        "valeur": "0",
+        "emoji": "😢",
+        "texte": {
+          "fr": "Très mal",
+          "en": "Very bad"
+        }
+      },
+      {
+        "valeur": "1",
+        "emoji": "🙁",
+        "texte": {
+          "fr": "Pas bien",
+          "en": "Not good"
+        }
+      },
+      {
+        "valeur": "2",
+        "emoji": "😐",
+        "texte": {
+          "fr": "Moyen",
+          "en": "So-so"
+        }
+      },
+      {
+        "valeur": "3",
+        "emoji": "🙂",
+        "texte": {
+          "fr": "Bien",
+          "en": "Good"
+        }
+      },
+      {
+        "valeur": "4",
+        "emoji": "😄",
+        "texte": {
+          "fr": "Très bien",
+          "en": "Very good"
+        }
+      }
+    ],
+    "sommeil": [
+      {
+        "valeur": "0",
+        "emoji": "😩",
+        "texte": {
+          "fr": "Mauvais",
+          "en": "Bad"
+        }
+      },
+      {
+        "valeur": "1",
+        "emoji": "😐",
+        "texte": {
+          "fr": "Moyen",
+          "en": "Average"
+        }
+      },
+      {
+        "valeur": "2",
+        "emoji": "😴",
+        "texte": {
+          "fr": "Bon",
+          "en": "Good"
+        }
+      }
+    ]
+  },
+  "symptomes": [
+    {
+      "id": "yeux-secs",
+      "emoji": "👁️",
+      "texte": {
+        "fr": "Yeux secs",
+        "en": "Dry eyes"
+      }
+    },
+    {
+      "id": "bouche-seche",
+      "emoji": "👄",
+      "texte": {
+        "fr": "Bouche sèche",
+        "en": "Dry mouth"
+      }
+    },
+    {
+      "id": "articulations",
+      "emoji": "🦴",
+      "texte": {
+        "fr": "Douleurs aux articulations",
+        "en": "Joint pain"
+      }
+    },
+    {
+      "id": "muscles",
+      "emoji": "💪",
+      "texte": {
+        "fr": "Douleurs aux muscles",
+        "en": "Muscle pain"
+      }
+    },
+    {
+      "id": "raideur",
+      "emoji": "🧍",
+      "texte": {
+        "fr": "Raideur le matin",
+        "en": "Morning stiffness"
+      }
+    },
+    {
+      "id": "gonflement",
+      "emoji": "🫳",
+      "texte": {
+        "fr": "Gonflement",
+        "en": "Swelling"
+      }
+    },
+    {
+      "id": "peau",
+      "emoji": "🩹",
+      "texte": {
+        "fr": "Problème de peau",
+        "en": "Skin problem"
+      }
+    },
+    {
+      "id": "tete",
+      "emoji": "🤕",
+      "texte": {
+        "fr": "Mal de tête",
+        "en": "Headache"
+      }
+    },
+    {
+      "id": "brouillard",
+      "emoji": "🌫️",
+      "texte": {
+        "fr": "Brouillard dans la tête",
+        "en": "Brain fog"
+      }
+    },
+    {
+      "id": "fievre",
+      "emoji": "🌡️",
+      "texte": {
+        "fr": "Fièvre",
+        "en": "Fever"
+      }
+    },
+    {
+      "id": "ventre",
+      "emoji": "🫃",
+      "texte": {
+        "fr": "Ventre, digestion",
+        "en": "Stomach, digestion"
+      }
+    },
+    {
+      "id": "souffle",
+      "emoji": "🫁",
+      "texte": {
+        "fr": "Essoufflement",
+        "en": "Shortness of breath"
+      }
+    },
+    {
+      "id": "froid-doigts",
+      "emoji": "🥶",
+      "texte": {
+        "fr": "Doigts froids ou blancs",
+        "en": "Cold or white fingers"
+      }
+    },
+    {
+      "id": "chute-cheveux",
+      "emoji": "💇",
+      "texte": {
+        "fr": "Perte de cheveux",
+        "en": "Hair loss"
+      }
+    }
+  ],
+  "idees": [
+    {
+      "id": "repos",
+      "emoji": "🛋️",
+      "texte": {
+        "fr": "Me reposer",
+        "en": "Resting"
+      }
+    },
+    {
+      "id": "sieste",
+      "emoji": "😴",
+      "texte": {
+        "fr": "Faire une sieste",
+        "en": "Taking a nap"
+      }
+    },
+    {
+      "id": "chaleur",
+      "emoji": "♨️",
+      "texte": {
+        "fr": "La chaleur (bouillotte, bain)",
+        "en": "Warmth (hot water bottle, bath)"
+      }
+    },
+    {
+      "id": "froid",
+      "emoji": "🧊",
+      "texte": {
+        "fr": "Le froid (poche de glace)",
+        "en": "Cold (ice pack)"
+      }
+    },
+    {
+      "id": "eau",
+      "emoji": "💧",
+      "texte": {
+        "fr": "Boire de l'eau",
+        "en": "Drinking water"
+      }
+    },
+    {
+      "id": "respiration",
+      "emoji": "🌬️",
+      "texte": {
+        "fr": "Respirer lentement",
+        "en": "Breathing slowly"
+      }
+    },
+    {
+      "id": "musique",
+      "emoji": "🎵",
+      "texte": {
+        "fr": "Écouter de la musique",
+        "en": "Listening to music"
+      }
+    },
+    {
+      "id": "marche",
+      "emoji": "🚶",
+      "texte": {
+        "fr": "Marcher doucement",
+        "en": "Walking gently"
+      }
+    },
+    {
+      "id": "etirements",
+      "emoji": "🧘",
+      "texte": {
+        "fr": "M'étirer doucement",
+        "en": "Gentle stretching"
+      }
+    },
+    {
+      "id": "proche",
+      "emoji": "🤗",
+      "texte": {
+        "fr": "Parler à un proche",
+        "en": "Talking to someone close"
+      }
+    },
+    {
+      "id": "nature",
+      "emoji": "🌳",
+      "texte": {
+        "fr": "Être dans la nature",
+        "en": "Being in nature"
+      }
+    },
+    {
+      "id": "priere",
+      "emoji": "🕊️",
+      "texte": {
+        "fr": "Prier ou méditer",
+        "en": "Praying or meditating"
+      }
+    },
+    {
+      "id": "lecture",
+      "emoji": "📖",
+      "texte": {
+        "fr": "Lire",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "larmes-artificielles",
+      "emoji": "💦",
+      "texte": {
+        "fr": "Mes gouttes pour les yeux",
+        "en": "My eye drops"
+      }
+    }
+  ]
+}

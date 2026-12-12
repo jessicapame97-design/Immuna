@@ -5,6 +5,31 @@ Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
 ---
 
+## [0.4.0] — 2026-12-12 — Phase 3 : saisie du jour, journal, mode poussée
+
+### Ajouté
+- **Saisie du jour** (`features/saisie/`) : énergie, douleur, fatigue, moral, sommeil, ressentis (14 propositions), « Je suis en poussée » et un mot libre. Tout se fait en touchant des pastilles, toutes les questions sont facultatives. On peut revenir modifier sa saisie.
+- **Noter un jour oublié** : choix d'une date passée depuis le journal (les dates futures sont refusées).
+- **Mon journal** (`features/journal/`) : toutes les journées, de la plus récente à la plus ancienne, rangées par mois, avec modification et suppression (avec confirmation). Bouton « Voir les journées plus anciennes » au-delà de 30.
+- **Ce qui m'aide** (`features/ce-qui-m-aide/`) : 14 idées à cocher et ses propres idées à ajouter. Enregistré tout de suite.
+- **Mode poussée complet** : affiche la liste « Ce qui m'aide » et une **saisie ultra-rapide** (2 questions, « en poussée » coché d'office).
+- **Accueil** : « Aujourd'hui, c'est noté », bouton « Modifier ma saisie » et **Ma semaine** (7 cases, une par jour noté).
+- Fichier de contenus `data/suivi.json` ; composant `choixMultiple` (cases à cocher en pastilles).
+- Base locale version 3 : nouveaux tiroirs `journal` et `perso`.
+
+### Corrigé
+- **Android : l'heure et les icônes du téléphone chevauchaient le haut de l'écran** quand on faisait défiler. Une bande de la couleur du fond reste maintenant fixée sous la barre du téléphone, et les icônes prennent une couleur lisible (foncées sur fond clair, claires sur fond sombre).
+
+### Limites connues
+- Les courbes et statistiques arrivent à la phase 4. La sauvegarde (export / import) arrive à la phase 7 : d'ici là, désinstaller l'application efface le journal.
+
+### Vérifié
+- 0 erreur d'accessibilité (axe-core, WCAG 2.1 AA) sur tous les nouveaux écrans, en clair, sombre, fort contraste, très grand texte, français et anglais.
+- Aucune zone tactile sous 48 px, pas de débordement horizontal à 360 px, aucune erreur dans la console.
+- Enregistrement, reprise des réponses, jour passé, date impossible, suppression, conservation après rechargement.
+
+---
+
 ## [0.3.0] — 2026-12-12 — Application Android
 
 ### Ajouté

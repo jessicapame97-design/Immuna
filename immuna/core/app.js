@@ -37,6 +37,9 @@ import pageUrgences from "../features/urgences/urgences.js";
 import pageTrouverMedecin from "../features/trouver-medecin/trouver-medecin.js";
 import pageMesMedecins from "../features/medecins/medecins.js";
 import pageFormulaireMedecin from "../features/medecins/medecin-formulaire.js";
+import pageSaisie from "../features/saisie/saisie.js";
+import pageJournal from "../features/journal/journal.js";
+import pageCeQuiMaide from "../features/ce-qui-m-aide/ce-qui-m-aide.js";
 
 /* Les 5 onglets de la barre du bas */
 const ONGLETS = [
@@ -78,6 +81,9 @@ function declarerRoutes() {
   definirRoute("/accueil", pageAccueil);
   definirRoute("/mode-poussee", pageModePoussee);
   definirRoute("/suivi", pageSuivi);
+  definirRoute("/suivi/saisie", pageSaisie);          // + /date ou /rapide
+  definirRoute("/suivi/journal", pageJournal);
+  definirRoute("/suivi/ce-qui-m-aide", pageCeQuiMaide);
   definirRoute("/sante", pageSante);
   definirRoute("/ressources", pageRessources);
   definirRoute("/profil", pageProfil);

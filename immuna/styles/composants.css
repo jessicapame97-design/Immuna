@@ -101,7 +101,7 @@ a.menu-element:hover { background: var(--doux); }
 .champ > label, .libelle { display: block; font-weight: 600; margin-bottom: 6px; }
 .aide { display: block; font-size: 0.9rem; color: var(--texte-2); margin-top: 4px; }
 
-select, input[type="time"], input[type="text"], input[type="search"], input[type="tel"], textarea {
+select, input[type="time"], input[type="date"], input[type="text"], input[type="search"], input[type="tel"], textarea {
   width: 100%;
   min-height: 48px;
   padding: 8px 12px;
@@ -122,7 +122,7 @@ fieldset.choix-groupe legend { font-weight: 600; margin-bottom: 6px; padding: 0;
      au clavier (flèches) et par les lecteurs d'écran. */
   position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer;
 }
-.choix span {
+.choix > span {
   display: flex; align-items: center; justify-content: center; gap: 6px;
   min-height: 48px; min-width: 48px; padding: 8px 14px;
   border: 2px solid var(--bord-controle);
@@ -140,6 +140,11 @@ fieldset.choix-groupe legend { font-weight: 600; margin-bottom: 6px; padding: 0;
 /* La coche ✓ rend la sélection visible sans dépendre de la couleur */
 .choix input:checked + span::before { content: "✓"; }
 .choix input:focus-visible + span { outline: 3px solid var(--focus); outline-offset: 3px; }
+.choix .choix-emoji { font-size: 1.2em; }
+/* Échelles (énergie, douleur…) : une pastille par ligne sur petit écran,
+   pour garder des mots entiers et lisibles */
+.echelle .choix-options { flex-direction: column; }
+.echelle .choix > span { justify-content: flex-start; }
 
 /* ---------- Interrupteur oui / non ---------- */
 .ligne-interrupteur {
@@ -217,7 +222,7 @@ fieldset.choix-groupe legend { font-weight: 600; margin-bottom: 6px; padding: 0;
   z-index: 10;
   background: var(--surface);
   border-top: 1px solid var(--bord-controle);
-  padding-bottom: env(safe-area-inset-bottom);
+  padding-bottom: var(--marge-bas);
 }
 .onglets[hidden] { display: none; }
 .onglets ul { list-style: none; margin: 0 auto; padding: 0; display: flex; max-width: 560px; }
@@ -296,3 +301,48 @@ html[data-contraste="fort"] .bouton.danger { color: #000; }
 }
 .dialogue::backdrop { background: rgba(26, 21, 34, 0.6); }
 .dialogue h2 { margin-top: 0; }
+
+/* ---------- Suivi : saisie du jour et journal ---------- */
+.section-saisie { border-top: 1px solid var(--bord); padding-top: 16px; margin-top: 8px; }
+.message-ok {
+  background: var(--doux);
+  border-inline-start: 4px solid var(--principal);
+  border-radius: 12px;
+  padding: 12px 16px;
+  margin: 0 0 16px;
+  font-weight: 600;
+}
+.resume-jour { list-style: none; padding: 0; margin: 0 0 8px; display: flex; flex-wrap: wrap; gap: 6px; }
+.resume-jour li {
+  background: var(--doux);
+  border-radius: 10px;
+  padding: 4px 10px;
+  font-size: 0.95rem;
+}
+.badge-poussee {
+  display: inline-block;
+  border: 2px solid var(--accent);
+  color: var(--accent);
+  border-radius: 10px;
+  padding: 2px 10px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+.mois-titre { text-transform: capitalize; }
+.semaine-points { list-style: none; padding: 0; margin: 8px 0 4px; display: flex; gap: 6px; justify-content: space-between; }
+.semaine-points li { flex: 1; text-align: center; font-size: 0.85rem; color: var(--texte-2); }
+.semaine-points .point {
+  display: flex; align-items: center; justify-content: center;
+  height: 36px; border-radius: 10px; margin-bottom: 4px;
+  border: 2px solid var(--bord-controle); font-weight: 700; color: var(--texte);
+}
+.semaine-points .point.rempli { background: var(--principal); border-color: var(--principal); color: var(--sur-principal); }
+.ligne-ajout { display: flex; gap: 8px; align-items: flex-end; }
+.ligne-ajout .champ { flex: 1; margin-bottom: 0; }
+.ligne-ajout .bouton { width: auto; flex-shrink: 0; }
+.liste-aides { list-style: none; padding: 0; margin: 0; }
+.liste-aides li { display: flex; align-items: center; gap: 10px; min-height: 48px; border-bottom: 1px solid var(--bord); }
+.liste-aides li:last-child { border-bottom: none; }
+.liste-aides .texte-aide { flex: 1; }
+.liste-aides .bouton { width: auto; min-height: 48px; padding: 8px 14px; font-size: 0.95rem; }

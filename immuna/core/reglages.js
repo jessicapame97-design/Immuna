@@ -7,6 +7,7 @@
 
 import { lireTout, ecrire } from "./db.js";
 import { LANGUES, LANGUE_PAR_DEFAUT, chargerLangue } from "./i18n.js";
+import { moduleNatif } from "./natif.js";
 
 /** Langue du téléphone si Immuna la connaît, sinon le français. */
 function langueDuTelephone() {
@@ -67,4 +68,9 @@ async function appliquerReglages() {
     (reglages.theme === "auto" && window.matchMedia("(prefers-color-scheme: dark)").matches);
   const meta = document.querySelector('meta[name="theme-color"]');
   if (meta) meta.content = reglages.contraste === "fort" ? "#000000" : sombre ? "#1A1522" : "#6A3FA0";
+
+  // Application Android : icônes de la barre du haut (heure, batterie)
+  // claires sur fond sombre, foncées sur fond clair, pour rester lisibles.
+  // (Dans Capacitor, « DARK » veut dire « pour un fond sombre ».)
+  moduleNatif("SystemBars")?.setStyle({ style: sombre ? "DARK" : "LIGHT" }).catch(() => {});
 }

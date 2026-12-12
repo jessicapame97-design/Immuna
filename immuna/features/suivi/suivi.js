@@ -1,6 +1,7 @@
 /* =====================================================================
    ONGLET SUIVI (menu des sections)
-   Les sections seront construites aux phases 3 et 4.
+   Phase 3 : saisie du jour, journal, ce qui m'aide, mode poussée.
+   Phase 4 : statistiques et énergie (cuillères).
    ===================================================================== */
 
 import { t } from "../../core/i18n.js";
@@ -16,8 +17,9 @@ export default {
       <h1>${echapper(t("suivi.titre"))}</h1>
       <p>${echapper(t("suivi.intro"))}</p>
       ${menuListe([
-        { emoji: "😊", titre: t("suivi.saisie"), aide: t("suivi.saisieAide"), phase: 3 },
-        { emoji: "📖", titre: t("suivi.journal"), aide: t("suivi.journalAide"), phase: 3 },
+        { emoji: "😊", titre: t("suivi.saisie"), aide: t("suivi.saisieAide"), lien: "/suivi/saisie" },
+        { emoji: "📖", titre: t("suivi.journal"), aide: t("suivi.journalAide"), lien: "/suivi/journal" },
+        { emoji: "🌸", titre: t("aides.titre"), aide: t("aides.menuAide"), lien: "/suivi/ce-qui-m-aide" },
         { emoji: "📈", titre: t("suivi.stats"), aide: t("suivi.statsAide"), phase: 4 },
         { emoji: "🥄", titre: t("suivi.energie"), aide: t("suivi.energieAide"), phase: 4 },
         { emoji: "🌧️", titre: t("poussee.titre"), aide: t("accueil.pousseeAide"), lien: "/mode-poussee" },

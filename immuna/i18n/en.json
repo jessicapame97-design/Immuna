@@ -31,7 +31,8 @@
     "obligatoire": "required",
     "facultatif": "optional",
     "nouvelOnglet": "opens in a new tab",
-    "erreursTitre": "{n} thing(s) to fix:"
+    "erreursTitre": "{n} thing(s) to fix:",
+    "deuxPoints": ": "
   },
   "avertissement": {
     "texte": "Immuna does not replace advice from a health professional.",
@@ -75,11 +76,15 @@
     "messageDuJour": "Message of the day",
     "question": "How do I feel today?",
     "semaine": "My week",
-    "semaineVide": "Your weekly summary will appear here after your first entry.",
+    "semaineVide": "Your week will appear here after your first check-in.",
     "aVenir": "Coming up",
     "aVenirVide": "No appointments or reminders yet.",
     "poussee": "Flare mode",
-    "pousseeAide": "A simple screen for difficult days"
+    "pousseeAide": "A simple screen for difficult days",
+    "semaineNombre": "This week, you checked in on {n} day(s) out of 7. Well done for taking this time for yourself.",
+    "dejaNote": "Today is noted. Thank you!",
+    "modifierSaisie": "Edit today's check-in",
+    "voirJournal": "See my journal"
   },
   "poussee": {
     "titre": "Flare mode",
@@ -89,13 +94,18 @@
     "saisieRapide": "Note how I feel in one tap",
     "ceQuiAide": "What helps me",
     "contacts": "My useful contacts",
-    "aide": "Help right now"
+    "aide": "Help right now",
+    "aucuneAide": "You haven't chosen what helps you yet. You can do it on a day when you feel better.",
+    "choisirAides": "Choose what helps me",
+    "modifierAides": "Edit my list",
+    "noterTitre": "If you feel up to it",
+    "saisieRapideAide": "Only 2 questions"
   },
   "suivi": {
     "titre": "My tracking",
     "intro": "Here you note how you feel and see how things change.",
     "saisie": "Today's entry",
-    "saisieAide": "Energy, pain, mood, sleep…",
+    "saisieAide": "Energy, pain, mood, sleep… in a few taps",
     "journal": "My journal",
     "journalAide": "My days, one by one",
     "stats": "My statistics",
@@ -292,5 +302,72 @@
     "supprimerMessage": "{nom} will be removed from your list. This cannot be undone.",
     "supprime": "{nom} has been deleted.",
     "introuvable": "This contact no longer exists."
+  },
+  "saisie": {
+    "titre": "Daily check-in",
+    "titreRapide": "Note how I feel",
+    "aujourdhui": "Today, ",
+    "intro": "Tap the answers that fit you. Everything is optional: answer only what you want.",
+    "introRapide": "Two questions, that's all. Take your time.",
+    "dejaNote": "You already noted this day. You can change your answers.",
+    "q": {
+      "energie": "My energy",
+      "douleur": "My pain",
+      "fatigue": "My tiredness",
+      "humeur": "My mood",
+      "sommeil": "My sleep last night",
+      "symptomes": "How I feel today",
+      "poussee": "I am having a flare",
+      "note": "A word about my day"
+    },
+    "court": {
+      "energie": "Energy",
+      "douleur": "Pain",
+      "fatigue": "Tiredness",
+      "humeur": "Mood",
+      "sommeil": "Sleep"
+    },
+    "symptomesAide": "Tick what you want. You can tick none.",
+    "pousseeAide": "A flare is a period when the disease becomes more active.",
+    "noteAide": "For example: what you did, what helped or bothered you.",
+    "rienARemplir": "You haven't chosen anything yet. Tap at least one answer, or press \"Cancel\".",
+    "enregistre": "Noted. Thank you for taking this time for yourself.",
+    "dateInvalide": "This date is not possible",
+    "prive": "Your answers stay on your phone. Nothing is sent."
+  },
+  "journal": {
+    "titre": "My journal",
+    "aujourdhui": "today",
+    "noterAujourdhui": "Note today",
+    "modifierAujourdhui": "Edit today",
+    "autreJour": "I forgot a day: note it",
+    "choisirDate": "Which day?",
+    "ouvrirJour": "Note this day",
+    "erreurDate": "Choose a date that is not in the future.",
+    "nombre": "{n} day(s) noted",
+    "enPoussee": "Flare",
+    "symptomes": "Felt",
+    "voirPlus": "See older days",
+    "vide": "Your journal is empty for now. Your first check-in will appear here.",
+    "supprimerTitre": "Delete this day?",
+    "supprimerMessage": "The check-in of {date} will be erased from your phone. You won't be able to get it back.",
+    "supprime": "Check-in of {date} deleted."
+  },
+  "aides": {
+    "titre": "What helps me",
+    "menuAide": "My list for difficult days",
+    "intro": "Choose the little things that make you feel better. They will show in Flare mode, to remind you when things are hard.",
+    "idees": "Ideas",
+    "ideesAide": "Tick what helps you. It is saved right away.",
+    "mesIdees": "My own ideas",
+    "aucuneIdee": "You haven't added your own idea yet.",
+    "ajouterLibelle": "Add an idea",
+    "ajouterAide": "For example: call my sister, watch my favourite film.",
+    "ajouter": "Add",
+    "retirer": "Remove",
+    "enregistre": "Saved.",
+    "ajoutee": "\"{texte}\" added.",
+    "retiree": "\"{texte}\" removed.",
+    "voirPoussee": "See Flare mode"
   }
 }

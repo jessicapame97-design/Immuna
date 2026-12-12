@@ -31,7 +31,8 @@
     "obligatoire": "obligatoire",
     "facultatif": "facultatif",
     "nouvelOnglet": "s'ouvre dans un nouvel onglet",
-    "erreursTitre": "Il y a {n} chose(s) à corriger :"
+    "erreursTitre": "Il y a {n} chose(s) à corriger :",
+    "deuxPoints": " : "
   },
   "avertissement": {
     "texte": "Immuna ne remplace pas l'avis d'un professionnel de santé.",
@@ -75,11 +76,15 @@
     "messageDuJour": "Message du jour",
     "question": "Comment je me sens aujourd'hui ?",
     "semaine": "Ma semaine",
-    "semaineVide": "Ton résumé de la semaine apparaîtra ici après ta première saisie.",
+    "semaineVide": "Ta semaine apparaîtra ici après ta première saisie.",
     "aVenir": "À venir",
     "aVenirVide": "Aucun rendez-vous ni rappel pour le moment.",
     "poussee": "Mode poussée",
-    "pousseeAide": "Un écran simple pour les jours difficiles"
+    "pousseeAide": "Un écran simple pour les jours difficiles",
+    "semaineNombre": "Cette semaine, tu as noté {n} jour(s) sur 7. Bravo pour ce moment pris pour toi.",
+    "dejaNote": "Aujourd'hui, c'est noté. Merci !",
+    "modifierSaisie": "Modifier ma saisie d'aujourd'hui",
+    "voirJournal": "Voir mon journal"
   },
   "poussee": {
     "titre": "Mode poussée",
@@ -89,13 +94,18 @@
     "saisieRapide": "Noter mon état en un geste",
     "ceQuiAide": "Ce qui m'aide",
     "contacts": "Mes contacts utiles",
-    "aide": "De l'aide tout de suite"
+    "aide": "De l'aide tout de suite",
+    "aucuneAide": "Tu n'as pas encore choisi ce qui t'aide. Tu peux le faire un jour où tu te sens mieux.",
+    "choisirAides": "Choisir ce qui m'aide",
+    "modifierAides": "Modifier ma liste",
+    "noterTitre": "Si tu en as la force",
+    "saisieRapideAide": "Seulement 2 questions"
   },
   "suivi": {
     "titre": "Mon suivi",
     "intro": "Ici, tu notes comment tu te sens et tu vois ton évolution.",
     "saisie": "Saisie du jour",
-    "saisieAide": "Énergie, douleur, humeur, sommeil…",
+    "saisieAide": "Énergie, douleur, humeur, sommeil… en quelques touches",
     "journal": "Mon journal",
     "journalAide": "Mes journées, une par une",
     "stats": "Mes statistiques",
@@ -292,5 +302,72 @@
     "supprimerMessage": "{nom} sera retiré de ta liste. Tu ne pourras pas annuler.",
     "supprime": "{nom} a été supprimé.",
     "introuvable": "Ce contact n'existe plus."
+  },
+  "saisie": {
+    "titre": "Saisie du jour",
+    "titreRapide": "Noter mon état",
+    "aujourdhui": "Aujourd'hui, ",
+    "intro": "Touche les réponses qui te correspondent. Tout est facultatif : réponds seulement à ce que tu veux.",
+    "introRapide": "Deux questions, c'est tout. Prends ton temps.",
+    "dejaNote": "Tu as déjà noté ce jour. Tu peux changer tes réponses.",
+    "q": {
+      "energie": "Mon énergie",
+      "douleur": "Ma douleur",
+      "fatigue": "Ma fatigue",
+      "humeur": "Mon moral",
+      "sommeil": "Mon sommeil cette nuit",
+      "symptomes": "Ce que je ressens aujourd'hui",
+      "poussee": "Je suis en poussée",
+      "note": "Un mot sur ma journée"
+    },
+    "court": {
+      "energie": "Énergie",
+      "douleur": "Douleur",
+      "fatigue": "Fatigue",
+      "humeur": "Moral",
+      "sommeil": "Sommeil"
+    },
+    "symptomesAide": "Coche ce que tu veux. Tu peux n'en cocher aucun.",
+    "pousseeAide": "Une poussée, c'est une période où la maladie se réveille.",
+    "noteAide": "Par exemple : ce que tu as fait, ce qui a aidé ou gêné.",
+    "rienARemplir": "Tu n'as encore rien choisi. Touche au moins une réponse, ou appuie sur « Annuler ».",
+    "enregistre": "C'est noté. Merci d'avoir pris ce moment pour toi.",
+    "dateInvalide": "Cette date n'est pas possible",
+    "prive": "Tes réponses restent sur ton téléphone. Rien n'est envoyé."
+  },
+  "journal": {
+    "titre": "Mon journal",
+    "aujourdhui": "aujourd'hui",
+    "noterAujourdhui": "Noter ma journée d'aujourd'hui",
+    "modifierAujourdhui": "Modifier ma journée d'aujourd'hui",
+    "autreJour": "J'ai oublié un jour : le noter",
+    "choisirDate": "Quel jour ?",
+    "ouvrirJour": "Noter ce jour",
+    "erreurDate": "Choisis une date qui n'est pas dans le futur.",
+    "nombre": "{n} journée(s) notée(s)",
+    "enPoussee": "En poussée",
+    "symptomes": "Ressenti",
+    "voirPlus": "Voir les journées plus anciennes",
+    "vide": "Ton journal est vide pour l'instant. Ta première saisie apparaîtra ici.",
+    "supprimerTitre": "Supprimer cette journée ?",
+    "supprimerMessage": "La saisie du {date} sera effacée de ton téléphone. Tu ne pourras pas la récupérer.",
+    "supprime": "Saisie du {date} supprimée."
+  },
+  "aides": {
+    "titre": "Ce qui m'aide",
+    "menuAide": "Ma liste pour les jours difficiles",
+    "intro": "Choisis les petites choses qui te font du bien. Elles s'afficheront dans le Mode poussée, pour t'en souvenir quand c'est dur.",
+    "idees": "Des idées",
+    "ideesAide": "Coche ce qui t'aide. C'est enregistré tout de suite.",
+    "mesIdees": "Mes idées à moi",
+    "aucuneIdee": "Tu n'as pas encore ajouté d'idée à toi.",
+    "ajouterLibelle": "Ajouter une idée",
+    "ajouterAide": "Par exemple : appeler ma sœur, regarder mon film préféré.",
+    "ajouter": "Ajouter",
+    "retirer": "Retirer",
+    "enregistre": "Enregistré.",
+    "ajoutee": "« {texte} » ajouté.",
+    "retiree": "« {texte} » retiré.",
+    "voirPoussee": "Voir le Mode poussée"
   }
 }

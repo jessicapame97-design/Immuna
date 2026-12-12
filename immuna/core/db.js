@@ -17,11 +17,12 @@
    ===================================================================== */
 
 const NOM_BASE = "immuna";
-const VERSION = 2;
+const VERSION = 3;
 /* Historique des tiroirs :
    version 1 : reglages
-   version 2 : soignants (mes médecins et soignants) */
-const RAYONS = ["reglages", "soignants"];
+   version 2 : soignants (mes médecins et soignants)
+   version 3 : journal (une saisie par jour) et perso (« ce qui m'aide ») */
+const RAYONS = ["reglages", "soignants", "journal", "perso"];
 
 let promesseBase = null;
 /* Si IndexedDB est indisponible (navigation privée sur certains

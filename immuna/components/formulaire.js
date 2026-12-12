@@ -15,7 +15,8 @@ import { t } from "../core/i18n.js";
  * @param {object} o
  * @param {string} o.nom      nom du groupe (ex. "taille")
  * @param {string} o.legende  question affichée
- * @param {Array<{valeur:string, texte:string}>} o.options
+ * @param {Array<{valeur:string, texte:string, emoji?:string}>} o.options
+ *        (emoji : petit dessin décoratif, ignoré par les lecteurs d'écran)
  * @param {string} o.valeur   valeur actuellement choisie
  * @param {string} [o.aide]   texte d'aide facultatif
  */
@@ -29,10 +30,37 @@ export function choixUnique({ nom, legende, options, valeur, aide = "" }) {
           <label class="choix">
             <input type="radio" name="${nom}" id="${nom}-${o.valeur}" value="${echapper(o.valeur)}"
               ${o.valeur === valeur ? "checked" : ""} ${o.lang ? `lang="${o.lang}"` : ""}>
-            <span ${o.lang ? `lang="${o.lang}"` : ""}>${echapper(o.texte)}</span>
+            <span ${o.lang ? `lang="${o.lang}"` : ""}>${o.emoji ? `<span class="choix-emoji" aria-hidden="true">${o.emoji}</span>` : ""}${echapper(o.texte)}</span>
           </label>`).join("")}
       </div>
       ${aide ? `<span class="aide" id="${idAide}">${echapper(aide)}</span>` : ""}
+    </fieldset>`;
+}
+
+/**
+ * Choix multiple sous forme de pastilles (cases à cocher).
+ * Au clavier : Tab pour passer d'une case à l'autre, Espace pour cocher.
+ * @param {object} o
+ * @param {string} o.nom
+ * @param {string} o.legende
+ * @param {Array<{valeur:string, texte:string, emoji?:string}>} o.options
+ * @param {string[]} o.valeurs  valeurs cochées
+ * @param {string} [o.aide]
+ */
+export function choixMultiple({ nom, legende, options, valeurs = [], aide = "" }) {
+  const idAide = aide ? `aide-${nom}` : "";
+  return `
+    <fieldset class="choix-groupe" ${idAide ? `aria-describedby="${idAide}"` : ""}>
+      <legend>${echapper(legende)}</legend>
+      ${aide ? `<span class="aide" id="${idAide}" style="margin:0 0 8px">${echapper(aide)}</span>` : ""}
+      <div class="choix-options">
+        ${options.map((o) => `
+          <label class="choix">
+            <input type="checkbox" name="${nom}" id="${nom}-${o.valeur}" value="${echapper(o.valeur)}"
+              ${valeurs.includes(o.valeur) ? "checked" : ""}>
+            <span>${o.emoji ? `<span class="choix-emoji" aria-hidden="true">${o.emoji}</span>` : ""}${echapper(o.texte)}</span>
+          </label>`).join("")}
+      </div>
     </fieldset>`;
 }
 

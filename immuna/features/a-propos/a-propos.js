@@ -8,7 +8,7 @@ import { echapper } from "../../core/dom.js";
 import { enteteEcran, avertissementMedical } from "../../components/elements.js";
 import { logo } from "../../components/logo.js";
 
-export const VERSION_APPLI = "0.3.0";
+export const VERSION_APPLI = "0.4.0";
 
 export default {
   onglet: "profil",

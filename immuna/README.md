@@ -37,6 +37,7 @@ immuna/
 │   ├── territoires.json    ← territoires (Hexagone et Outre-mer)
 │   ├── urgences.json       ← numéros d'urgence et d'aide
 │   ├── medecins.json       ← « Trouver un médecin » : liens, spécialités, hôpitaux
+│   ├── suivi.json          ← saisie du jour : échelles, symptômes, idées « Ce qui m'aide »
 │   └── messages-du-jour.json
 │
 ├── i18n/                   ← 🌍 LES TEXTES DE L'INTERFACE
@@ -60,6 +61,7 @@ immuna/
     ├── accueil/  suivi/  sante/  ressources/  profil/
     ├── premier-lancement/  parametres/  mode-poussee/  rappels/
     ├── urgences/  trouver-medecin/  medecins/
+    ├── saisie/  journal/  ce-qui-m-aide/
     └── confidentialite/  a-propos/  introuvable/
 ```
 
@@ -122,6 +124,12 @@ Ouvre `data/messages-du-jour.json` et ajoute une ligne dans la liste :
 Ouvre `data/urgences.json`. Chaque numéro a : `numero`, `nom`, `quand` (quand appeler), `important` (affiché en grand) et `gratuit`.
 ⚠️ **Vérifie chaque numéro et chaque texte auprès d'une source officielle** (service-public.fr, sante.gouv.fr) avant la mise en ligne publique, puis passe `"verifie"` à `true`.
 
+### Modifier la saisie du jour (symptômes, idées « Ce qui m'aide »)
+Ouvre `data/suivi.json`.
+- `symptomes` : la liste des ressentis proposés. Chaque élément a un `id` (sans espace ni accent, **à ne jamais changer** une fois l'appli utilisée), un `emoji` et un `texte` en `fr` et `en`.
+- `idees` : les idées proposées dans « Ce qui m'aide », même forme.
+- `echelles` : les réponses possibles (énergie, douleur…). Ne change que les `texte` et les `emoji`, pas les `valeur`.
+
 ### Compléter les hôpitaux d'un territoire
 Ouvre `data/medecins.json`, partie `"hopitaux"`. Remplis `telephone` et `site` avec des coordonnées **vérifiées** :
 ```json
@@ -161,7 +169,7 @@ Toutes les couleurs sont dans `styles/themes.css`. ⚠️ Vérifie le contraste 
 
 - Toutes les données sont stockées **sur l'appareil** (IndexedDB, une petite base de données du navigateur).
 - **Aucune** donnée n'est envoyée sur un serveur. Aucun outil de statistiques ni de publicité.
-- Les contacts de « Mes médecins » sont rangés dans le même stockage local, jamais envoyés.
+- Les contacts de « Mes médecins », les saisies du journal et la liste « Ce qui m'aide » sont rangés dans le même stockage local, jamais envoyés.
 - La personne pourra exporter, importer et effacer ses données (phase 7).
 
 ## ♿ Accessibilité — ce qui est déjà en place
@@ -177,7 +185,8 @@ Toutes les couleurs sont dans `styles/themes.css`. ⚠️ Vérifie le contraste 
 - Fenêtre de confirmation accessible (le focus y reste, Échap pour annuler, retour du focus au bouton d'origine).
 - Boutons d'appel : le numéro reste toujours écrit en clair.
 - Interrupteurs et choix accessibles (rôles et états lus par TalkBack et VoiceOver).
-- Contrôle automatique avec **axe-core** : 0 erreur sur tous les écrans (phase 1).
+- Saisie du jour presque sans écrire : des pastilles à toucher, toutes les questions facultatives.
+- Contrôle automatique avec **axe-core** : 0 erreur sur tous les écrans (vérifié à chaque phase).
 
 ## 📜 Licence et crédits
 

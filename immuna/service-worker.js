@@ -13,7 +13,7 @@
    disponible hors connexion dès la première visite.
    ===================================================================== */
 
-const VERSION = "immuna-v3";
+const VERSION = "immuna-v4";
 
 const FICHIERS = [
   "./",
@@ -48,6 +48,11 @@ const FICHIERS = [
   "./features/medecins/medecin-formulaire.js",
   "./features/medecins/medecins.js",
   "./features/medecins/stockage-medecins.js",
+  "./features/saisie/saisie.js",
+  "./features/journal/journal.js",
+  "./features/journal/stockage-journal.js",
+  "./features/ce-qui-m-aide/ce-qui-m-aide.js",
+  "./features/ce-qui-m-aide/stockage-aides.js",
   "./features/mode-poussee/mode-poussee.js",
   "./features/parametres/blocs.js",
   "./features/parametres/parametres.js",
@@ -65,6 +70,7 @@ const FICHIERS = [
   "./i18n/en.json",
   "./data/territoires.json",
   "./data/urgences.json",
+  "./data/suivi.json",
   "./data/medecins.json",
   "./data/messages-du-jour.json",
   // Images
