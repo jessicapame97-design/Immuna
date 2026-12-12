@@ -62,7 +62,7 @@ export default {
 
       <section aria-labelledby="titre-securite">
         <h2 id="titre-securite">${echapper(t("parametres.securite"))}</h2>
-        ${menuListe([{ emoji: "🔐", titre: t("parametres.pin"), aide: t("parametres.pinAide"), phase: 7 }])}
+        ${menuListe([{ emoji: "🔐", titre: t("parametres.pin"), aide: t("parametres.pinAide"), lien: "/profil/pin" }])}
       </section>
 
       <button type="button" class="bouton secondaire" id="bouton-revoir">

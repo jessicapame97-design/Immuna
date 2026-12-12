@@ -423,5 +423,124 @@
         "en": "My eye drops"
       }
     }
+  ],
+  "activites": [
+    {
+      "id": "toilette",
+      "emoji": "🚿",
+      "texte": {
+        "fr": "Me laver",
+        "en": "Washing"
+      },
+      "cout": 1
+    },
+    {
+      "id": "habiller",
+      "emoji": "👕",
+      "texte": {
+        "fr": "M'habiller",
+        "en": "Getting dressed"
+      },
+      "cout": 1
+    },
+    {
+      "id": "repas",
+      "emoji": "🍳",
+      "texte": {
+        "fr": "Préparer un repas",
+        "en": "Cooking a meal"
+      },
+      "cout": 2
+    },
+    {
+      "id": "menage",
+      "emoji": "🧹",
+      "texte": {
+        "fr": "Faire le ménage",
+        "en": "Housework"
+      },
+      "cout": 3
+    },
+    {
+      "id": "courses",
+      "emoji": "🛒",
+      "texte": {
+        "fr": "Faire les courses",
+        "en": "Grocery shopping"
+      },
+      "cout": 3
+    },
+    {
+      "id": "trajet",
+      "emoji": "🚌",
+      "texte": {
+        "fr": "Un trajet (bus, voiture)",
+        "en": "A journey (bus, car)"
+      },
+      "cout": 2
+    },
+    {
+      "id": "travail",
+      "emoji": "💼",
+      "texte": {
+        "fr": "Travailler (une demi-journée)",
+        "en": "Working (half a day)"
+      },
+      "cout": 4
+    },
+    {
+      "id": "enfants",
+      "emoji": "🧒",
+      "texte": {
+        "fr": "M'occuper des enfants",
+        "en": "Looking after children"
+      },
+      "cout": 3
+    },
+    {
+      "id": "rdv",
+      "emoji": "🩺",
+      "texte": {
+        "fr": "Un rendez-vous médical",
+        "en": "A medical appointment"
+      },
+      "cout": 3
+    },
+    {
+      "id": "sortie",
+      "emoji": "🎉",
+      "texte": {
+        "fr": "Voir des amis, sortir",
+        "en": "Seeing friends, going out"
+      },
+      "cout": 3
+    },
+    {
+      "id": "sport",
+      "emoji": "🧘",
+      "texte": {
+        "fr": "Activité physique douce",
+        "en": "Gentle exercise"
+      },
+      "cout": 2
+    },
+    {
+      "id": "demarches",
+      "emoji": "📄",
+      "texte": {
+        "fr": "Papiers, démarches",
+        "en": "Paperwork"
+      },
+      "cout": 2
+    },
+    {
+      "id": "ecran",
+      "emoji": "📱",
+      "texte": {
+        "fr": "Écrans, téléphone",
+        "en": "Screens, phone"
+      },
+      "cout": 1
+    }
   ]
 }

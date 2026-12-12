@@ -17,12 +17,15 @@
    ===================================================================== */
 
 const NOM_BASE = "immuna";
-const VERSION = 3;
+const VERSION = 4;
 /* Historique des tiroirs :
    version 1 : reglages
    version 2 : soignants (mes médecins et soignants)
-   version 3 : journal (une saisie par jour) et perso (« ce qui m'aide ») */
-const RAYONS = ["reglages", "soignants", "journal", "perso"];
+   version 3 : journal (une saisie par jour) et perso (« ce qui m'aide »,
+               mes maladies, ma carte…)
+   version 4 : energie (cuillères), traitements, prises (traitements pris),
+               rendezvous, questions */
+export const RAYONS = ["reglages", "soignants", "journal", "perso", "energie", "traitements", "prises", "rendezvous", "questions"];
 
 let promesseBase = null;
 /* Si IndexedDB est indisponible (navigation privée sur certains
@@ -120,4 +123,34 @@ export async function toutEffacer() {
 export async function stockageDurable() {
   await ouvrirBase();
   return memoireSecours === null;
+}
+
+/* ---------------------------------------------------------------------
+   SAUVEGARDE ET RESTAURATION (Profil › Mes données)
+   --------------------------------------------------------------------- */
+
+/** Toutes les données, rayon par rayon : { reglages: {...}, journal: {...}, … } */
+export async function exporterTout() {
+  const resultat = {};
+  for (const rayon of RAYONS) resultat[rayon] = await lireTout(rayon);
+  return resultat;
+}
+
+/** Remplace TOUTES les données par celles d'une sauvegarde */
+export async function remplacerTout(donnees) {
+  const base = await ouvrirBase();
+  if (!base) {
+    RAYONS.forEach((r) => { memoireSecours[r].clear(); Object.entries(donnees[r] ?? {}).forEach(([c, v]) => memoireSecours[r].set(c, v)); });
+    return;
+  }
+  await new Promise((resoudre, rejeter) => {
+    const transaction = base.transaction(RAYONS, "readwrite");
+    RAYONS.forEach((r) => {
+      const magasin = transaction.objectStore(r);
+      magasin.clear();
+      Object.entries(donnees[r] ?? {}).forEach(([cle, valeur]) => magasin.put(valeur, cle));
+    });
+    transaction.oncomplete = () => resoudre();
+    transaction.onerror = () => rejeter(transaction.error);
+  });
 }

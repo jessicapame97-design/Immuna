@@ -1,0 +1,532 @@
+{
+ "_lisezMoi": "Fiches d'information. TOUS les textes sont À FAIRE VALIDER PAR UN PROFESSIONNEL DE SANTÉ (et, pour les démarches, par un travailleur social) avant la mise en ligne publique. 'public' : 'moi' (fiches pratiques) ou 'entourage'.",
+ "valide": false,
+ "fiches": [
+  {
+   "id": "fatigue",
+   "emoji": "🔋",
+   "public": "moi",
+   "titre": {
+    "fr": "La fatigue chronique",
+    "en": "Chronic fatigue"
+   },
+   "resume": {
+    "fr": "Une fatigue qui ne part pas avec le repos. Elle est réelle, même si elle ne se voit pas.",
+    "en": "A tiredness that doesn't go away with rest. It is real, even if it can't be seen."
+   },
+   "sections": [
+    {
+     "titre": {
+      "fr": "Ce que c'est",
+      "en": "What it is"
+     },
+     "points": {
+      "fr": [
+       "Beaucoup de maladies auto-immunes donnent une grande fatigue.",
+       "Ce n'est pas de la paresse, ni « dans la tête ».",
+       "Elle peut changer d'un jour à l'autre."
+      ],
+      "en": [
+       "Many autoimmune diseases cause severe tiredness.",
+       "It is not laziness, nor \"all in your head\".",
+       "It can change from one day to the next."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Des idées pour l'organiser",
+      "en": "Ideas to manage it"
+     },
+     "points": {
+      "fr": [
+       "Noter sa fatigue chaque jour dans Immuna, pour voir les moments difficiles.",
+       "Utiliser les « cuillères » pour répartir son énergie.",
+       "Prévoir des pauses avant l'épuisement.",
+       "En parler à son médecin : d'autres causes peuvent exister."
+      ],
+      "en": [
+       "Note your tiredness each day in Immuna, to see difficult times.",
+       "Use \"spoons\" to spread your energy.",
+       "Plan breaks before you're exhausted.",
+       "Talk to your doctor: there can be other causes."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "invisible",
+   "emoji": "🫥",
+   "public": "moi",
+   "titre": {
+    "fr": "Vivre avec une maladie invisible",
+    "en": "Living with an invisible illness"
+   },
+   "resume": {
+    "fr": "Les autres ne voient pas toujours ta maladie. Quelques idées pour en parler.",
+    "en": "Others can't always see your illness. A few ideas to talk about it."
+   },
+   "sections": [
+    {
+     "titre": {
+      "fr": "Pourquoi c'est difficile",
+      "en": "Why it is hard"
+     },
+     "points": {
+      "fr": [
+       "On peut avoir l'air en forme et souffrir beaucoup.",
+       "Les remarques comme « tu as bonne mine » peuvent blesser.",
+       "Tu n'as pas à tout expliquer à tout le monde."
+      ],
+      "en": [
+       "You can look well and suffer a lot.",
+       "Comments like \"you look well\" can hurt.",
+       "You don't have to explain everything to everyone."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Des idées",
+      "en": "Ideas"
+     },
+     "points": {
+      "fr": [
+       "Préparer une phrase courte : « J'ai une maladie qui me fatigue beaucoup. »",
+       "Montrer ta carte maladie invisible (Profil).",
+       "Partager la fiche « Pour l'entourage » avec tes proches."
+      ],
+      "en": [
+       "Prepare a short sentence: \"I have an illness that makes me very tired.\"",
+       "Show your invisible illness card (Profile).",
+       "Share the \"For family and friends\" page with your loved ones."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "ald",
+   "emoji": "🧾",
+   "public": "moi",
+   "titre": {
+    "fr": "L'ALD : la prise en charge à 100 %",
+    "en": "Long-term illness (ALD): 100% coverage"
+   },
+   "resume": {
+    "fr": "Pour certaines maladies longues, l'Assurance maladie peut rembourser à 100 % les soins liés à la maladie.",
+    "en": "For some long-term illnesses, French health insurance can cover 100% of the care related to the illness."
+   },
+   "sections": [
+    {
+     "titre": {
+      "fr": "Comment ça marche",
+      "en": "How it works"
+     },
+     "points": {
+      "fr": [
+       "ALD veut dire « affection de longue durée ».",
+       "C'est ton médecin traitant qui fait la demande, avec un « protocole de soins ».",
+       "L'Assurance maladie donne sa réponse. Les soins liés à la maladie sont alors pris en charge à 100 % (sur la base du tarif de la Sécurité sociale)."
+      ],
+      "en": [
+       "ALD means \"long-term condition\".",
+       "Your GP makes the request, with a \"care protocol\".",
+       "Health insurance gives its answer. Care related to the illness is then covered at 100% (based on the Social Security rate)."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Pour en savoir plus",
+      "en": "To learn more"
+     },
+     "points": {
+      "fr": [
+       "Parle-en à ton médecin traitant.",
+       "Site officiel : ameli.fr, rubrique « Affection de longue durée »."
+      ],
+      "en": [
+       "Talk to your GP.",
+       "Official website: ameli.fr, \"Affection de longue durée\" section."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "mdph",
+   "emoji": "🏛️",
+   "public": "moi",
+   "titre": {
+    "fr": "MDPH, RQTH, AAH : les aides",
+    "en": "MDPH, RQTH, AAH: support"
+   },
+   "resume": {
+    "fr": "Si la maladie gêne ta vie de tous les jours ou ton travail, des aides existent.",
+    "en": "If the illness affects your daily life or your work, support exists."
+   },
+   "sections": [
+    {
+     "titre": {
+      "fr": "Les mots à connaître",
+      "en": "Words to know"
+     },
+     "points": {
+      "fr": [
+       "MDPH : Maison départementale des personnes handicapées. Il y en a une dans chaque département, y compris en Outre-mer.",
+       "RQTH : reconnaissance de la qualité de travailleur handicapé. Elle aide à aménager ton travail.",
+       "AAH : allocation aux adultes handicapés, sous conditions."
+      ],
+      "en": [
+       "MDPH: departmental centre for disabled people. There is one in each department, including overseas.",
+       "RQTH: recognition as a disabled worker. It helps adapt your job.",
+       "AAH: allowance for disabled adults, under conditions."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Comment faire",
+      "en": "How to apply"
+     },
+     "points": {
+      "fr": [
+       "Remplir le formulaire de demande MDPH et le certificat médical (rempli par ton médecin).",
+       "Une assistante sociale peut t'aider gratuitement (mairie, hôpital, Assurance maladie).",
+       "Site officiel : monparcourshandicap.gouv.fr"
+      ],
+      "en": [
+       "Fill in the MDPH application form and the medical certificate (filled in by your doctor).",
+       "A social worker can help you for free (town hall, hospital, health insurance).",
+       "Official website: monparcourshandicap.gouv.fr"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "travail",
+   "emoji": "💼",
+   "public": "moi",
+   "titre": {
+    "fr": "Travailler avec une maladie chronique",
+    "en": "Working with a chronic illness"
+   },
+   "resume": {
+    "fr": "Des solutions existent pour continuer à travailler dans de bonnes conditions.",
+    "en": "Solutions exist to keep working in good conditions."
+   },
+   "sections": [
+    {
+     "titre": {
+      "fr": "Tes droits",
+      "en": "Your rights"
+     },
+     "points": {
+      "fr": [
+       "Tu n'as pas l'obligation de dire ton diagnostic à ton employeur.",
+       "Le médecin du travail est tenu au secret médical. Tu peux lui demander un rendez-vous.",
+       "Il peut proposer un aménagement de poste ou d'horaires."
+      ],
+      "en": [
+       "You don't have to tell your employer your diagnosis.",
+       "The occupational doctor is bound by medical confidentiality. You can ask them for an appointment.",
+       "They can suggest adapting your job or hours."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "D'autres pistes",
+      "en": "Other options"
+     },
+     "points": {
+      "fr": [
+       "Le temps partiel thérapeutique, avec l'accord de ton médecin.",
+       "La RQTH (voir la fiche « MDPH, RQTH, AAH »).",
+       "Des associations de patients peuvent te conseiller."
+      ],
+      "en": [
+       "Therapeutic part-time work, with your doctor's agreement.",
+       "RQTH (see the \"MDPH, RQTH, AAH\" page).",
+       "Patient associations can advise you."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "rendez-vous",
+   "emoji": "🩺",
+   "public": "moi",
+   "titre": {
+    "fr": "Préparer un rendez-vous médical",
+    "en": "Preparing a medical appointment"
+   },
+   "resume": {
+    "fr": "Quelques minutes de préparation pour profiter au mieux du rendez-vous.",
+    "en": "A few minutes of preparation to make the most of the appointment."
+   },
+   "sections": [
+    {
+     "titre": {
+      "fr": "Avant",
+      "en": "Before"
+     },
+     "points": {
+      "fr": [
+       "Noter tes questions dans Immuna (Santé › Questions à poser).",
+       "Créer le résumé PDF de tes dernières semaines.",
+       "Préparer tes ordonnances, analyses et ta carte Vitale."
+      ],
+      "en": [
+       "Write your questions in Immuna (Health › Questions to ask).",
+       "Create the PDF summary of your last weeks.",
+       "Prepare your prescriptions, test results and health card."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Pendant et après",
+      "en": "During and after"
+     },
+     "points": {
+      "fr": [
+       "Tu peux venir avec un proche.",
+       "Tu peux demander de répéter ou d'écrire une explication.",
+       "Après, note ce qui a été dit dans les notes du rendez-vous."
+      ],
+      "en": [
+       "You can come with someone close.",
+       "You can ask for something to be repeated or written down.",
+       "Afterwards, note what was said in the appointment notes."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "chaleur",
+   "emoji": "☀️",
+   "public": "moi",
+   "titre": {
+    "fr": "Chaleur, soleil et maladie",
+    "en": "Heat, sun and illness"
+   },
+   "resume": {
+    "fr": "En Outre-mer comme dans l'Hexagone l'été, la chaleur et le soleil peuvent compter. Parles-en avec ton médecin.",
+    "en": "Overseas, and in mainland France in summer, heat and sun can matter. Talk about it with your doctor."
+   },
+   "sections": [
+    {
+     "titre": {
+      "fr": "Ce qu'on sait",
+      "en": "What we know"
+     },
+     "points": {
+      "fr": [
+       "Pour certaines maladies (par exemple le lupus), le soleil peut réveiller la maladie.",
+       "La chaleur peut augmenter la fatigue chez certaines personnes.",
+       "La sécheresse de la bouche et des yeux peut être plus gênante avec la climatisation."
+      ],
+      "en": [
+       "For some diseases (for example lupus), sunlight can trigger the disease.",
+       "Heat can increase tiredness for some people.",
+       "Dry mouth and eyes can be more bothersome with air conditioning."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "À demander à ton médecin",
+      "en": "To ask your doctor"
+     },
+     "points": {
+      "fr": [
+       "Quelle protection contre le soleil est adaptée pour moi ?",
+       "Mon traitement rend-il ma peau plus sensible au soleil ?",
+       "Que faire pendant une forte chaleur ?"
+      ],
+      "en": [
+       "Which sun protection is right for me?",
+       "Does my treatment make my skin more sensitive to the sun?",
+       "What should I do during a heatwave?"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "voyage",
+   "emoji": "🧳",
+   "public": "moi",
+   "titre": {
+    "fr": "Voyager avec une maladie chronique",
+    "en": "Travelling with a chronic illness"
+   },
+   "resume": {
+    "fr": "Entre l'Hexagone et les Outre-mer, ou à l'étranger : quelques points à préparer.",
+    "en": "Between mainland France and overseas, or abroad: a few things to prepare."
+   },
+   "sections": [
+    {
+     "titre": {
+      "fr": "À préparer",
+      "en": "To prepare"
+     },
+     "points": {
+      "fr": [
+       "Demander à ton médecin une ordonnance et un courrier qui résume ta maladie.",
+       "Garder tes traitements dans ton bagage à main.",
+       "Vérifier les règles pour les médicaments dans le pays visité."
+      ],
+      "en": [
+       "Ask your doctor for a prescription and a letter summarising your illness.",
+       "Keep your treatments in your hand luggage.",
+       "Check the rules for medicines in the country you visit."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Bon à savoir",
+      "en": "Good to know"
+     },
+     "points": {
+      "fr": [
+       "Pour l'Europe : la carte européenne d'assurance maladie (demande sur ameli.fr).",
+       "Demander à ton médecin si des vaccins sont conseillés pour toi.",
+       "Créer le résumé PDF d'Immuna avant de partir."
+      ],
+      "en": [
+       "For Europe: the European health insurance card (request on ameli.fr).",
+       "Ask your doctor if vaccines are advised for you.",
+       "Create Immuna's PDF summary before you leave."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "comprendre",
+   "emoji": "💞",
+   "public": "entourage",
+   "titre": {
+    "fr": "Comprendre la maladie de mon proche",
+    "en": "Understanding my loved one's illness"
+   },
+   "resume": {
+    "fr": "Ton proche a une maladie auto-immune. Voici l'essentiel à savoir.",
+    "en": "Your loved one has an autoimmune disease. Here is what you need to know."
+   },
+   "sections": [
+    {
+     "titre": {
+      "fr": "Une maladie auto-immune, c'est quoi ?",
+      "en": "What is an autoimmune disease?"
+     },
+     "points": {
+      "fr": [
+       "Le système de défense du corps se trompe de cible : il attaque le corps lui-même.",
+       "Ce n'est pas contagieux.",
+       "La maladie dure souvent toute la vie, avec des périodes calmes et des « poussées »."
+      ],
+      "en": [
+       "The body's defence system targets the wrong thing: it attacks the body itself.",
+       "It is not contagious.",
+       "The illness often lasts a lifetime, with calm periods and \"flares\"."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Ce qu'il faut retenir",
+      "en": "What to remember"
+     },
+     "points": {
+      "fr": [
+       "La fatigue est réelle, même si elle ne se voit pas.",
+       "Un jour ça va, le lendemain non : ce n'est pas un caprice.",
+       "Ton proche est la personne qui connaît le mieux sa maladie : écoute-le."
+      ],
+      "en": [
+       "The tiredness is real, even if it can't be seen.",
+       "One day is fine, the next is not: it's not a whim.",
+       "Your loved one knows their illness best: listen to them."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "aider",
+   "emoji": "🤝",
+   "public": "entourage",
+   "titre": {
+    "fr": "Comment aider (sans t'épuiser)",
+    "en": "How to help (without wearing yourself out)"
+   },
+   "resume": {
+    "fr": "Des gestes simples qui font du bien.",
+    "en": "Simple gestures that help."
+   },
+   "sections": [
+    {
+     "titre": {
+      "fr": "Ce qui aide",
+      "en": "What helps"
+     },
+     "points": {
+      "fr": [
+       "Demander : « De quoi as-tu besoin aujourd'hui ? »",
+       "Proposer une aide précise : faire les courses, conduire à un rendez-vous.",
+       "Accepter qu'un projet soit annulé au dernier moment."
+      ],
+      "en": [
+       "Ask: \"What do you need today?\"",
+       "Offer specific help: shopping, driving to an appointment.",
+       "Accept that a plan may be cancelled at the last minute."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Ce qui peut blesser",
+      "en": "What can hurt"
+     },
+     "points": {
+      "fr": [
+       "« Tu n'as pas l'air malade. »",
+       "« Tu devrais faire du sport / manger mieux. »",
+       "« Moi aussi je suis fatigué. »"
+      ],
+      "en": [
+       "\"You don't look sick.\"",
+       "\"You should exercise / eat better.\"",
+       "\"I'm tired too.\""
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Et toi ?",
+      "en": "And you?"
+     },
+     "points": {
+      "fr": [
+       "Aider un proche peut être fatigant. Prends soin de toi aussi.",
+       "Des associations accompagnent aussi les aidants."
+      ],
+      "en": [
+       "Helping a loved one can be tiring. Take care of yourself too.",
+       "Associations also support carers."
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

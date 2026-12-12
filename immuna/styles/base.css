@@ -82,3 +82,6 @@ body::before {
   z-index: 50;
   pointer-events: none;
 }
+
+/* Les mots très longs (adresses web) passent à la ligne au lieu de déborder */
+main { overflow-wrap: anywhere; }

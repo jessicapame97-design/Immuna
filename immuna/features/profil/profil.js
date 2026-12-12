@@ -14,9 +14,9 @@ export default {
     zone.innerHTML = `
       <h1>${echapper(t("profil.titre"))}</h1>
       ${menuListe([
-        { emoji: "🪪", titre: t("profil.carte"), aide: t("profil.carteAide"), phase: 7 },
+        { emoji: "🪪", titre: t("profil.carte"), aide: t("profil.carteAide"), lien: "/profil/carte" },
         { emoji: "⚙️", titre: t("profil.parametres"), aide: t("profil.parametresAide"), lien: "/profil/parametres" },
-        { emoji: "💾", titre: t("profil.donnees"), aide: t("profil.donneesAide"), phase: 7 },
+        { emoji: "💾", titre: t("profil.donnees"), aide: t("profil.donneesAide"), lien: "/profil/donnees" },
         { emoji: "🔒", titre: t("profil.confidentialite"), aide: t("profil.confidentialiteAide"), lien: "/profil/confidentialite" },
         { emoji: "💜", titre: t("profil.aPropos"), aide: t("profil.aProposAide"), lien: "/profil/a-propos" },
       ])}`;

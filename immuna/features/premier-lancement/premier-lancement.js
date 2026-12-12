@@ -2,7 +2,7 @@
    PREMIER LANCEMENT – parcours d'accueil en 4 écrans
    ---------------------------------------------------------------------
    1. Présentation d'Immuna + langue et territoire
-   2. Ma ou mes maladies (le répertoire complet arrive en phase 2)
+   2. Ma ou mes maladies (recherche dans le répertoire, facultatif)
    3. Confort de lecture (accessibilité)
    4. Rappel quotidien (facultatif)
    Tout reste modifiable plus tard dans Profil › Paramètres.
@@ -15,6 +15,7 @@ import { naviguer } from "../../core/router.js";
 import { modifierReglage } from "../../core/reglages.js";
 import { logo } from "../../components/logo.js";
 import { avertissementMedical } from "../../components/elements.js";
+import { selecteurMaladies, brancherSelecteurMaladies } from "../maladies/selecteur-maladies.js";
 import {
   blocAccessibilite, brancherAccessibilite,
   blocLangue, brancherLangue,
@@ -49,9 +50,7 @@ async function contenuEtape(etape) {
       return `
         <h1>${echapper(t("bienvenue.e2Titre"))}</h1>
         <p>${echapper(t("bienvenue.e2Intro"))}</p>
-        <div class="carte douce">
-          <p><span aria-hidden="true">🌱 </span>${echapper(t("bienvenue.e2Bientot"))}</p>
-        </div>`;
+        <div class="carte">${await selecteurMaladies()}</div>`;
     case 3:
       return `
         <h1>${echapper(t("bienvenue.e3Titre"))}</h1>
@@ -93,6 +92,7 @@ export default {
 
     // On active les réglages présents sur l'étape
     if (etape === 1) brancherLangue(zone);
+    if (etape === 2) await brancherSelecteurMaladies(zone);
     if (etape === 3) brancherAccessibilite(zone);
     if (etape === 4) brancherRappel(zone);
 

@@ -1,7 +1,7 @@
 /* =====================================================================
    ONGLET SANTÉ (menu des sections)
-   Urgences, Mes médecins et Trouver un médecin sont prêts.
-   « Mes maladies » arrive en phase 2, le reste en phase 5.
+   Urgences, médecins, maladies, traitements, rendez-vous,
+   questions à poser et résumé PDF pour le médecin.
    ===================================================================== */
 
 import { t } from "../../core/i18n.js";
@@ -20,11 +20,11 @@ export default {
         { emoji: "🚑", titre: t("urgences.titre"), aide: t("urgences.menuAide"), lien: "/urgences" },
         { emoji: "👩‍⚕️", titre: t("medecins.titre"), aide: t("medecins.menuAide"), lien: "/sante/medecins" },
         { emoji: "🔎", titre: t("trouverMedecin.titre"), aide: t("trouverMedecin.menuAide"), lien: "/sante/trouver-medecin" },
-        { emoji: "🩺", titre: t("sante.maladies"), aide: t("sante.maladiesAide"), phase: 2 },
-        { emoji: "💊", titre: t("sante.traitements"), aide: t("sante.traitementsAide"), phase: 5 },
-        { emoji: "📅", titre: t("sante.rendezVous"), aide: t("sante.rendezVousAide"), phase: 5 },
-        { emoji: "❓", titre: t("sante.questions"), aide: t("sante.questionsAide"), phase: 5 },
-        { emoji: "📄", titre: t("sante.rapport"), aide: t("sante.rapportAide"), phase: 5 },
+        { emoji: "🩺", titre: t("sante.maladies"), aide: t("sante.maladiesAide"), lien: "/sante/maladies" },
+        { emoji: "💊", titre: t("sante.traitements"), aide: t("sante.traitementsAide"), lien: "/sante/traitements" },
+        { emoji: "📅", titre: t("sante.rendezVous"), aide: t("sante.rendezVousAide"), lien: "/sante/rendez-vous" },
+        { emoji: "❓", titre: t("sante.questions"), aide: t("sante.questionsAide"), lien: "/sante/questions" },
+        { emoji: "📄", titre: t("sante.rapport"), aide: t("sante.rapportAide"), lien: "/sante/rapport" },
       ])}`;
   },
 };

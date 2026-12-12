@@ -2,53 +2,263 @@
   "_lisezMoi": "Contenus de la page « Trouver un médecin » et liste des spécialités proposées dans « Mes médecins ». specialites[].role = texte d'explication (laisser vide pour ne pas l'afficher dans le guide). hopitaux = établissements par territoire (clé = id du fichier territoires.json) : remplir telephone et site avec des coordonnées VÉRIFIÉES ; tant qu'ils sont vides, la mention « Coordonnées à compléter » s'affiche. Tous les textes sont À FAIRE VALIDER PAR UN PROFESSIONNEL DE SANTÉ.",
   "liens": [
     {
-      "nom": { "fr": "Annuaire santé de l'Assurance Maladie", "en": "French Health Insurance directory" },
-      "description": { "fr": "Trouver un médecin, ses horaires et ses tarifs, partout en France et dans les Outre-mer.", "en": "Find a doctor, their hours and fees, everywhere in France and its overseas territories." },
+      "nom": {
+        "fr": "Annuaire santé de l'Assurance Maladie",
+        "en": "French Health Insurance directory"
+      },
+      "description": {
+        "fr": "Trouver un médecin, ses horaires et ses tarifs, partout en France et dans les Outre-mer.",
+        "en": "Find a doctor, their hours and fees, everywhere in France and its overseas territories."
+      },
       "url": "https://annuairesante.ameli.fr",
       "verifie": false
     },
     {
-      "nom": { "fr": "Santé.fr", "en": "Santé.fr" },
-      "description": { "fr": "Le site public d'information en santé : trouver des services de santé près de chez toi.", "en": "The public health information website: find health services near you." },
+      "nom": {
+        "fr": "Santé.fr",
+        "en": "Santé.fr"
+      },
+      "description": {
+        "fr": "Le site public d'information en santé : trouver des services de santé près de chez toi.",
+        "en": "The public health information website: find health services near you."
+      },
       "url": "https://www.sante.fr",
       "verifie": false
     },
     {
-      "nom": { "fr": "FAI²R – maladies auto-immunes rares", "en": "FAI²R – rare autoimmune diseases" },
-      "description": { "fr": "Le réseau des centres spécialisés dans les maladies auto-immunes et auto-inflammatoires rares.", "en": "The network of centres specialised in rare autoimmune and autoinflammatory diseases." },
+      "nom": {
+        "fr": "FAI²R – maladies auto-immunes rares",
+        "en": "FAI²R – rare autoimmune diseases"
+      },
+      "description": {
+        "fr": "Le réseau des centres spécialisés dans les maladies auto-immunes et auto-inflammatoires rares.",
+        "en": "The network of centres specialised in rare autoimmune and autoinflammatory diseases."
+      },
       "url": "https://www.fai2r.org",
       "verifie": false
     }
   ],
   "specialites": [
-    { "id": "medecin-traitant", "nom": { "fr": "Médecin traitant (généraliste)", "en": "General practitioner" }, "role": { "fr": "Ton médecin de référence. Il suit ta santé au quotidien et t'oriente vers les spécialistes.", "en": "Your main doctor. They follow your health day to day and refer you to specialists." } },
-    { "id": "medecine-interne", "nom": { "fr": "Médecine interne", "en": "Internal medicine" }, "role": { "fr": "Spécialiste des maladies qui touchent plusieurs organes, comme beaucoup de maladies auto-immunes.", "en": "Specialist in diseases affecting several organs, like many autoimmune diseases." } },
-    { "id": "rhumatologie", "nom": { "fr": "Rhumatologie", "en": "Rheumatology" }, "role": { "fr": "Articulations, os, muscles. Par exemple : polyarthrite, lupus, Gougerot-Sjögren.", "en": "Joints, bones, muscles. For example: rheumatoid arthritis, lupus, Sjögren's." } },
-    { "id": "dermatologie", "nom": { "fr": "Dermatologie", "en": "Dermatology" }, "role": { "fr": "Peau, cheveux, ongles. Par exemple : psoriasis, vitiligo, pelade.", "en": "Skin, hair, nails. For example: psoriasis, vitiligo, alopecia areata." } },
-    { "id": "endocrinologie", "nom": { "fr": "Endocrinologie", "en": "Endocrinology" }, "role": { "fr": "Hormones et glandes. Par exemple : diabète de type 1, thyroïde.", "en": "Hormones and glands. For example: type 1 diabetes, thyroid." } },
-    { "id": "gastro-enterologie", "nom": { "fr": "Gastro-entérologie", "en": "Gastroenterology" }, "role": { "fr": "Intestins, estomac, foie. Par exemple : maladie de Crohn, maladie cœliaque.", "en": "Bowel, stomach, liver. For example: Crohn's disease, coeliac disease." } },
-    { "id": "neurologie", "nom": { "fr": "Neurologie", "en": "Neurology" }, "role": { "fr": "Cerveau, moelle épinière et nerfs. Par exemple : sclérose en plaques, myasthénie.", "en": "Brain, spinal cord and nerves. For example: multiple sclerosis, myasthenia gravis." } },
-    { "id": "nephrologie", "nom": { "fr": "Néphrologie", "en": "Nephrology" }, "role": { "fr": "Reins.", "en": "Kidneys." } },
-    { "id": "ophtalmologie", "nom": { "fr": "Ophtalmologie", "en": "Ophthalmology" }, "role": { "fr": "Yeux. Par exemple : yeux secs, uvéite.", "en": "Eyes. For example: dry eyes, uveitis." } },
-    { "id": "hematologie", "nom": { "fr": "Hématologie", "en": "Haematology" }, "role": { "fr": "Sang.", "en": "Blood." } },
-    { "id": "pneumologie", "nom": { "fr": "Pneumologie", "en": "Pulmonology" }, "role": { "fr": "Poumons et respiration.", "en": "Lungs and breathing." } },
-    { "id": "cardiologie", "nom": { "fr": "Cardiologie", "en": "Cardiology" }, "role": { "fr": "Cœur et vaisseaux.", "en": "Heart and blood vessels." } },
-    { "id": "psychologue", "nom": { "fr": "Psychologue", "en": "Psychologist" }, "role": { "fr": "Pour parler de ce que tu vis et être soutenu·e.", "en": "To talk about what you are going through and get support." } },
-    { "id": "pharmacie", "nom": { "fr": "Pharmacie", "en": "Pharmacy" }, "role": { "fr": "", "en": "" } },
-    { "id": "infirmier", "nom": { "fr": "Infirmier·ère", "en": "Nurse" }, "role": { "fr": "", "en": "" } },
-    { "id": "kinesitherapie", "nom": { "fr": "Kinésithérapeute", "en": "Physiotherapist" }, "role": { "fr": "", "en": "" } },
-    { "id": "dentiste", "nom": { "fr": "Dentiste", "en": "Dentist" }, "role": { "fr": "", "en": "" } },
-    { "id": "autre", "nom": { "fr": "Autre", "en": "Other" }, "role": { "fr": "", "en": "" } }
+    {
+      "id": "medecin-traitant",
+      "nom": {
+        "fr": "Médecin traitant (généraliste)",
+        "en": "General practitioner"
+      },
+      "role": {
+        "fr": "Ton médecin de référence. Il suit ta santé au quotidien et t'oriente vers les spécialistes.",
+        "en": "Your main doctor. They follow your health day to day and refer you to specialists."
+      }
+    },
+    {
+      "id": "medecine-interne",
+      "nom": {
+        "fr": "Médecine interne",
+        "en": "Internal medicine"
+      },
+      "role": {
+        "fr": "Spécialiste des maladies qui touchent plusieurs organes, comme beaucoup de maladies auto-immunes.",
+        "en": "Specialist in diseases affecting several organs, like many autoimmune diseases."
+      }
+    },
+    {
+      "id": "rhumatologie",
+      "nom": {
+        "fr": "Rhumatologie",
+        "en": "Rheumatology"
+      },
+      "role": {
+        "fr": "Articulations, os, muscles. Par exemple : polyarthrite, lupus, Gougerot-Sjögren.",
+        "en": "Joints, bones, muscles. For example: rheumatoid arthritis, lupus, Sjögren's."
+      }
+    },
+    {
+      "id": "dermatologie",
+      "nom": {
+        "fr": "Dermatologie",
+        "en": "Dermatology"
+      },
+      "role": {
+        "fr": "Peau, cheveux, ongles. Par exemple : psoriasis, vitiligo, pelade.",
+        "en": "Skin, hair, nails. For example: psoriasis, vitiligo, alopecia areata."
+      }
+    },
+    {
+      "id": "endocrinologie",
+      "nom": {
+        "fr": "Endocrinologie",
+        "en": "Endocrinology"
+      },
+      "role": {
+        "fr": "Hormones et glandes. Par exemple : diabète de type 1, thyroïde.",
+        "en": "Hormones and glands. For example: type 1 diabetes, thyroid."
+      }
+    },
+    {
+      "id": "gastro-enterologie",
+      "nom": {
+        "fr": "Gastro-entérologie",
+        "en": "Gastroenterology"
+      },
+      "role": {
+        "fr": "Intestins, estomac, foie. Par exemple : maladie de Crohn, maladie cœliaque.",
+        "en": "Bowel, stomach, liver. For example: Crohn's disease, coeliac disease."
+      }
+    },
+    {
+      "id": "neurologie",
+      "nom": {
+        "fr": "Neurologie",
+        "en": "Neurology"
+      },
+      "role": {
+        "fr": "Cerveau, moelle épinière et nerfs. Par exemple : sclérose en plaques, myasthénie.",
+        "en": "Brain, spinal cord and nerves. For example: multiple sclerosis, myasthenia gravis."
+      }
+    },
+    {
+      "id": "nephrologie",
+      "nom": {
+        "fr": "Néphrologie",
+        "en": "Nephrology"
+      },
+      "role": {
+        "fr": "Reins.",
+        "en": "Kidneys."
+      }
+    },
+    {
+      "id": "ophtalmologie",
+      "nom": {
+        "fr": "Ophtalmologie",
+        "en": "Ophthalmology"
+      },
+      "role": {
+        "fr": "Yeux. Par exemple : yeux secs, uvéite.",
+        "en": "Eyes. For example: dry eyes, uveitis."
+      }
+    },
+    {
+      "id": "hematologie",
+      "nom": {
+        "fr": "Hématologie",
+        "en": "Haematology"
+      },
+      "role": {
+        "fr": "Sang.",
+        "en": "Blood."
+      }
+    },
+    {
+      "id": "pneumologie",
+      "nom": {
+        "fr": "Pneumologie",
+        "en": "Pulmonology"
+      },
+      "role": {
+        "fr": "Poumons et respiration.",
+        "en": "Lungs and breathing."
+      }
+    },
+    {
+      "id": "cardiologie",
+      "nom": {
+        "fr": "Cardiologie",
+        "en": "Cardiology"
+      },
+      "role": {
+        "fr": "Cœur et vaisseaux.",
+        "en": "Heart and blood vessels."
+      }
+    },
+    {
+      "id": "psychologue",
+      "nom": {
+        "fr": "Psychologue",
+        "en": "Psychologist"
+      },
+      "role": {
+        "fr": "Pour parler de ce que tu vis et être soutenu·e.",
+        "en": "To talk about what you are going through and get support."
+      }
+    },
+    {
+      "id": "pharmacie",
+      "nom": {
+        "fr": "Pharmacie",
+        "en": "Pharmacy"
+      },
+      "role": {
+        "fr": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "infirmier",
+      "nom": {
+        "fr": "Infirmier·ère",
+        "en": "Nurse"
+      },
+      "role": {
+        "fr": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "kinesitherapie",
+      "nom": {
+        "fr": "Kinésithérapeute",
+        "en": "Physiotherapist"
+      },
+      "role": {
+        "fr": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "dentiste",
+      "nom": {
+        "fr": "Dentiste",
+        "en": "Dentist"
+      },
+      "role": {
+        "fr": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "autre",
+      "nom": {
+        "fr": "Autre",
+        "en": "Other"
+      },
+      "role": {
+        "fr": "",
+        "en": ""
+      }
+    }
   ],
   "hopitaux": {
     "guadeloupe": [
-      { "nom": "CHU de Guadeloupe", "telephone": "", "site": "" }
+      {
+        "nom": "CHU de Guadeloupe",
+        "telephone": "",
+        "site": ""
+      }
     ],
     "martinique": [
-      { "nom": "CHU de Martinique", "telephone": "", "site": "" }
+      {
+        "nom": "CHU de Martinique",
+        "telephone": "",
+        "site": ""
+      }
     ],
     "guyane": [
-      { "nom": "CHU de Guyane", "telephone": "", "site": "" }
+      {
+        "nom": "CHU de Guyane",
+        "telephone": "",
+        "site": ""
+      }
     ]
   }
 }

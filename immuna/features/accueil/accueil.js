@@ -5,7 +5,7 @@
    - bouton « Comment je me sens aujourd'hui ? » (saisie du jour)
    - ma semaine : les jours notés sur les 7 derniers jours
      (courbes détaillées : phase 4)
-   - prochains rendez-vous et rappels (phase 5)
+   - à venir : prochains rendez-vous et traitements du jour
    - bouton « Mode poussée »
    ===================================================================== */
 
@@ -14,6 +14,31 @@ import { echapper } from "../../core/dom.js";
 import { messageDuJour } from "../../core/donnees.js";
 import { avertissementMedical } from "../../components/elements.js";
 import { cleJour, dateDepuisCle, listerJours, septDerniersJours } from "../journal/stockage-journal.js";
+import { prochainsRendezVous } from "../rendez-vous/stockage-rendez-vous.js";
+import { listerMedecins } from "../medecins/stockage-medecins.js";
+import { listerTraitements, lirePrises } from "../traitements/stockage-traitements.js";
+
+/** Prochains rendez-vous et traitements du jour pas encore cochés */
+async function blocAVenir() {
+  const [rdvs, medecins, traitements, prises] = await Promise.all([
+    prochainsRendezVous(3), listerMedecins(), listerTraitements(), lirePrises(cleJour()),
+  ]);
+  const aPrendre = traitements.filter((tr) => tr.actif).flatMap((tr) => tr.moments.map((m) => `${tr.id}:${m}`))
+    .filter((cle) => !prises.faites.includes(cle)).length;
+  if (!rdvs.length && !aPrendre) {
+    return `<div class="carte"><p class="texte-secondaire">${echapper(t("accueil.aVenirVide"))}</p>
+      <a class="lien-action" href="#/sante/rendez-vous/nouveau">${echapper(t("rdv.ajouter"))}</a></div>`;
+  }
+  return `<div class="carte">
+    ${aPrendre ? `<p><span aria-hidden="true">💊 </span><a class="lien-action" href="#/sante/traitements">${echapper(t("accueil.traitementsRestants", { n: aPrendre }))}</a></p>` : ""}
+    ${rdvs.length ? `<ul class="liste-simple">${rdvs.map((r) => {
+      const avec = medecins.find((m) => m.id === r.avec)?.nom || r.avecAutre || r.motif || "";
+      const quand = [formaterDate(dateDepuisCle(r.date), { weekday: "long", day: "numeric", month: "long" }), r.heure].filter(Boolean).join(t("rdv.a"));
+      return `<li><span aria-hidden="true">📅 </span><strong>${echapper(quand)}</strong>${avec ? ` – ${echapper(avec)}` : ""}</li>`;
+    }).join("")}</ul>
+    <a class="lien-action" href="#/sante/rendez-vous">${echapper(t("accueil.voirRdv"))}</a>` : ""}
+  </div>`;
+}
 
 /** Les 7 derniers jours : une case par jour, cochée si une saisie existe */
 function blocSemaine(saisies) {
@@ -67,7 +92,7 @@ export default {
       ${blocSemaine(saisies)}
 
       <h2>${echapper(t("accueil.aVenir"))}</h2>
-      <div class="carte"><p class="texte-secondaire">${echapper(t("accueil.aVenirVide"))}</p></div>
+      ${await blocAVenir()}
 
       <a class="bouton poussee" href="#/mode-poussee">
         <span class="emoji" aria-hidden="true">🌧️</span> ${echapper(t("accueil.poussee"))}

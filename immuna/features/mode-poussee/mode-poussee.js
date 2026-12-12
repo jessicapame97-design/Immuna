@@ -4,7 +4,7 @@
    - appel du 15, numéros d'urgence, mes médecins ;
    - saisie ultra-rapide (2 questions) ;
    - ma liste « Ce qui m'aide », pour ne pas avoir à réfléchir.
-   Phase 7 : accès direct à la carte maladie invisible.
+   - accès direct à la carte maladie invisible.
    ===================================================================== */
 
 import { t } from "../../core/i18n.js";
@@ -47,7 +47,7 @@ export default {
       <h2>${echapper(t("poussee.noterTitre"))}</h2>
       ${menuListe([
         { emoji: "⚡", titre: t("poussee.saisieRapide"), aide: t("poussee.saisieRapideAide"), lien: "/suivi/saisie/rapide" },
-        { emoji: "🪪", titre: t("profil.carte"), phase: 7 },
+        { emoji: "🪪", titre: t("profil.carte"), aide: t("profil.carteAide"), lien: "/profil/carte" },
       ])}
       ${await avertissementMedical()}`;
   },

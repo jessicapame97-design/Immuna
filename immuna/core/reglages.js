@@ -29,6 +29,7 @@ const PAR_DEFAUT = {
   animations: "normales",    // "normales" | "reduites"
   rappelActif: false,
   rappelHeure: "20:00",
+  cuilleresParDefaut: 12,     // nombre de cuillères d'énergie par jour
   premierLancementFait: false,
 };
 

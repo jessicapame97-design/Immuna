@@ -20,8 +20,8 @@ export default {
         { emoji: "😊", titre: t("suivi.saisie"), aide: t("suivi.saisieAide"), lien: "/suivi/saisie" },
         { emoji: "📖", titre: t("suivi.journal"), aide: t("suivi.journalAide"), lien: "/suivi/journal" },
         { emoji: "🌸", titre: t("aides.titre"), aide: t("aides.menuAide"), lien: "/suivi/ce-qui-m-aide" },
-        { emoji: "📈", titre: t("suivi.stats"), aide: t("suivi.statsAide"), phase: 4 },
-        { emoji: "🥄", titre: t("suivi.energie"), aide: t("suivi.energieAide"), phase: 4 },
+        { emoji: "📈", titre: t("suivi.stats"), aide: t("suivi.statsAide"), lien: "/suivi/stats" },
+        { emoji: "🥄", titre: t("suivi.energie"), aide: t("suivi.energieAide"), lien: "/suivi/energie" },
         { emoji: "🌧️", titre: t("poussee.titre"), aide: t("accueil.pousseeAide"), lien: "/mode-poussee" },
       ])}`;
   },

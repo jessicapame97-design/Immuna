@@ -1,0 +1,229 @@
+{
+ "_lisezMoi": "Annuaire. Chaque lien et chaque numéro DOIT ÊTRE VÉRIFIÉ sur le site officiel avant la mise en ligne publique, puis passer 'verifie' à true. 'maladies' : ids de data/maladies.json concernés (vide = toutes).",
+ "associations": [
+  {
+   "id": "france-assos-sante",
+   "nom": "France Assos Santé",
+   "description": {
+    "fr": "Union d'associations de patients. Ligne « Santé Info Droits » pour les questions de droits.",
+    "en": "Union of patient associations. \"Santé Info Droits\" line for rights questions."
+   },
+   "site": "https://www.france-assos-sante.org",
+   "telephone": "01 53 62 40 30",
+   "maladies": [],
+   "verifie": false
+  },
+  {
+   "id": "maladies-rares-info",
+   "nom": "Maladies Rares Info Services",
+   "description": {
+    "fr": "Écoute et information sur les maladies rares.",
+    "en": "Listening and information on rare diseases."
+   },
+   "site": "https://www.maladiesraresinfo.org",
+   "telephone": "01 56 53 81 36",
+   "maladies": [],
+   "verifie": false
+  },
+  {
+   "id": "fai2r",
+   "nom": "FAI2R",
+   "description": {
+    "fr": "Filière de santé des maladies auto-immunes et auto-inflammatoires rares : informations et centres experts.",
+    "en": "Health network for rare autoimmune and autoinflammatory diseases: information and expert centres."
+   },
+   "site": "https://www.fai2r.org",
+   "telephone": "",
+   "maladies": [],
+   "verifie": false
+  },
+  {
+   "id": "afgs",
+   "nom": "AFGS – Association Française du Gougerot-Sjögren",
+   "description": {
+    "fr": "Association de patients atteints du syndrome de Gougerot-Sjögren et des syndromes secs.",
+    "en": "Association for people with Sjögren's disease and dry syndromes."
+   },
+   "site": "https://www.afgs-asso.org",
+   "telephone": "",
+   "maladies": [
+    "gougerot-sjogren"
+   ],
+   "verifie": false
+  },
+  {
+   "id": "afl",
+   "nom": "AFL+ – Association Française du Lupus et autres maladies auto-immunes",
+   "description": {
+    "fr": "Association de patients atteints de lupus et d'autres maladies auto-immunes.",
+    "en": "Association for people with lupus and other autoimmune diseases."
+   },
+   "site": "https://www.afl-lupus.com",
+   "telephone": "",
+   "maladies": [
+    "lupus",
+    "lupus-cutane",
+    "antiphospholipides"
+   ],
+   "verifie": false
+  },
+  {
+   "id": "afpric",
+   "nom": "AFPric",
+   "description": {
+    "fr": "Association Française des Polyarthritiques et des Rhumatismes Inflammatoires Chroniques.",
+    "en": "French association for rheumatoid arthritis and chronic inflammatory rheumatism."
+   },
+   "site": "https://www.afpric.org",
+   "telephone": "",
+   "maladies": [
+    "polyarthrite-rhumatoide",
+    "rhumatisme-psoriasique",
+    "spondyloarthrite",
+    "arthrite-juvenile"
+   ],
+   "verifie": false
+  },
+  {
+   "id": "andar",
+   "nom": "ANDAR",
+   "description": {
+    "fr": "Association Nationale de Défense contre la Polyarthrite Rhumatoïde.",
+    "en": "National association against rheumatoid arthritis."
+   },
+   "site": "https://www.polyarthrite-andar.com",
+   "telephone": "",
+   "maladies": [
+    "polyarthrite-rhumatoide"
+   ],
+   "verifie": false
+  },
+  {
+   "id": "afa",
+   "nom": "afa Crohn RCH France",
+   "description": {
+    "fr": "Association François Aupetit : maladies inflammatoires chroniques de l'intestin.",
+    "en": "François Aupetit association: inflammatory bowel diseases."
+   },
+   "site": "https://www.afa.asso.fr",
+   "telephone": "",
+   "maladies": [
+    "crohn",
+    "rch"
+   ],
+   "verifie": false
+  },
+  {
+   "id": "afdiag",
+   "nom": "AFDIAG",
+   "description": {
+    "fr": "Association Française Des Intolérants Au Gluten (maladie cœliaque).",
+    "en": "French association for gluten intolerance (coeliac disease)."
+   },
+   "site": "https://www.afdiag.fr",
+   "telephone": "",
+   "maladies": [
+    "coeliaque",
+    "dermatite-herpetiforme"
+   ],
+   "verifie": false
+  },
+  {
+   "id": "diabetiques",
+   "nom": "Fédération Française des Diabétiques",
+   "description": {
+    "fr": "Association de patients diabétiques.",
+    "en": "French federation of people with diabetes."
+   },
+   "site": "https://www.federationdesdiabetiques.org",
+   "telephone": "",
+   "maladies": [
+    "diabete-type-1"
+   ],
+   "verifie": false
+  },
+  {
+   "id": "ligue-sep",
+   "nom": "Ligue Française contre la Sclérose En Plaques",
+   "description": {
+    "fr": "Information et soutien pour les personnes atteintes de sclérose en plaques.",
+    "en": "Information and support for people with multiple sclerosis."
+   },
+   "site": "https://www.ligue-sclerose.fr",
+   "telephone": "",
+   "maladies": [
+    "sclerose-en-plaques",
+    "neuromyelite-optique"
+   ],
+   "verifie": false
+  },
+  {
+   "id": "asf",
+   "nom": "ASF – Association des Sclérodermiques de France",
+   "description": {
+    "fr": "Association de patients atteints de sclérodermie.",
+    "en": "Association for people with scleroderma."
+   },
+   "site": "https://www.association-sclerodermie.fr",
+   "telephone": "",
+   "maladies": [
+    "sclerodermie",
+    "connectivite-mixte"
+   ],
+   "verifie": false
+  },
+  {
+   "id": "france-psoriasis",
+   "nom": "France Psoriasis",
+   "description": {
+    "fr": "Association de patients atteints de psoriasis.",
+    "en": "Association for people with psoriasis."
+   },
+   "site": "https://francepsoriasis.org",
+   "telephone": "",
+   "maladies": [
+    "psoriasis",
+    "rhumatisme-psoriasique"
+   ],
+   "verifie": false
+  },
+  {
+   "id": "afvp",
+   "nom": "AFVP – Association Française du Vitiligo",
+   "description": {
+    "fr": "Association de patients atteints de vitiligo.",
+    "en": "French vitiligo association."
+   },
+   "site": "https://www.afvp.info",
+   "telephone": "",
+   "maladies": [
+    "vitiligo"
+   ],
+   "verifie": false
+  },
+  {
+   "id": "mdph",
+   "nom": "Mon parcours handicap",
+   "description": {
+    "fr": "Site officiel : MDPH, droits et démarches liés au handicap.",
+    "en": "Official website: MDPH, disability rights and procedures."
+   },
+   "site": "https://www.monparcourshandicap.gouv.fr",
+   "telephone": "",
+   "maladies": [],
+   "verifie": false
+  },
+  {
+   "id": "ameli",
+   "nom": "Ameli – Assurance maladie",
+   "description": {
+    "fr": "Site officiel de l'Assurance maladie (ALD, remboursements, démarches).",
+    "en": "Official French health insurance website."
+   },
+   "site": "https://www.ameli.fr",
+   "telephone": "",
+   "maladies": [],
+   "verifie": false
+  }
+ ]
+}

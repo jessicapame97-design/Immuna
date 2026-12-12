@@ -1,0 +1,65 @@
+{
+ "_lisezMoi": "Témoignages FICTIFS (marqués EXEMPLE dans l'application). À remplacer par de vrais témoignages, avec l'accord écrit des personnes.",
+ "temoignages": [
+  {
+   "qui": {
+    "fr": "Maëlle, 34 ans, Martinique",
+    "en": "Maëlle, 34, Martinique"
+   },
+   "maladie": {
+    "fr": "Syndrome de Gougerot-Sjögren",
+    "en": "Sjögren's disease"
+   },
+   "texte": {
+    "fr": "Pendant des années, on m'a dit que j'étais juste fatiguée. Aujourd'hui, je note mes journées et je prépare mes questions avant chaque rendez-vous. Le jour où j'ai montré mes courbes à ma rhumatologue, je me suis sentie écoutée.",
+    "en": "For years, I was told I was just tired. Today, I note my days and prepare my questions before each appointment. The day I showed my charts to my rheumatologist, I felt heard."
+   },
+   "exemple": true
+  },
+  {
+   "qui": {
+    "fr": "Kévin, 27 ans, Guyane",
+    "en": "Kévin, 27, French Guiana"
+   },
+   "maladie": {
+    "fr": "Maladie de Crohn",
+    "en": "Crohn's disease"
+   },
+   "texte": {
+    "fr": "Au travail, personne ne savait. J'ai fini par voir le médecin du travail. On a aménagé mes horaires, et je n'ai pas eu à tout raconter à mon chef.",
+    "en": "At work, nobody knew. I ended up seeing the occupational doctor. We adapted my hours, and I didn't have to tell my boss everything."
+   },
+   "exemple": true
+  },
+  {
+   "qui": {
+    "fr": "Sylvie, 52 ans, Hexagone",
+    "en": "Sylvie, 52, mainland France"
+   },
+   "maladie": {
+    "fr": "Polyarthrite rhumatoïde",
+    "en": "Rheumatoid arthritis"
+   },
+   "texte": {
+    "fr": "Les cuillères ont changé ma façon de voir mes journées. Avant, je faisais tout le matin et je m'écroulais l'après-midi. Maintenant, je répartis. Et mon mari comprend mieux quand je dis « je n'ai plus de cuillères ».",
+    "en": "Spoons changed the way I see my days. Before, I did everything in the morning and collapsed in the afternoon. Now I spread things out. And my husband understands better when I say \"I'm out of spoons\"."
+   },
+   "exemple": true
+  },
+  {
+   "qui": {
+    "fr": "Inès, 19 ans, La Réunion",
+    "en": "Inès, 19, Réunion Island"
+   },
+   "maladie": {
+    "fr": "Lupus systémique",
+    "en": "Systemic lupus"
+   },
+   "texte": {
+    "fr": "Ma carte maladie invisible m'a aidée à la fac. Je la montre quand j'ai besoin de m'asseoir ou de sortir pendant un examen. Je n'ai plus besoin de me justifier à chaque fois.",
+    "en": "My invisible illness card helped me at university. I show it when I need to sit down or step out during an exam. I no longer have to justify myself every time."
+   },
+   "exemple": true
+  }
+ ]
+}

@@ -101,7 +101,7 @@ a.menu-element:hover { background: var(--doux); }
 .champ > label, .libelle { display: block; font-weight: 600; margin-bottom: 6px; }
 .aide { display: block; font-size: 0.9rem; color: var(--texte-2); margin-top: 4px; }
 
-select, input[type="time"], input[type="date"], input[type="text"], input[type="search"], input[type="tel"], textarea {
+select, input[type="time"], input[type="date"], input[type="number"], input[type="password"], input[type="text"], input[type="search"], input[type="tel"], textarea {
   width: 100%;
   min-height: 48px;
   padding: 8px 12px;
@@ -346,3 +346,81 @@ html[data-contraste="fort"] .bouton.danger { color: #000; }
 .liste-aides li:last-child { border-bottom: none; }
 .liste-aides .texte-aide { flex: 1; }
 .liste-aides .bouton { width: auto; min-height: 48px; padding: 8px 14px; font-size: 0.95rem; }
+
+/* ---------- Bouton bascule (Ajouter / Ajoutée ✓) ---------- */
+.bouton-bascule[aria-pressed="true"] .si-non,
+.bouton-bascule[aria-pressed="false"] .si-oui { display: none; }
+.bouton-bascule.secondaire[aria-pressed="true"] { background: var(--doux); }
+
+/* ---------- Sélecteur de maladies ---------- */
+.liste-choix-maladies { list-style: none; padding: 0; margin: 0 0 16px; }
+.liste-choix-maladies li {
+  display: flex; align-items: center; gap: 10px;
+  padding: 8px 0; border-bottom: 1px solid var(--bord);
+}
+.liste-choix-maladies li[hidden] { display: none; }
+.liste-choix-maladies .nom-maladie { flex: 1; }
+.liste-choix-maladies .bouton { width: auto; flex-shrink: 0; min-height: 48px; padding: 8px 14px; font-size: 0.95rem; }
+.lien-action { display: inline-flex; align-items: center; min-height: 48px; font-weight: 600; }
+
+/* ---------- Courbes (statistiques) ---------- */
+.courbe { width: 100%; height: auto; display: block; margin: 8px 0; }
+.courbe-repere { stroke: var(--bord); stroke-width: 1; }
+.courbe-ligne { fill: none; stroke: var(--principal); stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
+.courbe-point { fill: var(--principal); }
+.courbe-emoji { font-size: 14px; }
+.courbe-date { font-size: 11px; fill: var(--texte-2); }
+.details-chiffres summary { min-height: 48px; display: flex; align-items: center; cursor: pointer; font-weight: 600; color: var(--principal); }
+.tableau { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.tableau th, .tableau td { text-align: start; padding: 8px 6px; border-bottom: 1px solid var(--bord); }
+
+/* ---------- Cuillères d'énergie ---------- */
+.cuilleres { display: flex; flex-wrap: wrap; gap: 4px; margin: 8px 0 12px; font-size: 1.5rem; }
+.cuillere.vide { opacity: 0.25; filter: grayscale(1); }
+.cuilleres-restantes { font-size: 1.15rem; font-weight: 700; }
+.reglage-nombre { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.reglage-nombre .libelle { flex: 1 1 100%; margin-bottom: 0; }
+.reglage-nombre .bouton { width: 56px; padding: 0; font-size: 1.5rem; }
+.reglage-nombre output { font-size: 1.4rem; font-weight: 700; min-width: 2.5ch; text-align: center; }
+.bouton:disabled { opacity: 0.45; cursor: not-allowed; }
+.liste-activites { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.bouton.activite { justify-content: flex-start; text-align: start; font-weight: 600; margin: 0; }
+.bouton.activite .activite-nom { flex: 1; }
+.bouton.activite .activite-cout { font-size: 0.9rem; white-space: nowrap; }
+.choix-options.colonne { flex-direction: column; }
+.choix-options.colonne .choix > span { justify-content: flex-start; text-align: start; }
+.liste-questions { list-style: none; padding: 0; margin: 0 0 8px; display: grid; gap: 8px; }
+.liste-questions li { display: flex; gap: 8px; align-items: stretch; }
+.liste-questions .choix { flex: 1; }
+.liste-questions .choix > span { justify-content: flex-start; text-align: start; height: 100%; }
+.liste-questions .bouton { width: auto; margin: 0; padding: 8px 12px; font-size: 0.9rem; }
+.apercu-rapport h3 { font-size: 1rem; margin: 12px 0 4px; } .apercu-rapport h3:first-child { margin-top: 0; } .apercu-rapport ul { margin: 0 0 8px; padding-inline-start: 20px; }
+.badge-exemple { display: inline-block; border: 2px dashed var(--accent); color: var(--accent); border-radius: 8px; padding: 2px 10px; font-weight: 700; font-size: 0.85rem; letter-spacing: 0.05em; }
+.temoignage { margin: 8px 0; padding-inline-start: 14px; border-inline-start: 4px solid var(--deco); font-style: italic; }
+.champ-fichier:focus-visible + label { outline: 3px solid var(--focus); outline-offset: 3px; }
+
+/* ---------- Carte maladie invisible ---------- */
+.carte-invisible {
+  background: var(--surface);
+  border: 4px solid var(--principal);
+  border-radius: 20px;
+  padding: 20px;
+  margin-bottom: 16px;
+  font-size: 1.1rem;
+}
+.carte-invisible-entete { font-weight: 700; color: var(--principal); text-transform: uppercase; letter-spacing: 0.04em; font-size: 0.9rem; }
+.carte-invisible-titre { font-size: 1.5rem; margin: 0.2em 0 0.5em; }
+.carte-invisible-nom { font-size: 1.3rem; font-weight: 700; }
+.carte-invisible-besoins { margin-top: 0; }
+.carte-invisible-merci { font-style: italic; margin-top: 12px; }
+#zone-carte.plein-ecran { background: var(--fond); padding: 24px; overflow: auto; display: flex; flex-direction: column; justify-content: center; }
+#zone-carte.plein-ecran .carte-invisible { font-size: 1.4rem; }
+#zone-carte.plein-ecran .carte-invisible-titre { font-size: 2rem; }
+#zone-carte.plein-ecran-secours { position: fixed; inset: 0; z-index: 200; }
+
+/* ---------- Écran de verrouillage (code PIN) ---------- */
+.verrou { position: fixed; inset: 0; z-index: 300; background: var(--fond); display: flex; align-items: center; justify-content: center; padding: 24px; padding-top: calc(24px + var(--marge-haut)); }
+.verrou-boite { width: 100%; max-width: 360px; text-align: center; }
+.verrou-boite .champ { text-align: start; }
+.verrou-icone { font-size: 3rem; margin: 0; }
+.verrou input[type="password"] { font-size: 1.6rem; letter-spacing: 0.4em; text-align: center; }

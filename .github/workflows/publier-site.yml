@@ -1,0 +1,56 @@
+# =====================================================================
+# PUBLICATION DU SITE IMMUNA SUR GITHUB PAGES (gratuit)
+# ---------------------------------------------------------------------
+# À chaque envoi de code dans le dossier « immuna », GitHub met le site
+# à jour tout seul. Adresse du site :
+#   https://jessicapame97-design.github.io/Immuna/
+#
+# ⚠️ UNE SEULE FOIS, AVANT LA PREMIÈRE PUBLICATION :
+#   Settings (Paramètres) › Pages › Source : choisir « GitHub Actions ».
+#   Puis : Actions › « Publier le site » › Run workflow.
+# =====================================================================
+name: Publier le site
+
+on:
+  push:
+    branches: [main]
+    paths: ["immuna/**"]
+  workflow_dispatch: {}   # bouton « Run workflow » pour lancer à la main
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Une seule publication à la fois
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.publication.outputs.page_url }}
+    steps:
+      - name: Récupérer le code
+        uses: actions/checkout@v5
+
+      - name: Préparer GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Rassembler les fichiers du site (sans les .md)
+        run: |
+          mkdir -p _site
+          cp -r immuna/. _site/
+          find _site -name "*.md" -delete
+
+      - name: Envoyer les fichiers
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+      - name: Publier
+        id: publication
+        uses: actions/deploy-pages@v4

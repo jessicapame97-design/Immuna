@@ -6,73 +6,133 @@
       "important": true,
       "gratuit": true,
       "verifie": false,
-      "nom": { "fr": "SAMU – urgence médicale", "en": "SAMU – medical emergency" },
-      "quand": { "fr": "Pour une urgence médicale : malaise, grande difficulté à respirer, douleur forte, perte de connaissance.", "en": "For a medical emergency: feeling faint, great difficulty breathing, severe pain, loss of consciousness." }
+      "nom": {
+        "fr": "SAMU – urgence médicale",
+        "en": "SAMU – medical emergency"
+      },
+      "quand": {
+        "fr": "Pour une urgence médicale : malaise, grande difficulté à respirer, douleur forte, perte de connaissance.",
+        "en": "For a medical emergency: feeling faint, great difficulty breathing, severe pain, loss of consciousness."
+      }
     },
     {
       "numero": "112",
       "important": true,
       "gratuit": true,
       "verifie": false,
-      "nom": { "fr": "Numéro d'urgence européen", "en": "European emergency number" },
-      "quand": { "fr": "Pour toute urgence. Il fonctionne depuis n'importe quel téléphone portable, même sans crédit.", "en": "For any emergency. It works from any mobile phone, even without credit." }
+      "nom": {
+        "fr": "Numéro d'urgence européen",
+        "en": "European emergency number"
+      },
+      "quand": {
+        "fr": "Pour toute urgence. Il fonctionne depuis n'importe quel téléphone portable, même sans crédit.",
+        "en": "For any emergency. It works from any mobile phone, even without credit."
+      }
     },
     {
       "numero": "114",
       "important": true,
       "gratuit": true,
       "verifie": false,
-      "nom": { "fr": "Urgences par SMS, tchat ou visio", "en": "Emergencies by text, chat or video" },
-      "quand": { "fr": "Si tu es sourd·e, malentendant·e, ou si tu ne peux pas parler. Envoie un SMS au 114.", "en": "If you are deaf, hard of hearing, or cannot speak. Send a text message to 114." }
+      "nom": {
+        "fr": "Urgences par SMS, tchat ou visio",
+        "en": "Emergencies by text, chat or video"
+      },
+      "quand": {
+        "fr": "Si tu es sourd·e, malentendant·e, ou si tu ne peux pas parler. Envoie un SMS au 114.",
+        "en": "If you are deaf, hard of hearing, or cannot speak. Send a text message to 114."
+      }
     },
     {
       "numero": "116 117",
       "gratuit": true,
       "verifie": false,
-      "nom": { "fr": "Médecin de garde", "en": "On-call doctor" },
-      "quand": { "fr": "Le soir, la nuit, le week-end ou un jour férié, quand ton cabinet est fermé et que ce n'est pas une urgence grave. Pas encore disponible partout : sinon, appelle le 15.", "en": "In the evening, at night, at weekends or on public holidays, when your doctor's office is closed and it is not a serious emergency. Not available everywhere yet: otherwise, call 15." }
+      "nom": {
+        "fr": "Médecin de garde",
+        "en": "On-call doctor"
+      },
+      "quand": {
+        "fr": "Le soir, la nuit, le week-end ou un jour férié, quand ton cabinet est fermé et que ce n'est pas une urgence grave. Pas encore disponible partout : sinon, appelle le 15.",
+        "en": "In the evening, at night, at weekends or on public holidays, when your doctor's office is closed and it is not a serious emergency. Not available everywhere yet: otherwise, call 15."
+      }
     },
     {
       "numero": "18",
       "gratuit": true,
       "verifie": false,
-      "nom": { "fr": "Pompiers", "en": "Fire brigade" },
-      "quand": { "fr": "Incendie, accident, personne en danger.", "en": "Fire, accident, person in danger." }
+      "nom": {
+        "fr": "Pompiers",
+        "en": "Fire brigade"
+      },
+      "quand": {
+        "fr": "Incendie, accident, personne en danger.",
+        "en": "Fire, accident, person in danger."
+      }
     },
     {
       "numero": "17",
       "gratuit": true,
       "verifie": false,
-      "nom": { "fr": "Police – Gendarmerie", "en": "Police" },
-      "quand": { "fr": "Agression, violence, besoin d'une protection immédiate.", "en": "Assault, violence, need for immediate protection." }
+      "nom": {
+        "fr": "Police – Gendarmerie",
+        "en": "Police"
+      },
+      "quand": {
+        "fr": "Agression, violence, besoin d'une protection immédiate.",
+        "en": "Assault, violence, need for immediate protection."
+      }
     },
     {
       "numero": "3114",
       "gratuit": true,
       "verifie": false,
-      "nom": { "fr": "Prévention du suicide", "en": "Suicide prevention" },
-      "quand": { "fr": "Si tu as des idées noires ou si tu t'inquiètes pour un proche. Quelqu'un t'écoute, jour et nuit.", "en": "If you have dark thoughts or are worried about someone close to you. Someone will listen, day and night." }
+      "nom": {
+        "fr": "Prévention du suicide",
+        "en": "Suicide prevention"
+      },
+      "quand": {
+        "fr": "Si tu as des idées noires ou si tu t'inquiètes pour un proche. Quelqu'un t'écoute, jour et nuit.",
+        "en": "If you have dark thoughts or are worried about someone close to you. Someone will listen, day and night."
+      }
     },
     {
       "numero": "3919",
       "gratuit": true,
       "verifie": false,
-      "nom": { "fr": "Violences Femmes Info", "en": "Violence against women helpline" },
-      "quand": { "fr": "Pour les femmes victimes de violences, et leur entourage. Anonyme.", "en": "For women facing violence, and the people around them. Anonymous." }
+      "nom": {
+        "fr": "Violences Femmes Info",
+        "en": "Violence against women helpline"
+      },
+      "quand": {
+        "fr": "Pour les femmes victimes de violences, et leur entourage. Anonyme.",
+        "en": "For women facing violence, and the people around them. Anonymous."
+      }
     },
     {
       "numero": "119",
       "gratuit": true,
       "verifie": false,
-      "nom": { "fr": "Enfance en danger", "en": "Children in danger" },
-      "quand": { "fr": "Si un enfant est en danger ou risque de l'être.", "en": "If a child is in danger or at risk." }
+      "nom": {
+        "fr": "Enfance en danger",
+        "en": "Children in danger"
+      },
+      "quand": {
+        "fr": "Si un enfant est en danger ou risque de l'être.",
+        "en": "If a child is in danger or at risk."
+      }
     },
     {
       "numero": "115",
       "gratuit": true,
       "verifie": false,
-      "nom": { "fr": "SAMU social", "en": "Emergency shelter (SAMU social)" },
-      "quand": { "fr": "Pour une personne sans abri ou en détresse dans la rue.", "en": "For a homeless person or someone in distress on the street." }
+      "nom": {
+        "fr": "SAMU social",
+        "en": "Emergency shelter (SAMU social)"
+      },
+      "quand": {
+        "fr": "Pour une personne sans abri ou en détresse dans la rue.",
+        "en": "For a homeless person or someone in distress on the street."
+      }
     }
   ]
 }

@@ -21,6 +21,8 @@ export default {
         <section class="carte">
           <h2 class="carte-titre"><span aria-hidden="true">${p.emoji} </span>${echapper(p.titre)}</h2>
           <p>${echapper(p.texte)}</p>
-        </section>`).join("")}`;
+        </section>`).join("")}
+      <a class="bouton" href="#/profil/donnees"><span class="emoji" aria-hidden="true">💾</span> ${echapper(t("profil.donnees"))}</a>
+      <a class="bouton secondaire" href="#/profil/pin"><span class="emoji" aria-hidden="true">🔐</span> ${echapper(t("parametres.pin"))}</a>`;
   },
 };

@@ -1,6 +1,6 @@
 /* =====================================================================
    ONGLET RESSOURCES (menu des sections)
-   Le répertoire arrive en phase 2, le reste en phase 6.
+   Répertoire des maladies, fiches, annuaire, témoignages, entourage.
    ===================================================================== */
 
 import { t } from "../../core/i18n.js";
@@ -16,11 +16,11 @@ export default {
       <h1>${echapper(t("ressources.titre"))}</h1>
       <p>${echapper(t("ressources.intro"))}</p>
       ${menuListe([
-        { emoji: "🔎", titre: t("ressources.repertoire"), aide: t("ressources.repertoireAide"), phase: 2 },
-        { emoji: "📘", titre: t("ressources.fiches"), aide: t("ressources.fichesAide"), phase: 6 },
-        { emoji: "🤝", titre: t("ressources.annuaire"), aide: t("ressources.annuaireAide"), phase: 6 },
-        { emoji: "💬", titre: t("ressources.temoignages"), aide: t("ressources.temoignagesAide"), phase: 6 },
-        { emoji: "🫶", titre: t("ressources.entourage"), aide: t("ressources.entourageAide"), phase: 6 },
+        { emoji: "🔎", titre: t("ressources.repertoire"), aide: t("ressources.repertoireAide"), lien: "/ressources/maladies" },
+        { emoji: "📘", titre: t("ressources.fiches"), aide: t("ressources.fichesAide"), lien: "/ressources/fiches" },
+        { emoji: "🤝", titre: t("ressources.annuaire"), aide: t("ressources.annuaireAide"), lien: "/ressources/associations" },
+        { emoji: "💬", titre: t("ressources.temoignages"), aide: t("ressources.temoignagesAide"), lien: "/ressources/temoignages" },
+        { emoji: "🫶", titre: t("ressources.entourage"), aide: t("ressources.entourageAide"), lien: "/ressources/entourage" },
       ])}`;
   },
 };

@@ -40,6 +40,24 @@ import pageFormulaireMedecin from "../features/medecins/medecin-formulaire.js";
 import pageSaisie from "../features/saisie/saisie.js";
 import pageJournal from "../features/journal/journal.js";
 import pageCeQuiMaide from "../features/ce-qui-m-aide/ce-qui-m-aide.js";
+import pageMesMaladies from "../features/maladies/mes-maladies.js";
+import pageRepertoire from "../features/maladies/repertoire.js";
+import pageFicheMaladie from "../features/maladies/fiche-maladie.js";
+import pageStatistiques from "../features/statistiques/statistiques.js";
+import pageCuilleres from "../features/cuilleres/cuilleres.js";
+import pageTraitements from "../features/traitements/traitements.js";
+import pageFormulaireTraitement from "../features/traitements/traitement-formulaire.js";
+import pageRendezVous from "../features/rendez-vous/rendez-vous.js";
+import pageFormulaireRendezVous from "../features/rendez-vous/rendez-vous-formulaire.js";
+import pageQuestions from "../features/questions/questions.js";
+import pageRapport from "../features/rapport/rapport.js";
+import { pageFiches, pageEntourage, pageFiche } from "../features/ressources/fiches.js";
+import pageAssociations from "../features/ressources/associations.js";
+import pageTemoignages from "../features/ressources/temoignages.js";
+import { pageCarte } from "../features/carte/carte.js";
+import pageDonnees, { effacerEtRecommencer } from "../features/donnees/donnees.js";
+import pagePin from "../features/pin/pin.js";
+import { verrouiller, surveillerArrierePlan } from "./verrou.js";
 
 /* Les 5 onglets de la barre du bas */
 const ONGLETS = [
@@ -84,12 +102,33 @@ function declarerRoutes() {
   definirRoute("/suivi/saisie", pageSaisie);          // + /date ou /rapide
   definirRoute("/suivi/journal", pageJournal);
   definirRoute("/suivi/ce-qui-m-aide", pageCeQuiMaide);
+  definirRoute("/suivi/stats", pageStatistiques);
+  definirRoute("/suivi/energie", pageCuilleres);
   definirRoute("/sante", pageSante);
+  definirRoute("/sante/maladies", pageMesMaladies);         // + /ajouter
+  definirRoute("/sante/traitements", pageTraitements);
+  definirRoute("/sante/traitements/nouveau", pageFormulaireTraitement);
+  definirRoute("/sante/traitements/modifier", pageFormulaireTraitement); // + /identifiant
+  definirRoute("/sante/rendez-vous", pageRendezVous);
+  definirRoute("/sante/rendez-vous/nouveau", pageFormulaireRendezVous);
+  definirRoute("/sante/rendez-vous/modifier", pageFormulaireRendezVous); // + /identifiant
+  definirRoute("/sante/questions", pageQuestions);
+  definirRoute("/sante/rapport", pageRapport);
+  definirRoute("/ressources/maladies", pageRepertoire);
+  definirRoute("/ressources/maladie", pageFicheMaladie);    // + /identifiant
+  definirRoute("/ressources/fiches", pageFiches);
+  definirRoute("/ressources/entourage", pageEntourage);
+  definirRoute("/ressources/fiche", pageFiche);             // + /identifiant
+  definirRoute("/ressources/associations", pageAssociations);
+  definirRoute("/ressources/temoignages", pageTemoignages);
   definirRoute("/ressources", pageRessources);
   definirRoute("/profil", pageProfil);
   definirRoute("/profil/parametres", pageParametres);
   definirRoute("/profil/confidentialite", pageConfidentialite);
   definirRoute("/profil/a-propos", pageAPropos);
+  definirRoute("/profil/carte", pageCarte);                 // + /modifier
+  definirRoute("/profil/donnees", pageDonnees);
+  definirRoute("/profil/pin", pagePin);
   definirRoute("/introuvable", pageIntrouvable);
   definirRoute("/urgences", pageUrgences);
   definirRoute("/sante/trouver-medecin", pageTrouverMedecin);
@@ -132,6 +171,10 @@ async function demarrer() {
 
   await demarrerRouteur();
   document.body.classList.remove("chargement");
+
+  // Code PIN : verrouille à l'ouverture et au retour après 2 minutes
+  verrouiller(effacerEtRecommencer);
+  surveillerArrierePlan(effacerEtRecommencer);
   activerHorsConnexion();
 }
 

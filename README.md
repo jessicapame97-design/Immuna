@@ -7,6 +7,8 @@ Données de santé 100 % locales, accessible (WCAG 2.1 AA), français et anglais
 |---|---|
 | [`immuna/`](immuna/) | L'application web installable (PWA) — voir [immuna/README.md](immuna/README.md) |
 | [`immuna-android/`](immuna-android/) | L'application Android (Capacitor) — voir [immuna-android/README-ANDROID.md](immuna-android/README-ANDROID.md) |
-| `.github/workflows/` | Construction automatique de l'APK Android |
+| `.github/workflows/` | Construction automatique de l'APK Android et publication du site sur GitHub Pages |
+
+**Site web** (après activation de GitHub Pages, une seule fois : Settings › Pages › Source : *GitHub Actions*) : https://jessicapame97-design.github.io/Immuna/
 
 > ⚠️ Immuna ne remplace pas l'avis d'un professionnel de santé. En cas d'urgence, appelez le 15.

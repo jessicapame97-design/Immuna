@@ -5,6 +5,40 @@ Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
 ---
 
+## [1.0.0] — 2026-12-12 — Toute l'application est fonctionnelle (phases 2 à 8)
+
+### Ajouté
+- **Phase 2 – Maladies** : répertoire de 58 maladies en 11 familles (`data/maladies.json`), recherche sans accents, filtre par famille, fiche de chaque maladie, **Mes maladies** (avec maladie écrite à la main et « Diagnostic en cours »), choix des maladies à l'étape 2 du premier lancement.
+- **Phase 4 – Statistiques** : courbes sur 7, 30 ou 90 jours pour chaque question, résumé en texte et tableau des chiffres (accessibles), jours en poussée, ressentis les plus fréquents.
+- **Phase 4 – Mon énergie (cuillères)** : budget du jour réglable, 13 activités proposées + activités perso, cuillères restantes, messages doux en cas de dépassement.
+- **Phase 5 – Mes traitements** : nom, quantité, moments, rappels (notifications Android ou agenda), traitement en cours ou arrêté, prises du jour à cocher.
+- **Phase 5 – Mes rendez-vous** : avec un de mes médecins ou une autre personne, rappel la veille à 18 h (Android) ou ajout à l'agenda, rendez-vous passés.
+- **Phase 5 – Questions à poser** et **Résumé pour le médecin** : PDF fabriqué sur le téléphone (`core/pdf.js`), sections au choix, aperçu à l'écran, partage.
+- **Accueil** : « À venir » (prochains rendez-vous, prises à cocher).
+- **Phase 6 – Ressources** : 8 fiches pratiques (fatigue, maladie invisible, ALD, MDPH/RQTH/AAH, travail, rendez-vous, chaleur et soleil, voyage), 2 fiches pour l'entourage (partageables), annuaire de 16 associations et services, témoignages (EXEMPLES fictifs signalés).
+- **Phase 7 – Carte maladie invisible** : message, maladies, besoins, allergies, personne à prévenir, affichage en grand.
+- **Phase 7 – Mes données** : sauvegarde (.json), restauration, effacement complet.
+- **Phase 7 – Code PIN** : 4 à 6 chiffres, empreinte SHA-256, verrouillage à l'ouverture et au retour, attente après 5 erreurs, « code oublié ».
+- **Phase 8** : publication automatique du site sur GitHub Pages (`.github/workflows/publier-site.yml`).
+- Android : modules Capacitor Filesystem et Share (partage du PDF et de la sauvegarde).
+
+### Modifié
+- Plus aucun bouton « Bientôt » : toutes les sections sont disponibles.
+- Espaces insécables françaises dans tous les contenus ; les adresses web longues passent à la ligne.
+
+### À faire avant une diffusion publique
+- Faire relire **toutes les fiches** (maladies, fiches pratiques) par un professionnel de santé.
+- Vérifier chaque lien, numéro d'urgence et association (`"verifie": false` dans les fichiers).
+- Remplacer les témoignages fictifs par de vrais témoignages, avec accord écrit.
+
+### Vérifié
+- 39 écrans contrôlés avec axe-core (WCAG 2.1 AA) : **0 erreur**, en clair, en sombre avec très grand texte (anglais) et en fort contraste.
+- Aucune zone tactile sous 48 px, aucun débordement à 360 px, aucune erreur dans la console.
+- Parcours testés : saisie, journal, traitements, rendez-vous (.ics), questions, PDF (contenu relu), carte, sauvegarde et restauration, PIN, effacement, hors connexion.
+- Mode Android simulé : notifications programmées et annulées, partage du PDF.
+
+---
+
 ## [0.4.0] — 2026-12-12 — Phase 3 : saisie du jour, journal, mode poussée
 
 ### Ajouté

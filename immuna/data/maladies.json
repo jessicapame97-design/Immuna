@@ -1,0 +1,1758 @@
+{
+ "_lisezMoi": "Répertoire des maladies auto-immunes et inflammatoires. TOUS les textes sont À FAIRE VALIDER PAR UN PROFESSIONNEL DE SANTÉ avant la mise en ligne publique. Ce ne sont pas des conseils médicaux. Ne jamais changer un 'id' une fois l'application utilisée.",
+ "valide": false,
+ "categories": [
+  {
+   "id": "articulations",
+   "emoji": "🦴",
+   "nom": {
+    "fr": "Articulations et rhumatismes",
+    "en": "Joints and rheumatism"
+   }
+  },
+  {
+   "id": "connectivites",
+   "emoji": "🧬",
+   "nom": {
+    "fr": "Maladies du tissu conjonctif (connectivites)",
+    "en": "Connective tissue diseases"
+   }
+  },
+  {
+   "id": "vaisseaux",
+   "emoji": "🩸",
+   "nom": {
+    "fr": "Vaisseaux sanguins (vascularites)",
+    "en": "Blood vessels (vasculitis)"
+   }
+  },
+  {
+   "id": "digestif",
+   "emoji": "🫃",
+   "nom": {
+    "fr": "Digestion et foie",
+    "en": "Digestion and liver"
+   }
+  },
+  {
+   "id": "glandes",
+   "emoji": "🦋",
+   "nom": {
+    "fr": "Glandes et hormones",
+    "en": "Glands and hormones"
+   }
+  },
+  {
+   "id": "peau",
+   "emoji": "🩹",
+   "nom": {
+    "fr": "Peau, cheveux et ongles",
+    "en": "Skin, hair and nails"
+   }
+  },
+  {
+   "id": "nerfs",
+   "emoji": "🧠",
+   "nom": {
+    "fr": "Nerfs, cerveau et muscles",
+    "en": "Nerves, brain and muscles"
+   }
+  },
+  {
+   "id": "sang",
+   "emoji": "🔴",
+   "nom": {
+    "fr": "Sang",
+    "en": "Blood"
+   }
+  },
+  {
+   "id": "reins",
+   "emoji": "🫘",
+   "nom": {
+    "fr": "Reins",
+    "en": "Kidneys"
+   }
+  },
+  {
+   "id": "yeux",
+   "emoji": "👁️",
+   "nom": {
+    "fr": "Yeux",
+    "en": "Eyes"
+   }
+  },
+  {
+   "id": "autres",
+   "emoji": "➕",
+   "nom": {
+    "fr": "Autres maladies",
+    "en": "Other conditions"
+   }
+  }
+ ],
+ "maladies": [
+  {
+   "id": "polyarthrite-rhumatoide",
+   "categorie": "articulations",
+   "nom": {
+    "fr": "Polyarthrite rhumatoïde",
+    "en": "Rheumatoid arthritis"
+   },
+   "autresNoms": [
+    "PR"
+   ],
+   "resume": {
+    "fr": "Le système de défense du corps attaque les articulations. Elles deviennent douloureuses, gonflées et raides.",
+    "en": "The body's defence system attacks the joints. They become painful, swollen and stiff."
+   },
+   "signes": {
+    "fr": [
+     "Douleurs et gonflement des articulations, souvent des deux côtés",
+     "Raideur le matin",
+     "Fatigue"
+    ],
+    "en": [
+     "Pain and swelling in the joints, often on both sides",
+     "Morning stiffness",
+     "Tiredness"
+    ]
+   },
+   "specialistes": [
+    "rhumatologie",
+    "medecin-traitant"
+   ]
+  },
+  {
+   "id": "spondyloarthrite",
+   "categorie": "articulations",
+   "nom": {
+    "fr": "Spondyloarthrite (spondylarthrite ankylosante)",
+    "en": "Spondyloarthritis (ankylosing spondylitis)"
+   },
+   "autresNoms": [
+    "SPA"
+   ],
+   "resume": {
+    "fr": "Une inflammation touche surtout le dos, le bassin et parfois d'autres articulations.",
+    "en": "Inflammation mainly affects the back, the pelvis and sometimes other joints."
+   },
+   "signes": {
+    "fr": [
+     "Mal au dos, surtout la nuit et le matin",
+     "Raideur qui diminue en bougeant",
+     "Douleurs aux talons ou aux fesses"
+    ],
+    "en": [
+     "Back pain, especially at night and in the morning",
+     "Stiffness that improves with movement",
+     "Pain in the heels or buttocks"
+    ]
+   },
+   "specialistes": [
+    "rhumatologie"
+   ]
+  },
+  {
+   "id": "rhumatisme-psoriasique",
+   "categorie": "articulations",
+   "nom": {
+    "fr": "Rhumatisme psoriasique",
+    "en": "Psoriatic arthritis"
+   },
+   "autresNoms": [],
+   "resume": {
+    "fr": "Une inflammation des articulations chez des personnes qui ont (ou ont eu) du psoriasis.",
+    "en": "Inflammation of the joints in people who have (or had) psoriasis."
+   },
+   "signes": {
+    "fr": [
+     "Articulations douloureuses et gonflées",
+     "Doigts ou orteils gonflés « en saucisse »",
+     "Plaques de psoriasis"
+    ],
+    "en": [
+     "Painful, swollen joints",
+     "Swollen \"sausage\" fingers or toes",
+     "Psoriasis patches"
+    ]
+   },
+   "specialistes": [
+    "rhumatologie",
+    "dermatologie"
+   ]
+  },
+  {
+   "id": "arthrite-juvenile",
+   "categorie": "articulations",
+   "nom": {
+    "fr": "Arthrite juvénile idiopathique",
+    "en": "Juvenile idiopathic arthritis"
+   },
+   "autresNoms": [
+    "AJI"
+   ],
+   "resume": {
+    "fr": "Une inflammation des articulations qui commence avant 16 ans.",
+    "en": "Inflammation of the joints that starts before the age of 16."
+   },
+   "signes": {
+    "fr": [
+     "Articulations gonflées ou douloureuses",
+     "Enfant qui boite ou bouge moins",
+     "Parfois fièvre ou yeux rouges"
+    ],
+    "en": [
+     "Swollen or painful joints",
+     "A child who limps or moves less",
+     "Sometimes fever or red eyes"
+    ]
+   },
+   "specialistes": [
+    "rhumatologie",
+    "ophtalmologie"
+   ]
+  },
+  {
+   "id": "maladie-de-still",
+   "categorie": "articulations",
+   "nom": {
+    "fr": "Maladie de Still",
+    "en": "Still's disease"
+   },
+   "autresNoms": [],
+   "resume": {
+    "fr": "Une maladie inflammatoire rare avec de la fièvre, des douleurs aux articulations et parfois des boutons.",
+    "en": "A rare inflammatory disease with fever, joint pain and sometimes a rash."
+   },
+   "signes": {
+    "fr": [
+     "Fièvre qui revient chaque jour",
+     "Boutons rose pâle pendant la fièvre",
+     "Douleurs aux articulations et mal de gorge"
+    ],
+    "en": [
+     "Fever that comes back every day",
+     "Pale pink rash during fever",
+     "Joint pain and sore throat"
+    ]
+   },
+   "specialistes": [
+    "medecine-interne",
+    "rhumatologie"
+   ]
+  },
+  {
+   "id": "pseudopolyarthrite-rhizomelique",
+   "categorie": "articulations",
+   "nom": {
+    "fr": "Pseudopolyarthrite rhizomélique",
+    "en": "Polymyalgia rheumatica"
+   },
+   "autresNoms": [
+    "PPR"
+   ],
+   "resume": {
+    "fr": "Une inflammation qui touche surtout les épaules et les hanches, en général après 50 ans.",
+    "en": "Inflammation that mainly affects the shoulders and hips, usually after the age of 50."
+   },
+   "signes": {
+    "fr": [
+     "Douleurs et raideur des épaules et des hanches",
+     "Difficulté à se lever le matin",
+     "Fatigue"
+    ],
+    "en": [
+     "Pain and stiffness in the shoulders and hips",
+     "Difficulty getting up in the morning",
+     "Tiredness"
+    ]
+   },
+   "specialistes": [
+    "rhumatologie",
+    "medecine-interne"
+   ]
+  },
+  {
+   "id": "lupus",
+   "categorie": "connectivites",
+   "nom": {
+    "fr": "Lupus systémique",
+    "en": "Systemic lupus erythematosus"
+   },
+   "autresNoms": [
+    "LES",
+    "Lupus érythémateux systémique"
+   ],
+   "resume": {
+    "fr": "Le système de défense attaque différentes parties du corps : peau, articulations, reins, sang… Chaque personne a un lupus différent.",
+    "en": "The defence system attacks different parts of the body: skin, joints, kidneys, blood… Every person's lupus is different."
+   },
+   "signes": {
+    "fr": [
+     "Grande fatigue",
+     "Douleurs aux articulations",
+     "Rougeurs sur le visage, sensibilité au soleil"
+    ],
+    "en": [
+     "Severe tiredness",
+     "Joint pain",
+     "Redness on the face, sensitivity to sunlight"
+    ]
+   },
+   "specialistes": [
+    "medecine-interne",
+    "rhumatologie",
+    "dermatologie",
+    "nephrologie"
+   ]
+  },
+  {
+   "id": "lupus-cutane",
+   "categorie": "peau",
+   "nom": {
+    "fr": "Lupus cutané",
+    "en": "Cutaneous lupus"
+   },
+   "autresNoms": [],
+   "resume": {
+    "fr": "Un lupus qui touche seulement la peau. Le soleil peut le réveiller.",
+    "en": "A lupus that affects only the skin. Sunlight can trigger it."
+   },
+   "signes": {
+    "fr": [
+     "Plaques rouges sur les zones exposées au soleil",
+     "Parfois cicatrices ou perte de cheveux"
+    ],
+    "en": [
+     "Red patches on areas exposed to the sun",
+     "Sometimes scars or hair loss"
+    ]
+   },
+   "specialistes": [
+    "dermatologie"
+   ]
+  },
+  {
+   "id": "gougerot-sjogren",
+   "categorie": "connectivites",
+   "nom": {
+    "fr": "Syndrome de Gougerot-Sjögren",
+    "en": "Sjögren's disease"
+   },
+   "autresNoms": [
+    "Sjögren",
+    "SGS"
+   ],
+   "resume": {
+    "fr": "Le système de défense attaque surtout les glandes qui font les larmes et la salive. D'autres organes peuvent être touchés.",
+    "en": "The defence system mainly attacks the glands that make tears and saliva. Other organs can be affected."
+   },
+   "signes": {
+    "fr": [
+     "Yeux secs, sensation de sable dans les yeux",
+     "Bouche sèche, difficulté à avaler",
+     "Grande fatigue et douleurs"
+    ],
+    "en": [
+     "Dry eyes, gritty feeling in the eyes",
+     "Dry mouth, difficulty swallowing",
+     "Severe tiredness and pain"
+    ]
+   },
+   "specialistes": [
+    "medecine-interne",
+    "rhumatologie",
+    "ophtalmologie",
+    "dentiste"
+   ]
+  },
+  {
+   "id": "sclerodermie",
+   "categorie": "connectivites",
+   "nom": {
+    "fr": "Sclérodermie systémique",
+    "en": "Systemic sclerosis"
+   },
+   "autresNoms": [],
+   "resume": {
+    "fr": "La peau et parfois des organes internes deviennent plus durs et épais.",
+    "en": "The skin and sometimes internal organs become harder and thicker."
+   },
+   "signes": {
+    "fr": [
+     "Doigts qui deviennent blancs ou bleus au froid",
+     "Peau qui durcit, surtout aux mains",
+     "Reflux, essoufflement"
+    ],
+    "en": [
+     "Fingers turning white or blue in the cold",
+     "Hardening skin, especially on the hands",
+     "Reflux, shortness of breath"
+    ]
+   },
+   "specialistes": [
+    "medecine-interne",
+    "dermatologie",
+    "pneumologie"
+   ]
+  },
+  {
+   "id": "dermatomyosite",
+   "categorie": "connectivites",
+   "nom": {
+    "fr": "Dermatomyosite",
+    "en": "Dermatomyositis"
+   },
+   "autresNoms": [],
+   "resume": {
+    "fr": "Une inflammation des muscles et de la peau.",
+    "en": "Inflammation of the muscles and skin."
+   },
+   "signes": {
+    "fr": [
+     "Faiblesse des muscles des bras et des cuisses",
+     "Rougeurs sur les paupières ou les mains"
+    ],
+    "en": [
+     "Weakness in the arm and thigh muscles",
+     "Redness on the eyelids or hands"
+    ]
+   },
+   "specialistes": [
+    "medecine-interne",
+    "dermatologie",
+    "neurologie"
+   ]
+  },
+  {
+   "id": "myosites",
+   "categorie": "connectivites",
+   "nom": {
+    "fr": "Myosites (polymyosite et autres)",
+    "en": "Myositis (polymyositis and others)"
+   },
+   "autresNoms": [],
+   "resume": {
+    "fr": "Une inflammation des muscles qui les rend faibles.",
+    "en": "Inflammation of the muscles that makes them weak."
+   },
+   "signes": {
+    "fr": [
+     "Difficulté à monter les escaliers ou lever les bras",
+     "Douleurs musculaires",
+     "Fatigue"
+    ],
+    "en": [
+     "Difficulty climbing stairs or lifting the arms",
+     "Muscle pain",
+     "Tiredness"
+    ]
+   },
+   "specialistes": [
+    "medecine-interne",
+    "neurologie"
+   ]
+  },
+  {
+   "id": "connectivite-mixte",
+   "categorie": "connectivites",
+   "nom": {
+    "fr": "Connectivite mixte (syndrome de Sharp)",
+    "en": "Mixed connective tissue disease"
+   },
+   "autresNoms": [],
+   "resume": {
+    "fr": "Une maladie qui ressemble à plusieurs autres à la fois : lupus, sclérodermie, myosite.",
+    "en": "A disease that looks like several others at once: lupus, scleroderma, myositis."
+   },
+   "signes": {
+    "fr": [
+     "Doigts gonflés",
+     "Doigts blancs au froid",
+     "Douleurs aux articulations et aux muscles"
+    ],
+    "en": [
+     "Swollen fingers",
+     "Fingers turning white in the cold",
+     "Joint and muscle pain"
+    ]
+   },
+   "specialistes": [
+    "medecine-interne"
+   ]
+  },
+  {
+   "id": "antiphospholipides",
+   "categorie": "connectivites",
+   "nom": {
+    "fr": "Syndrome des antiphospholipides",
+    "en": "Antiphospholipid syndrome"
+   },
+   "autresNoms": [
+    "SAPL"
+   ],
+   "resume": {
+    "fr": "Le sang coagule trop facilement, ce qui peut former des caillots.",
+    "en": "The blood clots too easily, which can form clots."
+   },
+   "signes": {
+    "fr": [
+     "Caillots dans les veines ou les artères",
+     "Difficultés pendant la grossesse"
+    ],
+    "en": [
+     "Clots in the veins or arteries",
+     "Difficulties during pregnancy"
+    ]
+   },
+   "specialistes": [
+    "medecine-interne",
+    "hematologie"
+   ]
+  },
+  {
+   "id": "horton",
+   "categorie": "vaisseaux",
+   "nom": {
+    "fr": "Maladie de Horton (artérite à cellules géantes)",
+    "en": "Giant cell arteritis"
+   },
+   "autresNoms": [],
+   "resume": {
+    "fr": "Une inflammation des artères, surtout celles de la tête, en général après 50 ans. Un trouble de la vue est une urgence.",
+    "en": "Inflammation of the arteries, especially in the head, usually after the age of 50. A change in vision is an emergency."
+   },
+   "signes": {
+    "fr": [
+     "Mal de tête inhabituel",
+     "Douleur en mâchant",
+     "Troubles de la vue : appeler le 15"
+    ],
+    "en": [
+     "Unusual headache",
+     "Pain when chewing",
+     "Vision problems: call 15"
+    ]
+   },
+   "specialistes": [
+    "medecine-interne",
+    "ophtalmologie"
+   ]
+  },
+  {
+   "id": "takayasu",
+   "categorie": "vaisseaux",
+   "nom": {
+    "fr": "Maladie de Takayasu",
+    "en": "Takayasu arteritis"
+   },
+   "autresNoms": [],
+   "resume": {
+    "fr": "Une inflammation des grosses artères, plus fréquente chez les jeunes femmes.",
+    "en": "Inflammation of the large arteries, more common in young women."
+   },
+   "signes": {
+    "fr": [
+     "Fatigue",
+     "Douleurs dans les bras en effort",
+     "Tension différente entre les deux bras"
+    ],
+    "en": [
+     "Tiredness",
+     "Arm pain during effort",
+     "Different blood pressure in each arm"
+    ]
+   },
+   "specialistes": [
+    "medecine-interne",
+    "cardiologie"
+   ]
+  },
+  {
+   "id": "granulomatose-polyangeite",
+   "categorie": "vaisseaux",
+   "nom": {
+    "fr": "Granulomatose avec polyangéite",
+    "en": "Granulomatosis with polyangiitis"
+   },
+   "autresNoms": [
+    "Wegener"
+   ],
+   "resume": {
+    "fr": "Une inflammation des petits vaisseaux qui touche souvent le nez, les poumons et les reins.",
+    "en": "Inflammation of small blood vessels that often affects the nose, lungs and kidneys."
+   },
+   "signes": {
+    "fr": [
+     "Nez bouché ou qui saigne, croûtes",
+     "Toux",
+     "Fatigue, fièvre"
+    ],
+    "en": [
+     "Blocked or bleeding nose, crusts",
+     "Cough",
+     "Tiredness, fever"
+    ]
+   },
+   "specialistes": [
+    "medecine-interne",
+    "nephrologie",
+    "pneumologie"
+   ]
+  },
+  {
+   "id": "gepa",
+   "categorie": "vaisseaux",
+   "nom": {
+    "fr": "Granulomatose éosinophilique avec polyangéite",
+    "en": "Eosinophilic granulomatosis with polyangiitis"
+   },
+   "autresNoms": [
+    "Churg-Strauss",
+    "GEPA"
+   ],
+   "resume": {
+    "fr": "Une inflammation des petits vaisseaux, souvent chez des personnes qui ont de l'asthme.",
+    "en": "Inflammation of small blood vessels, often in people who have asthma."
+   },
+   "signes": {
+    "fr": [
+     "Asthme",
+     "Sinusite",
+     "Fourmillements dans les mains ou les pieds"
+    ],
+    "en": [
+     "Asthma",
+     "Sinusitis",
+     "Tingling in the hands or feet"
+    ]
+   },
+   "specialistes": [
+    "medecine-interne",
+    "pneumologie"
+   ]
+  },
+  {
+   "id": "polyangeite-microscopique",
+   "categorie": "vaisseaux",
+   "nom": {
+    "fr": "Polyangéite microscopique",
+    "en": "Microscopic polyangiitis"
+   },
+   "autresNoms": [],
+   "resume": {
+    "fr": "Une inflammation des tout petits vaisseaux, qui touche souvent les reins et les poumons.",
+    "en": "Inflammation of the tiniest blood vessels, often affecting the kidneys and lungs."
+   },
+   "signes": {
+    "fr": [
+     "Fatigue, fièvre, perte de poids",
+     "Sang dans les urines"
+    ],
+    "en": [
+     "Tiredness, fever, weight loss",
+     "Blood in the urine"
+    ]
+   },
+   "specialistes": [
+    "medecine-interne",
+    "nephrologie"
+   ]
+  },
+  {
+   "id": "behcet",
+   "categorie": "vaisseaux",
+   "nom": {
+    "fr": "Maladie de Behçet",
+    "en": "Behçet's disease"
+   },
+   "autresNoms": [],
+   "resume": {
+    "fr": "Une inflammation des vaisseaux qui donne souvent des aphtes à répétition.",
+    "en": "Inflammation of blood vessels that often causes repeated mouth ulcers."
+   },
+   "signes": {
+    "fr": [
+     "Aphtes dans la bouche ou sur les parties intimes",
+     "Yeux rouges ou vue floue",
+     "Boutons sur la peau"
+    ],
+    "en": [
+     "Ulcers in the mouth or genitals",
+     "Red eyes or blurred vision",
+     "Skin spots"
+    ]
+   },
+   "specialistes": [
+    "medecine-interne",
+    "ophtalmologie",
+    "dermatologie"
+   ]
+  },
+  {
+   "id": "periarterite-noueuse",
+   "categorie": "vaisseaux",
+   "nom": {
+    "fr": "Périartérite noueuse",
+    "en": "Polyarteritis nodosa"
+   },
+   "autresNoms": [],
+   "resume": {
+    "fr": "Une inflammation des artères moyennes, qui peut toucher la peau, les nerfs et d'autres organes.",
+    "en": "Inflammation of medium-sized arteries, which can affect the skin, nerves and other organs."
+   },
+   "signes": {
+    "fr": [
+     "Fièvre, perte de poids",
+     "Douleurs musculaires",
+     "Nodules sous la peau"
+    ],
+    "en": [
+     "Fever, weight loss",
+     "Muscle pain",
+     "Lumps under the skin"
+    ]
+   },
+   "specialistes": [
+    "medecine-interne"
+   ]
+  },
+  {
+   "id": "kawasaki",
+   "categorie": "vaisseaux",
+   "nom": {
+    "fr": "Maladie de Kawasaki",
+    "en": "Kawasaki disease"
+   },
+   "autresNoms": [],
+   "resume": {
+    "fr": "Une inflammation des vaisseaux chez le jeune enfant, avec une forte fièvre. C'est une urgence médicale.",
+    "en": "Inflammation of blood vessels in young children, with high fever. It is a medical emergency."
+   },
+   "signes": {
+    "fr": [
+     "Fièvre de plus de 5 jours",
+     "Yeux rouges, lèvres rouges et sèches",
+     "Mains et pieds gonflés"
+    ],
+    "en": [
+     "Fever for more than 5 days",
+     "Red eyes, red dry lips",
+     "Swollen hands and feet"
+    ]
+   },
+   "specialistes": [
+    "medecin-traitant",
+    "cardiologie"
+   ]
+  },
+  {
+   "id": "coeliaque",
+   "categorie": "digestif",
+   "nom": {
+    "fr": "Maladie cœliaque",
+    "en": "Coeliac disease"
+   },
+   "autresNoms": [
+    "Intolérance au gluten"
+   ],
+   "resume": {
+    "fr": "Le gluten (dans le blé, l'orge, le seigle) abîme l'intestin.",
+    "en": "Gluten (in wheat, barley, rye) damages the intestine."
+   },
+   "signes": {
+    "fr": [
+     "Ventre gonflé, diarrhée ou constipation",
+     "Fatigue, anémie",
+     "Perte de poids"
+    ],
+    "en": [
+     "Bloated stomach, diarrhoea or constipation",
+     "Tiredness, anaemia",
+     "Weight loss"
+    ]
+   },
+   "specialistes": [
+    "gastro-enterologie"
+   ]
+  },
+  {
+   "id": "crohn",
+   "categorie": "digestif",
+   "nom": {
+    "fr": "Maladie de Crohn",
+    "en": "Crohn's disease"
+   },
+   "autresNoms": [
+    "MICI"
+   ],
+   "resume": {
+    "fr": "Une inflammation chronique qui peut toucher tout le tube digestif.",
+    "en": "A chronic inflammation that can affect the whole digestive tract."
+   },
+   "signes": {
+    "fr": [
+     "Douleurs au ventre",
+     "Diarrhée",
+     "Fatigue, perte de poids"
+    ],
+    "en": [
+     "Stomach pain",
+     "Diarrhoea",
+     "Tiredness, weight loss"
+    ]
+   },
+   "specialistes": [
+    "gastro-enterologie"
+   ]
+  },
+  {
+   "id": "rch",
+   "categorie": "digestif",
+   "nom": {
+    "fr": "Rectocolite hémorragique",
+    "en": "Ulcerative colitis"
+   },
+   "autresNoms": [
+    "RCH",
+    "MICI"
+   ],
+   "resume": {
+    "fr": "Une inflammation chronique du côlon et du rectum.",
+    "en": "A chronic inflammation of the colon and rectum."
+   },
+   "signes": {
+    "fr": [
+     "Diarrhée avec du sang",
+     "Envies pressantes d'aller aux toilettes",
+     "Douleurs au ventre"
+    ],
+    "en": [
+     "Diarrhoea with blood",
+     "Urgent need to go to the toilet",
+     "Stomach pain"
+    ]
+   },
+   "specialistes": [
+    "gastro-enterologie"
+   ]
+  },
+  {
+   "id": "hepatite-auto-immune",
+   "categorie": "digestif",
+   "nom": {
+    "fr": "Hépatite auto-immune",
+    "en": "Autoimmune hepatitis"
+   },
+   "autresNoms": [],
+   "resume": {
+    "fr": "Le système de défense attaque le foie.",
+    "en": "The defence system attacks the liver."
+   },
+   "signes": {
+    "fr": [
+     "Fatigue",
+     "Peau ou yeux jaunes",
+     "Parfois aucun signe"
+    ],
+    "en": [
+     "Tiredness",
+     "Yellow skin or eyes",
+     "Sometimes no signs"
+    ]
+   },
+   "specialistes": [
+    "gastro-enterologie"
+   ]
+  },
+  {
+   "id": "cholangite-biliaire",
+   "categorie": "digestif",
+   "nom": {
+    "fr": "Cholangite biliaire primitive",
+    "en": "Primary biliary cholangitis"
+   },
+   "autresNoms": [
+    "CBP"
+   ],
+   "resume": {
+    "fr": "Les petits canaux de la bile, dans le foie, sont abîmés peu à peu.",
+    "en": "The small bile ducts in the liver are slowly damaged."
+   },
+   "signes": {
+    "fr": [
+     "Fatigue",
+     "Démangeaisons",
+     "Yeux et bouche secs"
+    ],
+    "en": [
+     "Tiredness",
+     "Itching",
+     "Dry eyes and mouth"
+    ]
+   },
+   "specialistes": [
+    "gastro-enterologie"
+   ]
+  },
+  {
+   "id": "cholangite-sclerosante",
+   "categorie": "digestif",
+   "nom": {
+    "fr": "Cholangite sclérosante primitive",
+    "en": "Primary sclerosing cholangitis"
+   },
+   "autresNoms": [
+    "CSP"
+   ],
+   "resume": {
+    "fr": "Les canaux de la bile deviennent étroits. Elle est souvent liée aux maladies de l'intestin.",
+    "en": "The bile ducts become narrow. It is often linked to bowel diseases."
+   },
+   "signes": {
+    "fr": [
+     "Fatigue",
+     "Démangeaisons",
+     "Peau ou yeux jaunes"
+    ],
+    "en": [
+     "Tiredness",
+     "Itching",
+     "Yellow skin or eyes"
+    ]
+   },
+   "specialistes": [
+    "gastro-enterologie"
+   ]
+  },
+  {
+   "id": "biermer",
+   "categorie": "sang",
+   "nom": {
+    "fr": "Anémie de Biermer",
+    "en": "Pernicious anaemia"
+   },
+   "autresNoms": [
+    "Gastrite auto-immune"
+   ],
+   "resume": {
+    "fr": "Le corps n'absorbe plus bien la vitamine B12, ce qui donne une anémie.",
+    "en": "The body no longer absorbs vitamin B12 well, which causes anaemia."
+   },
+   "signes": {
+    "fr": [
+     "Fatigue, pâleur",
+     "Essoufflement",
+     "Fourmillements, langue douloureuse"
+    ],
+    "en": [
+     "Tiredness, paleness",
+     "Shortness of breath",
+     "Tingling, sore tongue"
+    ]
+   },
+   "specialistes": [
+    "medecin-traitant",
+    "hematologie",
+    "gastro-enterologie"
+   ]
+  },
+  {
+   "id": "diabete-type-1",
+   "categorie": "glandes",
+   "nom": {
+    "fr": "Diabète de type 1",
+    "en": "Type 1 diabetes"
+   },
+   "autresNoms": [
+    "DT1"
+   ],
+   "resume": {
+    "fr": "Le système de défense détruit les cellules qui fabriquent l'insuline. Le corps ne peut plus régler le sucre dans le sang.",
+    "en": "The defence system destroys the cells that make insulin. The body can no longer control blood sugar."
+   },
+   "signes": {
+    "fr": [
+     "Soif intense, uriner souvent",
+     "Perte de poids",
+     "Grande fatigue"
+    ],
+    "en": [
+     "Intense thirst, urinating often",
+     "Weight loss",
+     "Severe tiredness"
+    ]
+   },
+   "specialistes": [
+    "endocrinologie",
+    "medecin-traitant"
+   ]
+  },
+  {
+   "id": "hashimoto",
+   "categorie": "glandes",
+   "nom": {
+    "fr": "Thyroïdite de Hashimoto",
+    "en": "Hashimoto's thyroiditis"
+   },
+   "autresNoms": [],
+   "resume": {
+    "fr": "Le système de défense attaque la thyroïde, qui fonctionne alors au ralenti.",
+    "en": "The defence system attacks the thyroid, which then works too slowly."
+   },
+   "signes": {
+    "fr": [
+     "Fatigue, frilosité",
+     "Prise de poids",
+     "Peau sèche, constipation"
+    ],
+    "en": [
+     "Tiredness, feeling cold",
+     "Weight gain",
+     "Dry skin, constipation"
+    ]
+   },
+   "specialistes": [
+    "endocrinologie",
+    "medecin-traitant"
+   ]
+  },
+  {
+   "id": "basedow",
+   "categorie": "glandes",
+   "nom": {
+    "fr": "Maladie de Basedow",
+    "en": "Graves' disease"
+   },
+   "autresNoms": [
+    "Graves"
+   ],
+   "resume": {
+    "fr": "La thyroïde travaille trop, poussée par le système de défense.",
+    "en": "The thyroid works too hard, pushed by the defence system."
+   },
+   "signes": {
+    "fr": [
+     "Cœur qui bat vite",
+     "Perte de poids, nervosité",
+     "Yeux gonflés ou qui ressortent"
+    ],
+    "en": [
+     "Fast heartbeat",
+     "Weight loss, nervousness",
+     "Swollen or bulging eyes"
+    ]
+   },
+   "specialistes": [
+    "endocrinologie",
+    "ophtalmologie"
+   ]
+  },
+  {
+   "id": "addison",
+   "categorie": "glandes",
+   "nom": {
+    "fr": "Maladie d'Addison",
+    "en": "Addison's disease"
+   },
+   "autresNoms": [
+    "Insuffisance surrénale"
+   ],
+   "resume": {
+    "fr": "Les glandes surrénales ne fabriquent plus assez d'hormones vitales. Il existe une carte d'urgence à garder sur soi.",
+    "en": "The adrenal glands no longer make enough vital hormones. There is an emergency card to carry."
+   },
+   "signes": {
+    "fr": [
+     "Grande fatigue",
+     "Tension basse, vertiges",
+     "Peau plus foncée"
+    ],
+    "en": [
+     "Severe tiredness",
+     "Low blood pressure, dizziness",
+     "Darker skin"
+    ]
+   },
+   "specialistes": [
+    "endocrinologie"
+   ]
+  },
+  {
+   "id": "polyendocrinopathie",
+   "categorie": "glandes",
+   "nom": {
+    "fr": "Polyendocrinopathie auto-immune",
+    "en": "Autoimmune polyendocrine syndrome"
+   },
+   "autresNoms": [],
+   "resume": {
+    "fr": "Plusieurs glandes sont touchées en même temps (thyroïde, surrénales, pancréas…).",
+    "en": "Several glands are affected at the same time (thyroid, adrenals, pancreas…)."
+   },
+   "signes": {
+    "fr": [
+     "Signes variés selon les glandes touchées",
+     "Fatigue"
+    ],
+    "en": [
+     "Various signs depending on the glands affected",
+     "Tiredness"
+    ]
+   },
+   "specialistes": [
+    "endocrinologie"
+   ]
+  },
+  {
+   "id": "psoriasis",
+   "categorie": "peau",
+   "nom": {
+    "fr": "Psoriasis",
+    "en": "Psoriasis"
+   },
+   "autresNoms": [],
+   "resume": {
+    "fr": "La peau se renouvelle trop vite et forme des plaques. Ce n'est pas contagieux.",
+    "en": "The skin renews itself too quickly and forms patches. It is not contagious."
+   },
+   "signes": {
+    "fr": [
+     "Plaques rouges avec des squames blanches",
+     "Démangeaisons",
+     "Ongles abîmés"
+    ],
+    "en": [
+     "Red patches with white scales",
+     "Itching",
+     "Damaged nails"
+    ]
+   },
+   "specialistes": [
+    "dermatologie"
+   ]
+  },
+  {
+   "id": "vitiligo",
+   "categorie": "peau",
+   "nom": {
+    "fr": "Vitiligo",
+    "en": "Vitiligo"
+   },
+   "autresNoms": [],
+   "resume": {
+    "fr": "Des taches blanches apparaissent car la peau perd sa couleur à certains endroits. Ce n'est pas contagieux.",
+    "en": "White patches appear because the skin loses its colour in some places. It is not contagious."
+   },
+   "signes": {
+    "fr": [
+     "Taches blanches sur la peau",
+     "Poils blancs à ces endroits"
+    ],
+    "en": [
+     "White patches on the skin",
+     "White hair in these places"
+    ]
+   },
+   "specialistes": [
+    "dermatologie"
+   ]
+  },
+  {
+   "id": "pelade",
+   "categorie": "peau",
+   "nom": {
+    "fr": "Pelade",
+    "en": "Alopecia areata"
+   },
+   "autresNoms": [],
+   "resume": {
+    "fr": "Les cheveux ou les poils tombent par plaques rondes.",
+    "en": "Hair falls out in round patches."
+   },
+   "signes": {
+    "fr": [
+     "Plaques sans cheveux",
+     "Parfois perte des sourcils ou des cils"
+    ],
+    "en": [
+     "Patches without hair",
+     "Sometimes loss of eyebrows or eyelashes"
+    ]
+   },
+   "specialistes": [
+    "dermatologie"
+   ]
+  },
+  {
+   "id": "pemphigus",
+   "categorie": "peau",
+   "nom": {
+    "fr": "Pemphigus",
+    "en": "Pemphigus"
+   },
+   "autresNoms": [],
+   "resume": {
+    "fr": "Des bulles fragiles apparaissent sur la peau et dans la bouche.",
+    "en": "Fragile blisters appear on the skin and in the mouth."
+   },
+   "signes": {
+    "fr": [
+     "Bulles qui se percent facilement",
+     "Plaies dans la bouche"
+    ],
+    "en": [
+     "Blisters that burst easily",
+     "Sores in the mouth"
+    ]
+   },
+   "specialistes": [
+    "dermatologie"
+   ]
+  },
+  {
+   "id": "pemphigoide",
+   "categorie": "peau",
+   "nom": {
+    "fr": "Pemphigoïde bulleuse",
+    "en": "Bullous pemphigoid"
+   },
+   "autresNoms": [],
+   "resume": {
+    "fr": "Des bulles et des démangeaisons, surtout chez les personnes âgées.",
+    "en": "Blisters and itching, mostly in older people."
+   },
+   "signes": {
+    "fr": [
+     "Grosses bulles tendues",
+     "Fortes démangeaisons"
+    ],
+    "en": [
+     "Large tense blisters",
+     "Strong itching"
+    ]
+   },
+   "specialistes": [
+    "dermatologie"
+   ]
+  },
+  {
+   "id": "dermatite-herpetiforme",
+   "categorie": "peau",
+   "nom": {
+    "fr": "Dermatite herpétiforme",
+    "en": "Dermatitis herpetiformis"
+   },
+   "autresNoms": [],
+   "resume": {
+    "fr": "Des petites bulles qui grattent beaucoup, liées à la maladie cœliaque.",
+    "en": "Small very itchy blisters, linked to coeliac disease."
+   },
+   "signes": {
+    "fr": [
+     "Petites bulles sur les coudes, genoux, fesses",
+     "Démangeaisons fortes"
+    ],
+    "en": [
+     "Small blisters on elbows, knees, buttocks",
+     "Strong itching"
+    ]
+   },
+   "specialistes": [
+    "dermatologie",
+    "gastro-enterologie"
+   ]
+  },
+  {
+   "id": "lichen-sclereux",
+   "categorie": "peau",
+   "nom": {
+    "fr": "Lichen scléreux",
+    "en": "Lichen sclerosus"
+   },
+   "autresNoms": [],
+   "resume": {
+    "fr": "La peau devient blanche, fine et fragile, souvent sur les parties intimes.",
+    "en": "The skin becomes white, thin and fragile, often on the genitals."
+   },
+   "signes": {
+    "fr": [
+     "Démangeaisons",
+     "Peau blanche et fragile"
+    ],
+    "en": [
+     "Itching",
+     "White, fragile skin"
+    ]
+   },
+   "specialistes": [
+    "dermatologie"
+   ]
+  },
+  {
+   "id": "sclerose-en-plaques",
+   "categorie": "nerfs",
+   "nom": {
+    "fr": "Sclérose en plaques",
+    "en": "Multiple sclerosis"
+   },
+   "autresNoms": [
+    "SEP"
+   ],
+   "resume": {
+    "fr": "Le système de défense abîme la gaine qui protège les nerfs, dans le cerveau et la moelle épinière.",
+    "en": "The defence system damages the sheath that protects the nerves in the brain and spinal cord."
+   },
+   "signes": {
+    "fr": [
+     "Grande fatigue",
+     "Troubles de la vue",
+     "Fourmillements, difficulté à marcher"
+    ],
+    "en": [
+     "Severe tiredness",
+     "Vision problems",
+     "Tingling, difficulty walking"
+    ]
+   },
+   "specialistes": [
+    "neurologie"
+   ]
+  },
+  {
+   "id": "neuromyelite-optique",
+   "categorie": "nerfs",
+   "nom": {
+    "fr": "Neuromyélite optique",
+    "en": "Neuromyelitis optica"
+   },
+   "autresNoms": [
+    "NMO",
+    "Maladie de Devic"
+   ],
+   "resume": {
+    "fr": "Une inflammation qui touche surtout les nerfs des yeux et la moelle épinière.",
+    "en": "Inflammation that mainly affects the optic nerves and the spinal cord."
+   },
+   "signes": {
+    "fr": [
+     "Baisse de la vue",
+     "Faiblesse des jambes"
+    ],
+    "en": [
+     "Loss of vision",
+     "Weakness in the legs"
+    ]
+   },
+   "specialistes": [
+    "neurologie",
+    "ophtalmologie"
+   ]
+  },
+  {
+   "id": "myasthenie",
+   "categorie": "nerfs",
+   "nom": {
+    "fr": "Myasthénie",
+    "en": "Myasthenia gravis"
+   },
+   "autresNoms": [],
+   "resume": {
+    "fr": "Le message entre les nerfs et les muscles passe mal. Les muscles se fatiguent vite.",
+    "en": "Messages between nerves and muscles pass badly. Muscles tire quickly."
+   },
+   "signes": {
+    "fr": [
+     "Paupière qui tombe, vision double",
+     "Faiblesse qui augmente dans la journée",
+     "Difficulté à avaler ou parler"
+    ],
+    "en": [
+     "Drooping eyelid, double vision",
+     "Weakness that increases during the day",
+     "Difficulty swallowing or speaking"
+    ]
+   },
+   "specialistes": [
+    "neurologie"
+   ]
+  },
+  {
+   "id": "guillain-barre",
+   "categorie": "nerfs",
+   "nom": {
+    "fr": "Syndrome de Guillain-Barré",
+    "en": "Guillain-Barré syndrome"
+   },
+   "autresNoms": [],
+   "resume": {
+    "fr": "Une inflammation brutale des nerfs. C'est une urgence médicale.",
+    "en": "A sudden inflammation of the nerves. It is a medical emergency."
+   },
+   "signes": {
+    "fr": [
+     "Faiblesse qui monte des jambes vers les bras",
+     "Fourmillements"
+    ],
+    "en": [
+     "Weakness rising from the legs to the arms",
+     "Tingling"
+    ]
+   },
+   "specialistes": [
+    "neurologie"
+   ]
+  },
+  {
+   "id": "pidc",
+   "categorie": "nerfs",
+   "nom": {
+    "fr": "Polyradiculonévrite inflammatoire démyélinisante chronique",
+    "en": "Chronic inflammatory demyelinating polyneuropathy"
+   },
+   "autresNoms": [
+    "PIDC",
+    "CIDP"
+   ],
+   "resume": {
+    "fr": "Une inflammation des nerfs des bras et des jambes, qui dure dans le temps.",
+    "en": "A long-lasting inflammation of the nerves in the arms and legs."
+   },
+   "signes": {
+    "fr": [
+     "Faiblesse des bras et des jambes",
+     "Fourmillements, perte de sensations"
+    ],
+    "en": [
+     "Weakness in the arms and legs",
+     "Tingling, loss of feeling"
+    ]
+   },
+   "specialistes": [
+    "neurologie"
+   ]
+  },
+  {
+   "id": "encephalite-auto-immune",
+   "categorie": "nerfs",
+   "nom": {
+    "fr": "Encéphalite auto-immune",
+    "en": "Autoimmune encephalitis"
+   },
+   "autresNoms": [],
+   "resume": {
+    "fr": "Le système de défense attaque le cerveau. C'est une urgence médicale.",
+    "en": "The defence system attacks the brain. It is a medical emergency."
+   },
+   "signes": {
+    "fr": [
+     "Changement de comportement",
+     "Troubles de la mémoire",
+     "Convulsions"
+    ],
+    "en": [
+     "Change in behaviour",
+     "Memory problems",
+     "Seizures"
+    ]
+   },
+   "specialistes": [
+    "neurologie"
+   ]
+  },
+  {
+   "id": "pti",
+   "categorie": "sang",
+   "nom": {
+    "fr": "Purpura thrombopénique immunologique",
+    "en": "Immune thrombocytopenia"
+   },
+   "autresNoms": [
+    "PTI"
+   ],
+   "resume": {
+    "fr": "Le système de défense détruit les plaquettes, qui servent à arrêter les saignements.",
+    "en": "The defence system destroys platelets, which help stop bleeding."
+   },
+   "signes": {
+    "fr": [
+     "Bleus faciles",
+     "Petits points rouges sur la peau",
+     "Saignements du nez ou des gencives"
+    ],
+    "en": [
+     "Easy bruising",
+     "Small red dots on the skin",
+     "Nose or gum bleeding"
+    ]
+   },
+   "specialistes": [
+    "hematologie"
+   ]
+  },
+  {
+   "id": "ahai",
+   "categorie": "sang",
+   "nom": {
+    "fr": "Anémie hémolytique auto-immune",
+    "en": "Autoimmune haemolytic anaemia"
+   },
+   "autresNoms": [
+    "AHAI"
+   ],
+   "resume": {
+    "fr": "Le système de défense détruit les globules rouges.",
+    "en": "The defence system destroys red blood cells."
+   },
+   "signes": {
+    "fr": [
+     "Fatigue, pâleur",
+     "Essoufflement",
+     "Urines foncées, yeux jaunes"
+    ],
+    "en": [
+     "Tiredness, paleness",
+     "Shortness of breath",
+     "Dark urine, yellow eyes"
+    ]
+   },
+   "specialistes": [
+    "hematologie"
+   ]
+  },
+  {
+   "id": "neutropenie-auto-immune",
+   "categorie": "sang",
+   "nom": {
+    "fr": "Neutropénie auto-immune",
+    "en": "Autoimmune neutropenia"
+   },
+   "autresNoms": [],
+   "resume": {
+    "fr": "Le système de défense détruit certains globules blancs. Les infections sont plus fréquentes.",
+    "en": "The defence system destroys some white blood cells. Infections are more frequent."
+   },
+   "signes": {
+    "fr": [
+     "Infections à répétition",
+     "Aphtes, fièvre"
+    ],
+    "en": [
+     "Repeated infections",
+     "Mouth ulcers, fever"
+    ]
+   },
+   "specialistes": [
+    "hematologie"
+   ]
+  },
+  {
+   "id": "berger",
+   "categorie": "reins",
+   "nom": {
+    "fr": "Néphropathie à IgA (maladie de Berger)",
+    "en": "IgA nephropathy"
+   },
+   "autresNoms": [],
+   "resume": {
+    "fr": "Des anticorps se déposent dans les reins et les abîment peu à peu.",
+    "en": "Antibodies build up in the kidneys and slowly damage them."
+   },
+   "signes": {
+    "fr": [
+     "Sang dans les urines",
+     "Urines mousseuses",
+     "Tension élevée"
+    ],
+    "en": [
+     "Blood in the urine",
+     "Foamy urine",
+     "High blood pressure"
+    ]
+   },
+   "specialistes": [
+    "nephrologie"
+   ]
+  },
+  {
+   "id": "glomerulonephrite-extramembraneuse",
+   "categorie": "reins",
+   "nom": {
+    "fr": "Glomérulonéphrite extramembraneuse",
+    "en": "Membranous nephropathy"
+   },
+   "autresNoms": [],
+   "resume": {
+    "fr": "Les filtres des reins sont abîmés et laissent passer des protéines.",
+    "en": "The kidney filters are damaged and let proteins through."
+   },
+   "signes": {
+    "fr": [
+     "Jambes ou paupières gonflées",
+     "Urines mousseuses"
+    ],
+    "en": [
+     "Swollen legs or eyelids",
+     "Foamy urine"
+    ]
+   },
+   "specialistes": [
+    "nephrologie"
+   ]
+  },
+  {
+   "id": "goodpasture",
+   "categorie": "reins",
+   "nom": {
+    "fr": "Syndrome de Goodpasture",
+    "en": "Goodpasture syndrome"
+   },
+   "autresNoms": [],
+   "resume": {
+    "fr": "Le système de défense attaque les reins et les poumons. C'est une urgence médicale.",
+    "en": "The defence system attacks the kidneys and lungs. It is a medical emergency."
+   },
+   "signes": {
+    "fr": [
+     "Crachats de sang",
+     "Sang dans les urines",
+     "Fatigue"
+    ],
+    "en": [
+     "Coughing up blood",
+     "Blood in the urine",
+     "Tiredness"
+    ]
+   },
+   "specialistes": [
+    "nephrologie",
+    "pneumologie"
+   ]
+  },
+  {
+   "id": "uveite",
+   "categorie": "yeux",
+   "nom": {
+    "fr": "Uvéite",
+    "en": "Uveitis"
+   },
+   "autresNoms": [],
+   "resume": {
+    "fr": "Une inflammation à l'intérieur de l'œil. Un œil rouge et douloureux doit être vu vite par un médecin.",
+    "en": "Inflammation inside the eye. A red, painful eye must be seen quickly by a doctor."
+   },
+   "signes": {
+    "fr": [
+     "Œil rouge et douloureux",
+     "Vue floue",
+     "Gêne à la lumière"
+    ],
+    "en": [
+     "Red, painful eye",
+     "Blurred vision",
+     "Sensitivity to light"
+    ]
+   },
+   "specialistes": [
+    "ophtalmologie"
+   ]
+  },
+  {
+   "id": "sarcoidose",
+   "categorie": "autres",
+   "nom": {
+    "fr": "Sarcoïdose",
+    "en": "Sarcoidosis"
+   },
+   "autresNoms": [],
+   "resume": {
+    "fr": "Des petits amas de cellules inflammatoires se forment dans des organes, souvent les poumons.",
+    "en": "Small clusters of inflammatory cells form in organs, often the lungs."
+   },
+   "signes": {
+    "fr": [
+     "Toux, essoufflement",
+     "Fatigue",
+     "Boutons ou nodules sur la peau"
+    ],
+    "en": [
+     "Cough, shortness of breath",
+     "Tiredness",
+     "Skin spots or lumps"
+    ]
+   },
+   "specialistes": [
+    "pneumologie",
+    "medecine-interne"
+   ]
+  },
+  {
+   "id": "fibrose-retroperitoneale",
+   "categorie": "autres",
+   "nom": {
+    "fr": "Maladie associée aux IgG4",
+    "en": "IgG4-related disease"
+   },
+   "autresNoms": [],
+   "resume": {
+    "fr": "Une inflammation qui fait gonfler un ou plusieurs organes (pancréas, glandes salivaires…).",
+    "en": "Inflammation that makes one or more organs swell (pancreas, salivary glands…)."
+   },
+   "signes": {
+    "fr": [
+     "Gonflement des glandes",
+     "Signes variés selon l'organe touché"
+    ],
+    "en": [
+     "Swollen glands",
+     "Various signs depending on the organ"
+    ]
+   },
+   "specialistes": [
+    "medecine-interne"
+   ]
+  },
+  {
+   "id": "autre",
+   "categorie": "autres",
+   "nom": {
+    "fr": "Autre maladie (non listée)",
+    "en": "Other condition (not listed)"
+   },
+   "autresNoms": [],
+   "resume": {
+    "fr": "Ta maladie n'est pas dans la liste ? Tu peux écrire son nom dans « Mes maladies ».",
+    "en": "Your condition is not in the list? You can write its name in \"My conditions\"."
+   },
+   "signes": {
+    "fr": [],
+    "en": []
+   },
+   "specialistes": [
+    "medecin-traitant"
+   ]
+  },
+  {
+   "id": "diagnostic-en-cours",
+   "categorie": "autres",
+   "nom": {
+    "fr": "Diagnostic en cours",
+    "en": "Diagnosis in progress"
+   },
+   "autresNoms": [],
+   "resume": {
+    "fr": "Tu n'as pas encore de diagnostic. C'est souvent long, et c'est difficile. Immuna t'aide à noter tes symptômes pour en parler avec ton médecin.",
+    "en": "You don't have a diagnosis yet. It often takes a long time, and it is hard. Immuna helps you note your symptoms to talk about them with your doctor."
+   },
+   "signes": {
+    "fr": [],
+    "en": []
+   },
+   "specialistes": [
+    "medecin-traitant",
+    "medecine-interne"
+   ]
+  }
+ ]
+}

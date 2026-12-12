@@ -116,3 +116,79 @@ export function listeDeroulante({ id, libelle, options, valeur, aide = "" }) {
       ${aide ? `<span class="aide" id="${id}-aide">${echapper(aide)}</span>` : ""}
     </div>`;
 }
+
+/**
+ * Champ de saisie avec libellé, aide et zone d'erreur, reliés pour les
+ * lecteurs d'écran. Mentionne « obligatoire » ou « facultatif ».
+ * @param {object} o
+ * @param {string} o.id
+ * @param {string} o.libelle
+ * @param {string} [o.valeur]
+ * @param {string} [o.type]          text, tel, date, time, number…
+ * @param {string} [o.aide]
+ * @param {boolean} [o.obligatoire]
+ * @param {boolean} [o.multiligne]   zone de texte sur plusieurs lignes
+ * @param {string} [o.autocomplete]
+ * @param {string} [o.inputmode]
+ * @param {string} [o.attributs]     attributs supplémentaires (ex. 'min="1"')
+ */
+export function champTexte({ id, libelle, valeur = "", type = "text", aide = "", obligatoire = false, multiligne = false, autocomplete = "off", inputmode = "", attributs = "" }) {
+  const decrit = [aide ? `${id}-aide` : "", `${id}-erreur`].filter(Boolean).join(" ");
+  const communs = `id="${id}" name="${id}" aria-describedby="${decrit}" autocomplete="${autocomplete}"
+    ${obligatoire ? 'required aria-required="true"' : ""} ${inputmode ? `inputmode="${inputmode}"` : ""} ${attributs}`;
+  return `
+    <div class="champ">
+      <label for="${id}">${echapper(libelle)}${obligatoire
+        ? ` <span class="obligatoire">(${echapper(t("commun.obligatoire"))})</span>`
+        : ` <span class="texte-secondaire petit">(${echapper(t("commun.facultatif"))})</span>`}</label>
+      ${multiligne
+        ? `<textarea ${communs} rows="3">${echapper(valeur)}</textarea>`
+        : `<input type="${type}" ${communs} value="${echapper(valeur)}">`}
+      ${aide ? `<span class="aide" id="${id}-aide">${echapper(aide)}</span>` : ""}
+      <span class="erreur" id="${id}-erreur" hidden></span>
+    </div>`;
+}
+
+/** Affiche (message) ou efface (message vide) l'erreur d'un champ */
+export function marquerErreur(racine, id, message) {
+  const entree = racine.querySelector(`#${id}`);
+  const zoneErreur = racine.querySelector(`#${id}-erreur`);
+  if (!entree || !zoneErreur) return;
+  if (message) {
+    entree.setAttribute("aria-invalid", "true");
+    zoneErreur.innerHTML = `<span aria-hidden="true">⚠️ </span>${echapper(message)}`;
+    zoneErreur.hidden = false;
+  } else {
+    entree.removeAttribute("aria-invalid");
+    zoneErreur.hidden = true;
+    zoneErreur.textContent = "";
+  }
+}
+
+/**
+ * Vérifie un formulaire : affiche les erreurs sous les champs et un
+ * résumé en haut (élément #resume-erreurs), puis place le focus.
+ * @param {HTMLElement} racine
+ * @param {Array<[string, string]>} erreurs  liste de [idDuChamp, message]
+ * @param {string[]} champs  tous les champs vérifiés (pour effacer les anciennes erreurs)
+ * @returns {boolean} vrai s'il n'y a aucune erreur
+ */
+export function verifierFormulaire(racine, erreurs, champs) {
+  champs.forEach((id) => marquerErreur(racine, id, erreurs.find(([c]) => c === id)?.[1]));
+  const resume = racine.querySelector("#resume-erreurs");
+  if (!erreurs.length) { if (resume) resume.hidden = true; return true; }
+  if (resume) {
+    resume.innerHTML = `<p><strong>${echapper(t("commun.erreursTitre", { n: erreurs.length }))}</strong></p>
+      <ul>${erreurs.map(([c, msg]) => `<li><a href="#${c}" data-champ="${c}">${echapper(msg)}</a></li>`).join("")}</ul>`;
+    resume.hidden = false;
+    resume.querySelectorAll("[data-champ]").forEach((lien) => lien.addEventListener("click", (ev) => {
+      ev.preventDefault(); // le # sert à la navigation : on place juste le focus
+      racine.querySelector(`#${lien.dataset.champ}`)?.focus();
+    }));
+  }
+  racine.querySelector(`#${erreurs[0][0]}`)?.focus();
+  return false;
+}
+
+/** Zone du résumé des erreurs, à placer au-dessus du formulaire */
+export const zoneErreurs = () => `<div id="resume-erreurs" class="resume-erreurs" role="alert" tabindex="-1" hidden></div>`;

@@ -37,7 +37,11 @@ immuna/
 │   ├── territoires.json    ← territoires (Hexagone et Outre-mer)
 │   ├── urgences.json       ← numéros d'urgence et d'aide
 │   ├── medecins.json       ← « Trouver un médecin » : liens, spécialités, hôpitaux
-│   ├── suivi.json          ← saisie du jour : échelles, symptômes, idées « Ce qui m'aide »
+│   ├── suivi.json          ← saisie du jour : échelles, symptômes, idées, activités (cuillères)
+│   ├── maladies.json       ← répertoire des maladies (58 fiches, 11 familles)
+│   ├── fiches.json         ← fiches d'information et fiches pour l'entourage
+│   ├── associations.json   ← annuaire des associations et services
+│   ├── temoignages.json    ← témoignages (EXEMPLES fictifs pour l'instant)
 │   └── messages-du-jour.json
 │
 ├── i18n/                   ← 🌍 LES TEXTES DE L'INTERFACE
@@ -54,6 +58,10 @@ immuna/
 │   ├── a11y.js             ← outils d'accessibilité
 │   ├── installation.js     ← bouton « Installer l'application »
 │   ├── natif.js            ← détecte l'application Android
+│   ├── collection.js       ← listes enregistrées (traitements, rendez-vous…)
+│   ├── fichiers.js         ← enregistrer / partager un fichier
+│   ├── pdf.js              ← fabrique le résumé PDF (sans internet)
+│   ├── verrou.js           ← code PIN et écran de verrouillage
 │   └── dom.js              ← petits outils
 │
 ├── components/             ← 🧩 pièces réutilisables (logo, interrupteur, listes…)
@@ -61,7 +69,9 @@ immuna/
     ├── accueil/  suivi/  sante/  ressources/  profil/
     ├── premier-lancement/  parametres/  mode-poussee/  rappels/
     ├── urgences/  trouver-medecin/  medecins/
-    ├── saisie/  journal/  ce-qui-m-aide/
+    ├── saisie/  journal/  ce-qui-m-aide/  statistiques/  cuilleres/
+    ├── maladies/  traitements/  rendez-vous/  questions/  rapport/
+    ├── ressources/  carte/  donnees/  pin/
     └── confidentialite/  a-propos/  introuvable/
 ```
 
@@ -130,6 +140,15 @@ Ouvre `data/suivi.json`.
 - `idees` : les idées proposées dans « Ce qui m'aide », même forme.
 - `echelles` : les réponses possibles (énergie, douleur…). Ne change que les `texte` et les `emoji`, pas les `valeur`.
 
+### Modifier une fiche maladie
+Ouvre `data/maladies.json`. Chaque maladie a : `id` (ne jamais le changer), `categorie`, `nom`, `autresNoms`, `resume`, `signes` et `specialistes` (ids de `data/medecins.json`).
+⚠️ **Tous ces textes doivent être relus par un professionnel de santé** avant la mise en ligne publique. Ensuite, passe `"valide"` à `true`.
+
+### Modifier les fiches d'information ou l'annuaire
+- `data/fiches.json` : `public` vaut `"moi"` (fiches pratiques) ou `"entourage"` (fiches pour les proches). Chaque fiche a des `sections` avec un `titre` et des `points`.
+- `data/associations.json` : vérifie chaque lien et chaque numéro sur le site officiel, puis passe `"verifie"` à `true`. Le champ `maladies` relie une association aux maladies concernées (elle s'affiche en premier pour les personnes concernées).
+- `data/temoignages.json` : remplace les exemples fictifs par de vrais témoignages, **avec l'accord écrit des personnes**, puis passe `"exemple"` à `false`.
+
 ### Compléter les hôpitaux d'un territoire
 Ouvre `data/medecins.json`, partie `"hopitaux"`. Remplis `telephone` et `site` avec des coordonnées **vérifiées** :
 ```json
@@ -155,7 +174,12 @@ Toutes les couleurs sont dans `styles/themes.css`. ⚠️ Vérifie le contraste 
 
 ## 🚀 Mettre en ligne (GitHub Pages)
 
-*Cette partie sera détaillée pas à pas à la phase 8.* En résumé :
+La recette `.github/workflows/publier-site.yml` publie le site automatiquement à chaque modification du dossier `immuna`.
+
+**Une seule fois** : sur GitHub, ouvre le dépôt › **Settings** › **Pages** › *Source* : choisis **GitHub Actions**. Puis **Actions** › « Publier le site » › **Run workflow**.
+Adresse du site : https://jessicapame97-design.github.io/Immuna/
+
+Pour mémoire, sans la recette :
 1. Créer un compte gratuit sur https://github.com
 2. Créer un dépôt (par exemple `immuna`) et y envoyer le contenu du dossier.
 3. Dans le dépôt : **Settings › Pages › Branch : main › Save**.
@@ -169,8 +193,10 @@ Toutes les couleurs sont dans `styles/themes.css`. ⚠️ Vérifie le contraste 
 
 - Toutes les données sont stockées **sur l'appareil** (IndexedDB, une petite base de données du navigateur).
 - **Aucune** donnée n'est envoyée sur un serveur. Aucun outil de statistiques ni de publicité.
-- Les contacts de « Mes médecins », les saisies du journal et la liste « Ce qui m'aide » sont rangés dans le même stockage local, jamais envoyés.
-- La personne pourra exporter, importer et effacer ses données (phase 7).
+- Tout (médecins, journal, traitements, rendez-vous, carte…) est rangé dans le même stockage local, jamais envoyé.
+- **Profil › Mes données** : sauvegarder dans un fichier, remettre une sauvegarde, tout effacer (double confirmation).
+- **Code PIN** facultatif : seule une empreinte (SHA-256 avec sel) est enregistrée, jamais le code. Verrouillage à l'ouverture et après 2 minutes en arrière-plan.
+- Le résumé PDF est fabriqué sur l'appareil ; la personne choisit à qui elle l'envoie.
 
 ## ♿ Accessibilité — ce qui est déjà en place
 
