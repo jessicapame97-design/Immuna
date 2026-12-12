@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<!--
+  IMMUNA – l'appli des maladies auto-immunes
+  Fichier principal : c'est la seule page HTML de l'application.
+  Le contenu de chaque écran est ajouté par JavaScript (dossier features/).
+-->
+<html lang="fr" dir="ltr" data-theme="auto" data-taille="1">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Immuna</title>
+  <meta name="claude:search" content="Immuna est une application mobile douce aux tons lavande pour les personnes vivant avec une maladie auto-immune. On y règle la taille du texte, le thème et la langue, puis on navigue entre cinq onglets : accueil, suivi, santé, ressources et profil. Application compagnon santé pour la France et les Outre-mer, avec numéros d’urgence et carnet de médecins.">
+  <meta name="description" content="Immuna, l'appli compagnon des personnes atteintes de maladies auto-immunes. Vos données restent sur votre appareil.">
+
+  <!-- PWA : carte d'identité de l'application et couleur de la barre du téléphone -->
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#6A3FA0">
+
+  <!-- Icônes -->
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icones/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Immuna">
+
+  <!-- Styles : un fichier par sujet -->
+  <link rel="stylesheet" href="styles/themes.css">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/accessibilite.css">
+  <link rel="stylesheet" href="styles/composants.css">
+</head>
+<body class="chargement">
+
+  <!-- Lien d'évitement : permet aux personnes au clavier de sauter directement au contenu -->
+  <a class="lien-evitement" href="#contenu" id="lien-evitement">Aller au contenu</a>
+
+  <!-- Zone invisible qui « parle » aux lecteurs d'écran (annonces) -->
+  <div id="annonces" class="visuellement-cache" aria-live="polite" aria-atomic="true"></div>
+
+  <div class="appli">
+    <header class="entete" id="entete">
+      <!-- Rempli par core/app.js (logo + nom + sous-titre traduits) -->
+    </header>
+
+    <main id="contenu" tabindex="-1">
+      <p class="chargement-texte">Chargement…</p>
+    </main>
+  </div>
+
+  <!-- Barre de navigation en bas (remplie par core/app.js) -->
+  <nav id="navigation" class="onglets"></nav>
+
+  <noscript>
+    <p class="noscript">Immuna a besoin de JavaScript pour fonctionner. Merci de l'activer dans votre navigateur.</p>
+  </noscript>
+
+  <!-- Démarrage de l'application -->
+  <script type="module" src="core/app.js"></script>
+</body>
+</html>

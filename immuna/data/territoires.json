@@ -1,0 +1,29 @@
+{
+  "_lisezMoi": "Territoires proposés dans Immuna (France et Outre-mer). id = identifiant (sans espace ni accent), nom = nom affiché en français (fr) et en anglais (en). noteUrgences = message facultatif affiché sur l'écran des urgences. L'ordre ici est l'ordre d'affichage dans la liste.",
+  "territoires": [
+    { "id": "hexagone", "nom": { "fr": "France hexagonale (et Corse)", "en": "Mainland France (and Corsica)" } },
+    { "id": "guadeloupe", "nom": { "fr": "Guadeloupe", "en": "Guadeloupe" } },
+    { "id": "martinique", "nom": { "fr": "Martinique", "en": "Martinique" } },
+    { "id": "guyane", "nom": { "fr": "Guyane", "en": "French Guiana" } },
+    { "id": "reunion", "nom": { "fr": "La Réunion", "en": "Réunion" } },
+    { "id": "mayotte", "nom": { "fr": "Mayotte", "en": "Mayotte" } },
+    { "id": "saint-martin", "nom": { "fr": "Saint-Martin", "en": "Saint Martin" } },
+    { "id": "saint-barthelemy", "nom": { "fr": "Saint-Barthélemy", "en": "Saint Barthélemy" } },
+    { "id": "saint-pierre-et-miquelon", "nom": { "fr": "Saint-Pierre-et-Miquelon", "en": "Saint Pierre and Miquelon" } },
+    {
+      "id": "nouvelle-caledonie",
+      "nom": { "fr": "Nouvelle-Calédonie", "en": "New Caledonia" },
+      "noteUrgences": { "fr": "En Nouvelle-Calédonie, certains numéros peuvent être différents. Renseigne-toi auprès de ton médecin ou de ta mairie.", "en": "In New Caledonia, some numbers may be different. Ask your doctor or your town hall." }
+    },
+    {
+      "id": "polynesie-francaise",
+      "nom": { "fr": "Polynésie française", "en": "French Polynesia" },
+      "noteUrgences": { "fr": "En Polynésie française, certains numéros peuvent être différents. Renseigne-toi auprès de ton médecin ou de ta mairie.", "en": "In French Polynesia, some numbers may be different. Ask your doctor or your town hall." }
+    },
+    {
+      "id": "wallis-et-futuna",
+      "nom": { "fr": "Wallis-et-Futuna", "en": "Wallis and Futuna" },
+      "noteUrgences": { "fr": "À Wallis-et-Futuna, certains numéros peuvent être différents. Renseigne-toi auprès de ton médecin ou de ta mairie.", "en": "In Wallis and Futuna, some numbers may be different. Ask your doctor or your town hall." }
+    }
+  ]
+}

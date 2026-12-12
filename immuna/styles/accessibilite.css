@@ -1,0 +1,74 @@
+/* =====================================================================
+   ACCESSIBILITÉ
+   ---------------------------------------------------------------------
+   - 3 tailles de texte
+   - focus clavier toujours visible
+   - réduction des animations
+   - classe pour cacher un texte visuellement tout en le gardant
+     lisible par les lecteurs d'écran
+   ===================================================================== */
+
+/* ---------- Taille du texte (réglable dans Paramètres) ---------- */
+/* Tout est exprimé en « rem » : quand on change cette valeur,
+   tout le texte et les espacements suivent. */
+html[data-taille="1"] { font-size: 100%; }  /* Normal */
+html[data-taille="2"] { font-size: 118%; }  /* Grand */
+html[data-taille="3"] { font-size: 137%; }  /* Très grand */
+
+/* ---------- Focus clavier : toujours visible ---------- */
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* ---------- Lien d'évitement ---------- */
+/* Invisible tant qu'on n'appuie pas sur Tab, puis il apparaît en haut */
+.lien-evitement {
+  position: absolute;
+  inset-inline-start: 12px;
+  top: -100px;
+  z-index: 100;
+  background: var(--principal);
+  color: var(--sur-principal);
+  padding: 12px 20px;
+  border-radius: 12px;
+  font-weight: 700;
+  min-height: 48px;
+}
+.lien-evitement:focus { top: 12px; }
+
+/* ---------- Texte réservé aux lecteurs d'écran ---------- */
+.visuellement-cache {
+  position: absolute !important;
+  width: 1px; height: 1px;
+  margin: -1px; padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ---------- Réduire les animations ---------- */
+/* 1. Si la personne l'a demandé dans Immuna */
+html[data-animations="reduites"] *,
+html[data-animations="reduites"] *::before,
+html[data-animations="reduites"] *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+/* 2. Si le téléphone ou l'ordinateur le demande déjà */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ---------- Mode fort contraste : soulignements renforcés ---------- */
+html[data-contraste="fort"] a { text-decoration-thickness: 2px; }
+html[data-contraste="fort"] .carte { border-width: 2px; }

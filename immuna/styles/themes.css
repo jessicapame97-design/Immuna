@@ -1,0 +1,89 @@
+/* =====================================================================
+   THÈMES ET COULEURS – Palette « Hibiscus »
+   ---------------------------------------------------------------------
+   Toutes les couleurs de l'application sont ici, sous forme de
+   « variables » (--nom). Pour changer une couleur partout, il suffit
+   de la modifier ici.
+
+   Contrastes vérifiés (norme WCAG AA : 4,5:1 pour le texte,
+   3:1 pour les contours des boutons et des champs) :
+   - texte / fond ............... 14,0:1
+   - principal / blanc .......... 7,4:1
+   - accent / fond .............. 5,6:1
+   - contour des champs / blanc . 4,5:1
+   ===================================================================== */
+
+/* ---------- Thème clair (par défaut) ---------- */
+:root {
+  --fond: #FAF7FC;          /* fond de l'écran */
+  --surface: #FFFFFF;       /* fond des cartes */
+  --texte: #2B2438;         /* texte principal */
+  --texte-2: #5A5168;       /* texte secondaire */
+  --principal: #6A3FA0;     /* lavande : boutons, liens, éléments actifs */
+  --sur-principal: #FFFFFF; /* texte posé sur la couleur principale */
+  --accent: #A34A00;        /* mangue foncé : mode poussée, alertes douces */
+  --doux: #EDE4F8;          /* lavande très clair : fonds doux */
+  --deco: #F2A65A;          /* mangue clair : décoration uniquement (pas de texte) */
+  --bord: #DCD2E8;          /* séparateurs décoratifs */
+  --bord-controle: #7D7290; /* contour des champs et boutons (contraste ≥ 3:1) */
+  --focus: #2B2438;         /* contour de focus clavier */
+  --ombre: 0 2px 8px rgba(43, 36, 56, 0.08);
+  color-scheme: light;
+}
+
+/* ---------- Thème sombre ---------- */
+/* Les valeurs sont écrites deux fois : une fois pour le choix « Sombre »,
+   une fois pour « Automatique » quand le téléphone est en mode sombre. */
+[data-theme="sombre"] {
+  --fond: #1A1522;
+  --surface: #251E30;
+  --texte: #EEE8F6;
+  --texte-2: #C4B9D4;
+  --principal: #C9A8F5;
+  --sur-principal: #1A1522;
+  --accent: #FFB672;
+  --doux: #30263F;
+  --deco: #F2A65A;
+  --bord: #40345A;
+  --bord-controle: #9A8CB3;
+  --focus: #EEE8F6;
+  --ombre: none;
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: dark) {
+  [data-theme="auto"] {
+    --fond: #1A1522;
+    --surface: #251E30;
+    --texte: #EEE8F6;
+    --texte-2: #C4B9D4;
+    --principal: #C9A8F5;
+    --sur-principal: #1A1522;
+    --accent: #FFB672;
+    --doux: #30263F;
+    --deco: #F2A65A;
+    --bord: #40345A;
+    --bord-controle: #9A8CB3;
+    --focus: #EEE8F6;
+    --ombre: none;
+    color-scheme: dark;
+  }
+}
+
+/* ---------- Mode « fort contraste » ---------- */
+/* Prioritaire sur tous les thèmes : noir, blanc et jaune (contraste 16:1). */
+html[data-contraste="fort"] {
+  --fond: #000000;
+  --surface: #000000;
+  --texte: #FFFFFF;
+  --texte-2: #FFFFFF;
+  --principal: #FFE600;
+  --sur-principal: #000000;
+  --accent: #FFE600;
+  --doux: #000000;
+  --deco: #FFE600;
+  --bord: #FFFFFF;
+  --bord-controle: #FFFFFF;
+  --focus: #FFE600;
+  --ombre: none;
+  color-scheme: dark;
+}

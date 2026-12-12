@@ -1,0 +1,14 @@
+{
+  "appId": "fr.immuna.app",
+  "appName": "Immuna",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#FAF7FC"
+  },
+  "plugins": {
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_immuna",
+      "iconColor": "#6A3FA0"
+    }
+  }
+}

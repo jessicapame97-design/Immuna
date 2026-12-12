@@ -1,0 +1,85 @@
+{
+  "_lisezMoi": "Messages du jour affichés sur l'Accueil (un par jour, à tour de rôle). AJOUTER UN MESSAGE : copier une ligne { \"fr\": \"...\", \"en\": \"...\" } et la modifier. Ton : doux, positif, jamais culpabilisant, aucune promesse de guérison.",
+  "messages": [
+    {
+      "fr": "Se reposer, ce n'est pas abandonner. C'est prendre soin de soi.",
+      "en": "Resting is not giving up. It is taking care of yourself."
+    },
+    {
+      "fr": "Chaque petit pas compte, même les plus discrets.",
+      "en": "Every small step counts, even the quiet ones."
+    },
+    {
+      "fr": "Tu as le droit d'avoir des jours sans. Demain est un autre jour.",
+      "en": "You are allowed to have off days. Tomorrow is another day."
+    },
+    {
+      "fr": "Ta maladie ne se voit pas, mais ton courage, lui, est bien réel.",
+      "en": "Your illness may be invisible, but your courage is very real."
+    },
+    {
+      "fr": "Écouter ton corps est une force, pas une faiblesse.",
+      "en": "Listening to your body is a strength, not a weakness."
+    },
+    {
+      "fr": "Aujourd'hui, sois aussi doux·ce avec toi qu'avec une personne que tu aimes.",
+      "en": "Today, be as kind to yourself as you would be to someone you love."
+    },
+    {
+      "fr": "Dire « non » pour te préserver, c'est dire « oui » à ta santé.",
+      "en": "Saying “no” to protect yourself is saying “yes” to your health."
+    },
+    {
+      "fr": "Tu n'es pas seul·e. Beaucoup de personnes vivent la même chose que toi.",
+      "en": "You are not alone. Many people are living through the same thing."
+    },
+    {
+      "fr": "Une pause, un verre d'eau, une respiration. C'est déjà beaucoup.",
+      "en": "A break, a glass of water, a deep breath. That is already a lot."
+    },
+    {
+      "fr": "Ce que tu ressens est valable, même si les autres ne le voient pas.",
+      "en": "What you feel is valid, even if others cannot see it."
+    },
+    {
+      "fr": "Célèbre les bons moments, même les tout petits.",
+      "en": "Celebrate the good moments, even the tiny ones."
+    },
+    {
+      "fr": "Demander de l'aide est un acte de courage.",
+      "en": "Asking for help is an act of courage."
+    },
+    {
+      "fr": "Ton rythme est le bon rythme.",
+      "en": "Your pace is the right pace."
+    },
+    {
+      "fr": "Prends le temps de faire une chose qui te fait du bien aujourd'hui.",
+      "en": "Take time to do one thing that makes you feel good today."
+    },
+    {
+      "fr": "Tu fais de ton mieux, et ton mieux est suffisant.",
+      "en": "You are doing your best, and your best is enough."
+    },
+    {
+      "fr": "Le soleil revient toujours après la pluie.",
+      "en": "The sun always comes back after the rain."
+    },
+    {
+      "fr": "Tu es bien plus que ta maladie.",
+      "en": "You are so much more than your illness."
+    },
+    {
+      "fr": "Un jour difficile ne dit rien de ta valeur.",
+      "en": "A hard day says nothing about your worth."
+    },
+    {
+      "fr": "Garde tes cuillères pour ce qui compte vraiment pour toi.",
+      "en": "Save your spoons for what truly matters to you."
+    },
+    {
+      "fr": "Respire. Tu es là, et c'est déjà une belle chose.",
+      "en": "Breathe. You are here, and that is already a beautiful thing."
+    }
+  ]
+}

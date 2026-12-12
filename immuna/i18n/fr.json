@@ -1,0 +1,296 @@
+{
+  "app": {
+    "sousTitre": "l'appli des maladies auto-immunes",
+    "evitement": "Aller au contenu"
+  },
+  "nav": {
+    "label": "Navigation principale",
+    "accueil": "Accueil",
+    "suivi": "Suivi",
+    "sante": "Santé",
+    "ressources": "Ressources",
+    "profil": "Profil"
+  },
+  "commun": {
+    "bientot": "Bientôt",
+    "phase": "arrive à la phase {n}",
+    "retour": "Retour",
+    "suivant": "Suivant",
+    "precedent": "Précédent",
+    "terminer": "C'est parti !",
+    "vide": "-",
+    "etape": "Étape {n} sur {total}",
+    "active": "Activé",
+    "desactive": "Désactivé",
+    "aValider": "À FAIRE VALIDER PAR UN PROFESSIONNEL DE SANTÉ",
+    "appeler": "Appeler le {numero}",
+    "annuler": "Annuler",
+    "enregistrer": "Enregistrer",
+    "modifier": "Modifier",
+    "supprimer": "Supprimer",
+    "obligatoire": "obligatoire",
+    "facultatif": "facultatif",
+    "nouvelOnglet": "s'ouvre dans un nouvel onglet",
+    "erreursTitre": "Il y a {n} chose(s) à corriger :"
+  },
+  "avertissement": {
+    "texte": "Immuna ne remplace pas l'avis d'un professionnel de santé.",
+    "urgence": "En cas d'urgence, appelez le 15.",
+    "lienUrgences": "Voir tous les numéros d'urgence"
+  },
+  "bienvenue": {
+    "titre": "Bienvenue",
+    "passer": "Passer, je réglerai plus tard",
+    "e1Titre": "Bienvenue dans Immuna",
+    "e1Intro": "Immuna t'accompagne au quotidien avec ta maladie auto-immune, en France hexagonale et dans les Outre-mer.",
+    "e1Atouts": [
+      {
+        "emoji": "😊",
+        "texte": "Je note comment je me sens, en 30 secondes."
+      },
+      {
+        "emoji": "📅",
+        "texte": "Je prépare mes rendez-vous médicaux."
+      },
+      {
+        "emoji": "📚",
+        "texte": "Je trouve des informations claires et de l'aide près de chez moi."
+      },
+      {
+        "emoji": "🔒",
+        "texte": "Mes données restent sur mon téléphone. Personne d'autre ne les voit."
+      }
+    ],
+    "e2Titre": "Ma ou mes maladies",
+    "e2Intro": "Tu pourras choisir ta ou tes maladies dans une liste, avec une recherche. Tu pourras aussi écrire le nom d'une autre maladie, ou choisir « Diagnostic en cours ».",
+    "e2Bientot": "Cette liste arrive très bientôt. Tu la trouveras dans l'onglet Santé.",
+    "e3Titre": "Mon confort de lecture",
+    "e3Intro": "Règle l'affichage pour lire facilement. Tu vois le changement tout de suite.",
+    "e4Titre": "Un petit rappel chaque jour ?",
+    "e4Intro": "C'est facultatif. Un rappel peut t'aider à noter comment tu te sens."
+  },
+  "accueil": {
+    "bonjour": "Bonjour",
+    "bonsoir": "Bonsoir",
+    "messageDuJour": "Message du jour",
+    "question": "Comment je me sens aujourd'hui ?",
+    "semaine": "Ma semaine",
+    "semaineVide": "Ton résumé de la semaine apparaîtra ici après ta première saisie.",
+    "aVenir": "À venir",
+    "aVenirVide": "Aucun rendez-vous ni rappel pour le moment.",
+    "poussee": "Mode poussée",
+    "pousseeAide": "Un écran simple pour les jours difficiles"
+  },
+  "poussee": {
+    "titre": "Mode poussée",
+    "douceur": "Prends soin de toi. Aujourd'hui, tu fais ce que tu peux, et c'est déjà bien.",
+    "appeler": "Appeler les urgences ({numero})",
+    "bientotTitre": "Bientôt ici",
+    "saisieRapide": "Noter mon état en un geste",
+    "ceQuiAide": "Ce qui m'aide",
+    "contacts": "Mes contacts utiles",
+    "aide": "De l'aide tout de suite"
+  },
+  "suivi": {
+    "titre": "Mon suivi",
+    "intro": "Ici, tu notes comment tu te sens et tu vois ton évolution.",
+    "saisie": "Saisie du jour",
+    "saisieAide": "Énergie, douleur, humeur, sommeil…",
+    "journal": "Mon journal",
+    "journalAide": "Mes journées, une par une",
+    "stats": "Mes statistiques",
+    "statsAide": "Mes courbes sur 7, 30 ou 90 jours",
+    "energie": "Mon énergie (cuillères)",
+    "energieAide": "Mon budget d'énergie de la journée"
+  },
+  "sante": {
+    "titre": "Ma santé",
+    "intro": "Tout ce qu'il faut pour suivre ta santé et préparer tes rendez-vous.",
+    "maladies": "Mes maladies",
+    "maladiesAide": "Choisir dans le répertoire",
+    "traitements": "Mes traitements",
+    "traitementsAide": "Noms, horaires et rappels",
+    "rendezVous": "Mes rendez-vous",
+    "rendezVousAide": "Calendrier et notes",
+    "questions": "Questions à poser",
+    "questionsAide": "À préparer avant un rendez-vous",
+    "rapport": "Résumé pour le médecin",
+    "rapportAide": "Un document PDF clair"
+  },
+  "ressources": {
+    "titre": "Ressources",
+    "intro": "Des informations claires et de l'aide près de chez toi.",
+    "repertoire": "Les maladies auto-immunes",
+    "repertoireAide": "Le répertoire, avec recherche",
+    "fiches": "Fiches d'information",
+    "fichesAide": "Fatigue, maladies invisibles, démarches…",
+    "annuaire": "Annuaire",
+    "annuaireAide": "Associations et services par territoire",
+    "temoignages": "Témoignages",
+    "temoignagesAide": "Des parcours qui inspirent",
+    "entourage": "Pour l'entourage",
+    "entourageAide": "Fiches à partager avec les proches"
+  },
+  "profil": {
+    "titre": "Mon profil",
+    "carte": "Ma carte maladie invisible",
+    "carteAide": "À montrer en un clic",
+    "parametres": "Paramètres",
+    "parametresAide": "Affichage, langue, rappels",
+    "donnees": "Mes données",
+    "donneesAide": "Sauvegarder, restaurer, effacer",
+    "confidentialite": "Confidentialité",
+    "confidentialiteAide": "Comment mes données sont protégées",
+    "aPropos": "À propos",
+    "aProposAide": "La mission d'Immuna"
+  },
+  "parametres": {
+    "titre": "Paramètres",
+    "accessibilite": "Confort de lecture",
+    "taille": "Taille du texte",
+    "tailleNormal": "Normal",
+    "tailleGrand": "Grand",
+    "tailleTresGrand": "Très grand",
+    "apercu": "Aperçu : voici la taille du texte.",
+    "theme": "Thème",
+    "themeAide": "« Automatique » suit le réglage de ton téléphone.",
+    "themeAuto": "Automatique",
+    "themeClair": "Clair",
+    "themeSombre": "Sombre",
+    "contraste": "Fort contraste",
+    "contrasteAide": "Noir, blanc et jaune, pour lire plus facilement.",
+    "animations": "Réduire les animations",
+    "animationsAide": "Moins de mouvements à l'écran.",
+    "langueEtPays": "Langue et territoire",
+    "langue": "Langue",
+    "rappels": "Rappel quotidien",
+    "rappelActif": "Me rappeler de noter mon état",
+    "rappelHeure": "Heure du rappel",
+    "rappelAgenda": "Ajouter le rappel à mon agenda",
+    "rappelAgendaAide": "Un fichier s'ouvre : accepte-le pour ajouter le rappel dans l'agenda de ton téléphone. C'est ton agenda qui sonnera chaque jour.",
+    "installation": "Installer Immuna",
+    "installer": "Installer l'application",
+    "installee": "Immuna est installée sur cet appareil.",
+    "installerIos": "Sur iPhone ou iPad : ouvre Immuna avec Safari, touche le bouton Partager (le carré avec une flèche), puis « Sur l'écran d'accueil ».",
+    "installerAutre": "Pour installer Immuna, ouvre-la avec Chrome, Edge ou Safari, puis cherche « Installer » ou « Ajouter à l'écran d'accueil » dans le menu du navigateur.",
+    "securite": "Sécurité",
+    "pin": "Code PIN",
+    "pinAide": "Verrouiller Immuna avec un code",
+    "revoirAccueil": "Revoir la présentation",
+    "territoire": "Mon territoire",
+    "territoireAide": "Sert à afficher les informations et les services près de chez toi.",
+    "rappelNotificationAide": "Immuna t'enverra une notification chaque jour à cette heure, même quand l'application est fermée.",
+    "natif": "Tu utilises l'application Android d'Immuna."
+  },
+  "rappel": {
+    "titre": "Immuna : comment je me sens aujourd'hui ?",
+    "description": "Prends 30 secondes pour noter comment tu te sens dans Immuna.",
+    "telecharge": "Fichier de rappel créé. Ouvre-le pour l'ajouter à ton agenda.",
+    "programme": "Rappel programmé chaque jour à {heure}.",
+    "refuse": "Les notifications sont refusées. Tu peux les autoriser dans les réglages Android, rubrique Applications, puis Immuna.",
+    "indisponible": "Le rappel n'a pas pu être programmé sur cet appareil."
+  },
+  "confidentialite": {
+    "titre": "Confidentialité",
+    "essentiel": "Tes données de santé restent sur ton appareil. Immuna ne les envoie jamais sur internet.",
+    "points": [
+      {
+        "emoji": "📱",
+        "titre": "Où sont mes données ?",
+        "texte": "Uniquement dans ton téléphone ou ton ordinateur. Il n'y a pas de compte, pas de serveur, pas de publicité."
+      },
+      {
+        "emoji": "👀",
+        "titre": "Qui peut les voir ?",
+        "texte": "Toi seul·e. Ni l'équipe d'Immuna, ni une entreprise, ni ton médecin, sauf si tu choisis de partager ton résumé."
+      },
+      {
+        "emoji": "💾",
+        "titre": "Et si je change de téléphone ?",
+        "texte": "Tu pourras faire une sauvegarde (un fichier) et la remettre sur ton nouveau téléphone. Pense à sauvegarder de temps en temps."
+      },
+      {
+        "emoji": "🗑️",
+        "titre": "Puis-je tout effacer ?",
+        "texte": "Oui, à tout moment, en un clic. Attention : si tu désinstalles Immuna ou si tu vides les données du navigateur, tes données sont aussi effacées."
+      },
+      {
+        "emoji": "🔐",
+        "titre": "Le code PIN",
+        "texte": "Le code PIN empêche une autre personne d'ouvrir Immuna sur ton téléphone. Il ne remplace pas le verrouillage de ton téléphone."
+      }
+    ]
+  },
+  "aPropos": {
+    "titre": "À propos",
+    "version": "Version {version}",
+    "missionTitre": "Notre mission",
+    "mission": "Immuna aide les personnes qui vivent avec une maladie auto-immune, en France hexagonale et dans les Outre-mer (Guyane, Martinique, Guadeloupe et tous les territoires ultramarins).",
+    "valeurs": [
+      "Aider au quotidien.",
+      "Informer avec des mots simples.",
+      "Faire connaître les maladies invisibles.",
+      "Donner de l'espoir et de l'inspiration."
+    ],
+    "medicalTitre": "Avertissement médical",
+    "medical": "Immuna ne donne aucun conseil médical et ne remplace pas ton médecin. Les informations de l'application doivent être validées par un professionnel de santé. Ne change jamais un traitement sans en parler à ton médecin."
+  },
+  "introuvable": {
+    "titre": "Page introuvable",
+    "texte": "Cette page n'existe pas. Ce n'est pas grave !",
+    "retour": "Revenir à l'accueil"
+  },
+  "urgences": {
+    "titre": "Numéros d'urgence",
+    "menuAide": "15, 112, 114, médecin de garde…",
+    "intro": "Si ta vie ou celle d'une autre personne est en danger, appelle le 15 ou le 112.",
+    "vitales": "Urgences graves",
+    "aide": "Autres numéros d'aide",
+    "gratuit": "Appel gratuit.",
+    "astuce": "Astuce : le numéro est toujours écrit en clair. Si le bouton « Appeler » ne fonctionne pas sur ton appareil, compose-le toi-même."
+  },
+  "trouverMedecin": {
+    "titre": "Trouver un médecin",
+    "menuAide": "Médecin de garde, annuaires, spécialistes",
+    "maintenant": "Besoin d'un médecin maintenant ?",
+    "urgenceVitale": "Urgence grave : appelle le 15.",
+    "garde": "Le soir, la nuit ou le week-end, si ce n'est pas une urgence grave :",
+    "gardeAide": "Le 116 117 te met en relation avec un médecin de garde. Pas encore disponible partout : sinon, appelle le 15.",
+    "gardeNom": "Médecin de garde",
+    "annuaires": "Trouver un médecin près de chez toi",
+    "hopitaux": "Les hôpitaux de mon territoire",
+    "hopitauxDe": "Les hôpitaux : {territoire}",
+    "choisirTerritoire": "Choisis ton territoire dans les paramètres pour voir les hôpitaux près de chez toi.",
+    "allerParametres": "Choisir mon territoire",
+    "aucunHopital": "Les informations pour ce territoire arrivent bientôt.",
+    "aCompleter": "Coordonnées à compléter",
+    "siteWeb": "Site internet",
+    "specialistes": "Quel spécialiste pour quoi ?",
+    "specialistesIntro": "Ton médecin traitant t'oriente vers le bon spécialiste. Voici à quoi sert chacun."
+  },
+  "medecins": {
+    "titre": "Mes médecins et soignants",
+    "menuAide": "Ma liste de contacts santé",
+    "prive": "Ces informations restent uniquement sur ton appareil.",
+    "ajouter": "Ajouter un médecin ou un soignant",
+    "vide": "Ta liste est vide pour l'instant. Ajoute ton médecin traitant, tes spécialistes ou ta pharmacie pour les retrouver en un clic.",
+    "nombre": "{n} contact(s) enregistré(s)",
+    "formulaireTitre": "Médecin ou soignant",
+    "modifierTitre": "Modifier le contact",
+    "nom": "Nom",
+    "nomAide": "Par exemple : Dr Martin, ou Pharmacie du Centre.",
+    "specialite": "Spécialité",
+    "specialiteAutre": "Précise la spécialité",
+    "telephone": "Téléphone",
+    "adresse": "Adresse",
+    "notes": "Notes",
+    "notesAide": "Horaires, secrétariat… Tu peux dicter avec le micro de ton clavier.",
+    "erreurNom": "Écris le nom du médecin ou du soignant.",
+    "erreurTelephone": "Le numéro de téléphone contient des caractères inattendus. Utilise seulement des chiffres et des espaces.",
+    "enregistre": "{nom} est enregistré.",
+    "supprimerTitre": "Supprimer ce contact ?",
+    "supprimerMessage": "{nom} sera retiré de ta liste. Tu ne pourras pas annuler.",
+    "supprime": "{nom} a été supprimé.",
+    "introuvable": "Ce contact n'existe plus."
+  }
+}

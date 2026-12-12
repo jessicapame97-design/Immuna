@@ -1,0 +1,296 @@
+{
+  "app": {
+    "sousTitre": "the autoimmune disease companion",
+    "evitement": "Skip to content"
+  },
+  "nav": {
+    "label": "Main navigation",
+    "accueil": "Home",
+    "suivi": "Tracking",
+    "sante": "Health",
+    "ressources": "Resources",
+    "profil": "Profile"
+  },
+  "commun": {
+    "bientot": "Soon",
+    "phase": "coming in phase {n}",
+    "retour": "Back",
+    "suivant": "Next",
+    "precedent": "Previous",
+    "terminer": "Let's go!",
+    "vide": "-",
+    "etape": "Step {n} of {total}",
+    "active": "On",
+    "desactive": "Off",
+    "aValider": "TO BE REVIEWED BY A HEALTH PROFESSIONAL",
+    "appeler": "Call {numero}",
+    "annuler": "Cancel",
+    "enregistrer": "Save",
+    "modifier": "Edit",
+    "supprimer": "Delete",
+    "obligatoire": "required",
+    "facultatif": "optional",
+    "nouvelOnglet": "opens in a new tab",
+    "erreursTitre": "{n} thing(s) to fix:"
+  },
+  "avertissement": {
+    "texte": "Immuna does not replace advice from a health professional.",
+    "urgence": "In an emergency, call 15.",
+    "lienUrgences": "See all emergency numbers"
+  },
+  "bienvenue": {
+    "titre": "Welcome",
+    "passer": "Skip, I'll set this up later",
+    "e1Titre": "Welcome to Immuna",
+    "e1Intro": "Immuna supports you every day with your autoimmune disease, in mainland France and the French overseas territories.",
+    "e1Atouts": [
+      {
+        "emoji": "😊",
+        "texte": "I note how I feel, in 30 seconds."
+      },
+      {
+        "emoji": "📅",
+        "texte": "I prepare my medical appointments."
+      },
+      {
+        "emoji": "📚",
+        "texte": "I find clear information and help near me."
+      },
+      {
+        "emoji": "🔒",
+        "texte": "My data stays on my phone. Nobody else can see it."
+      }
+    ],
+    "e2Titre": "My condition(s)",
+    "e2Intro": "You will be able to choose your condition(s) from a list, with a search. You can also type the name of another condition, or choose “Diagnosis in progress”.",
+    "e2Bientot": "This list is coming very soon. You will find it in the Health tab.",
+    "e3Titre": "Reading comfort",
+    "e3Intro": "Adjust the display so it is easy to read. You see the change right away.",
+    "e4Titre": "A small daily reminder?",
+    "e4Intro": "This is optional. A reminder can help you note how you feel."
+  },
+  "accueil": {
+    "bonjour": "Hello",
+    "bonsoir": "Good evening",
+    "messageDuJour": "Message of the day",
+    "question": "How do I feel today?",
+    "semaine": "My week",
+    "semaineVide": "Your weekly summary will appear here after your first entry.",
+    "aVenir": "Coming up",
+    "aVenirVide": "No appointments or reminders yet.",
+    "poussee": "Flare mode",
+    "pousseeAide": "A simple screen for difficult days"
+  },
+  "poussee": {
+    "titre": "Flare mode",
+    "douceur": "Take care of yourself. Today, you do what you can, and that is already good.",
+    "appeler": "Call emergency services ({numero})",
+    "bientotTitre": "Coming soon here",
+    "saisieRapide": "Note how I feel in one tap",
+    "ceQuiAide": "What helps me",
+    "contacts": "My useful contacts",
+    "aide": "Help right now"
+  },
+  "suivi": {
+    "titre": "My tracking",
+    "intro": "Here you note how you feel and see how things change.",
+    "saisie": "Today's entry",
+    "saisieAide": "Energy, pain, mood, sleep…",
+    "journal": "My journal",
+    "journalAide": "My days, one by one",
+    "stats": "My statistics",
+    "statsAide": "My charts over 7, 30 or 90 days",
+    "energie": "My energy (spoons)",
+    "energieAide": "My energy budget for the day"
+  },
+  "sante": {
+    "titre": "My health",
+    "intro": "Everything you need to follow your health and prepare your appointments.",
+    "maladies": "My conditions",
+    "maladiesAide": "Choose from the directory",
+    "traitements": "My treatments",
+    "traitementsAide": "Names, times and reminders",
+    "rendezVous": "My appointments",
+    "rendezVousAide": "Calendar and notes",
+    "questions": "Questions to ask",
+    "questionsAide": "To prepare before an appointment",
+    "rapport": "Summary for my doctor",
+    "rapportAide": "A clear PDF document"
+  },
+  "ressources": {
+    "titre": "Resources",
+    "intro": "Clear information and help near you.",
+    "repertoire": "Autoimmune diseases",
+    "repertoireAide": "The directory, with search",
+    "fiches": "Information sheets",
+    "fichesAide": "Fatigue, invisible illness, paperwork…",
+    "annuaire": "Directory of services",
+    "annuaireAide": "Associations and services by territory",
+    "temoignages": "Stories",
+    "temoignagesAide": "Inspiring journeys",
+    "entourage": "For family and friends",
+    "entourageAide": "Sheets to share with loved ones"
+  },
+  "profil": {
+    "titre": "My profile",
+    "carte": "My invisible illness card",
+    "carteAide": "Show it in one tap",
+    "parametres": "Settings",
+    "parametresAide": "Display, language, reminders",
+    "donnees": "My data",
+    "donneesAide": "Back up, restore, delete",
+    "confidentialite": "Privacy",
+    "confidentialiteAide": "How my data is protected",
+    "aPropos": "About",
+    "aProposAide": "Immuna's mission"
+  },
+  "parametres": {
+    "titre": "Settings",
+    "accessibilite": "Reading comfort",
+    "taille": "Text size",
+    "tailleNormal": "Normal",
+    "tailleGrand": "Large",
+    "tailleTresGrand": "Very large",
+    "apercu": "Preview: this is the text size.",
+    "theme": "Theme",
+    "themeAide": "“Automatic” follows your phone's setting.",
+    "themeAuto": "Automatic",
+    "themeClair": "Light",
+    "themeSombre": "Dark",
+    "contraste": "High contrast",
+    "contrasteAide": "Black, white and yellow, for easier reading.",
+    "animations": "Reduce motion",
+    "animationsAide": "Less movement on the screen.",
+    "langueEtPays": "Language and territory",
+    "langue": "Language",
+    "rappels": "Daily reminder",
+    "rappelActif": "Remind me to note how I feel",
+    "rappelHeure": "Reminder time",
+    "rappelAgenda": "Add the reminder to my calendar",
+    "rappelAgendaAide": "A file opens: accept it to add the reminder to your phone's calendar. Your calendar will ring every day.",
+    "installation": "Install Immuna",
+    "installer": "Install the app",
+    "installee": "Immuna is installed on this device.",
+    "installerIos": "On iPhone or iPad: open Immuna in Safari, tap the Share button (the square with an arrow), then “Add to Home Screen”.",
+    "installerAutre": "To install Immuna, open it in Chrome, Edge or Safari, then look for “Install” or “Add to Home Screen” in the browser menu.",
+    "securite": "Security",
+    "pin": "PIN code",
+    "pinAide": "Lock Immuna with a code",
+    "revoirAccueil": "See the introduction again",
+    "territoire": "My territory",
+    "territoireAide": "Used to show information and services near you.",
+    "rappelNotificationAide": "Immuna will send you a notification every day at this time, even when the app is closed.",
+    "natif": "You are using the Immuna Android app."
+  },
+  "rappel": {
+    "titre": "Immuna: how do I feel today?",
+    "description": "Take 30 seconds to note how you feel in Immuna.",
+    "telecharge": "Reminder file created. Open it to add it to your calendar.",
+    "programme": "Reminder set for {heure} every day.",
+    "refuse": "Notifications are turned off. You can allow them in Android settings, under Apps, then Immuna.",
+    "indisponible": "The reminder could not be set on this device."
+  },
+  "confidentialite": {
+    "titre": "Privacy",
+    "essentiel": "Your health data stays on your device. Immuna never sends it over the internet.",
+    "points": [
+      {
+        "emoji": "📱",
+        "titre": "Where is my data?",
+        "texte": "Only on your phone or computer. There is no account, no server and no advertising."
+      },
+      {
+        "emoji": "👀",
+        "titre": "Who can see it?",
+        "texte": "Only you. Not the Immuna team, not a company, not your doctor, unless you choose to share your summary."
+      },
+      {
+        "emoji": "💾",
+        "titre": "What if I change phones?",
+        "texte": "You will be able to make a backup (a file) and put it on your new phone. Remember to back up from time to time."
+      },
+      {
+        "emoji": "🗑️",
+        "titre": "Can I delete everything?",
+        "texte": "Yes, at any time, in one tap. Be careful: if you uninstall Immuna or clear your browser data, your data is also deleted."
+      },
+      {
+        "emoji": "🔐",
+        "titre": "The PIN code",
+        "texte": "The PIN code stops someone else from opening Immuna on your phone. It does not replace your phone's own lock."
+      }
+    ]
+  },
+  "aPropos": {
+    "titre": "About",
+    "version": "Version {version}",
+    "missionTitre": "Our mission",
+    "mission": "Immuna helps people living with an autoimmune disease, in mainland France and the French overseas territories (French Guiana, Martinique, Guadeloupe and all the overseas territories).",
+    "valeurs": [
+      "Help every day.",
+      "Inform with simple words.",
+      "Raise awareness of invisible illnesses.",
+      "Bring hope and inspiration."
+    ],
+    "medicalTitre": "Medical disclaimer",
+    "medical": "Immuna gives no medical advice and does not replace your doctor. The information in the app must be reviewed by a health professional. Never change a treatment without talking to your doctor."
+  },
+  "introuvable": {
+    "titre": "Page not found",
+    "texte": "This page does not exist. Don't worry!",
+    "retour": "Back to home"
+  },
+  "urgences": {
+    "titre": "Emergency numbers",
+    "menuAide": "15, 112, 114, on-call doctor…",
+    "intro": "If your life or someone else's is in danger, call 15 or 112.",
+    "vitales": "Serious emergencies",
+    "aide": "Other helplines",
+    "gratuit": "Free call.",
+    "astuce": "Tip: the number is always written in full. If the “Call” button does not work on your device, dial it yourself."
+  },
+  "trouverMedecin": {
+    "titre": "Find a doctor",
+    "menuAide": "On-call doctor, directories, specialists",
+    "maintenant": "Need a doctor now?",
+    "urgenceVitale": "Serious emergency: call 15.",
+    "garde": "In the evening, at night or at weekends, if it is not a serious emergency:",
+    "gardeAide": "116 117 connects you with an on-call doctor. Not available everywhere yet: otherwise, call 15.",
+    "gardeNom": "On-call doctor",
+    "annuaires": "Find a doctor near you",
+    "hopitaux": "Hospitals in my territory",
+    "hopitauxDe": "Hospitals: {territoire}",
+    "choisirTerritoire": "Choose your territory in the settings to see hospitals near you.",
+    "allerParametres": "Choose my territory",
+    "aucunHopital": "Information for this territory is coming soon.",
+    "aCompleter": "Contact details to be completed",
+    "siteWeb": "Website",
+    "specialistes": "Which specialist for what?",
+    "specialistesIntro": "Your GP refers you to the right specialist. Here is what each one does."
+  },
+  "medecins": {
+    "titre": "My doctors and care team",
+    "menuAide": "My health contacts",
+    "prive": "This information stays only on your device.",
+    "ajouter": "Add a doctor or carer",
+    "vide": "Your list is empty for now. Add your GP, your specialists or your pharmacy to find them in one tap.",
+    "nombre": "{n} contact(s) saved",
+    "formulaireTitre": "Doctor or carer",
+    "modifierTitre": "Edit contact",
+    "nom": "Name",
+    "nomAide": "For example: Dr Martin, or Central Pharmacy.",
+    "specialite": "Specialty",
+    "specialiteAutre": "Specify the specialty",
+    "telephone": "Phone",
+    "adresse": "Address",
+    "notes": "Notes",
+    "notesAide": "Opening hours, secretary… You can dictate with your keyboard's microphone.",
+    "erreurNom": "Write the name of the doctor or carer.",
+    "erreurTelephone": "The phone number contains unexpected characters. Use only digits and spaces.",
+    "enregistre": "{nom} has been saved.",
+    "supprimerTitre": "Delete this contact?",
+    "supprimerMessage": "{nom} will be removed from your list. This cannot be undone.",
+    "supprime": "{nom} has been deleted.",
+    "introuvable": "This contact no longer exists."
+  }
+}

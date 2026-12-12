@@ -1,0 +1,19 @@
+{
+  "name": "Immuna – l'appli des maladies auto-immunes",
+  "short_name": "Immuna",
+  "description": "L'appli compagnon des personnes atteintes de maladies auto-immunes. Vos données restent sur votre appareil.",
+  "lang": "fr",
+  "dir": "auto",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FAF7FC",
+  "theme_color": "#6A3FA0",
+  "categories": ["health", "medical", "lifestyle"],
+  "icons": [
+    { "src": "assets/icones/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icones/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icones/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

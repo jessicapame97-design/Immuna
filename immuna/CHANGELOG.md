@@ -1,0 +1,90 @@
+# Journal des versions — Immuna
+
+Toutes les évolutions importantes d'Immuna sont notées ici, phase après phase.
+Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
+
+---
+
+## [0.3.0] — 2026-12-12 — Application Android
+
+### Ajouté
+- **Projet Android** (dossier `immuna-android`, technologie Capacitor 9) : Immuna devient une vraie application Android, à partir du même code que le site.
+- **Vraies notifications** pour le rappel quotidien dans l'application Android (programmées sur le téléphone, sans serveur). Message clair si la personne refuse les notifications.
+- Icône Android (classique, ronde et adaptative), écran de démarrage et icône de notification aux couleurs d'Immuna.
+- Recette de **construction automatique de l'APK sur GitHub** (`immuna-android/github-actions/construire-apk.yml`).
+- Guide pas à pas `immuna-android/README-ANDROID.md`.
+- `core/natif.js` : détecte si Immuna tourne dans l'application Android.
+
+### Modifié
+- Dans l'application Android : pas de service worker (inutile), section « Installer » remplacée par « Tu utilises l'application Android », rappel par notification au lieu du fichier agenda.
+
+### Sécurité et vie privée
+- Sauvegarde automatique Google **désactivée** (`allowBackup="false"` et règles d'extraction) : les données de santé ne quittent pas le téléphone.
+
+### Limites connues
+- L'APK n'a pas pu être compilé dans l'environnement de développement (outils Google non accessibles) : la compilation se fait sur GitHub ou avec Android Studio.
+
+### Vérifié
+- Mode Android simulé dans le navigateur : programmation, reprogrammation et annulation du rappel, refus des notifications, 0 erreur d'accessibilité.
+- Aucune régression sur le site web (tests complets relancés).
+
+---
+
+## [0.2.0] — 2026-12-12 — Recentrage France et Outre-mer, urgences et médecins
+
+### Modifié
+- **Public** : Immuna est désormais pensée pour la **France hexagonale et les Outre-mer**.
+- Le choix du **pays** est remplacé par le choix du **territoire** (Hexagone, Guadeloupe, Martinique, Guyane, La Réunion, Mayotte, Saint-Martin, Saint-Barthélemy, Saint-Pierre-et-Miquelon, Nouvelle-Calédonie, Polynésie française, Wallis-et-Futuna). Fichier `data/territoires.json`.
+- L'avertissement médical affiche toujours « En cas d'urgence, appelez le 15. », avec un lien vers tous les numéros d'urgence.
+- Menu Santé : Urgences, Mes médecins et Trouver un médecin en tête.
+- Mode poussée : accès direct aux numéros d'urgence et à Mes médecins.
+
+### Ajouté
+- **Numéros d'urgence** (`#/urgences`) : 15, 112, 114 en grand, puis 116 117, 18, 17, 3114, 3919, 119, 115. Bouton d'appel et numéro écrit en clair. Fichier `data/urgences.json` (textes à faire valider, numéros à vérifier).
+- **Trouver un médecin** (`#/sante/trouver-medecin`) : médecin de garde, liens vers les annuaires officiels, hôpitaux du territoire (à compléter), guide « Quel spécialiste pour quoi ? ». Fichier `data/medecins.json`.
+- **Mes médecins et soignants** (`#/sante/medecins`), avancé depuis la phase 5 : ajouter, modifier, supprimer (avec confirmation), appeler. Stockage local uniquement.
+- Composant de **fenêtre de confirmation** accessible (`components/dialogue.js`).
+- Formulaires accessibles : résumé des erreurs, messages sous les champs, mention obligatoire/facultatif.
+
+### Supprimé
+- `data/pays.json` (remplacé par `data/territoires.json`).
+
+### Corrigé pendant les tests
+- Le formulaire ne s'enregistrait pas (effet de bord de la correction « écran lent »).
+- Le champ Téléphone n'avait pas le bon style.
+
+### Vérifié
+- axe-core (WCAG 2.1 A et AA) : **0 erreur** sur les nouveaux écrans (urgences, trouver un médecin, liste, formulaire, formulaire en erreur, fenêtre de confirmation), en français et en anglais.
+- Ajout, modification, suppression et conservation des médecins après rechargement.
+- Aucune régression sur les écrans de la phase 1 (hors connexion compris).
+
+---
+
+## [0.1.0] — 2026-12-12 — Phase 1 : les fondations
+
+### Ajouté
+- **Structure de l'application** : une seule page, un dossier par fonctionnalité, code commenté en français.
+- **Navigation** : barre en bas avec 5 onglets (Accueil, Suivi, Santé, Ressources, Profil). Le bouton « retour » du téléphone fonctionne.
+- **Identité visuelle** : palette « Hibiscus » (lavande et mangue) et logo « feuilles-cœur ».
+- **Premier lancement** en 4 écrans : présentation + langue et pays, maladies (en attente de la phase 2), confort de lecture, rappel quotidien. Bouton « Passer ».
+- **Paramètres** : taille du texte (3 niveaux), thème (automatique, clair, sombre), fort contraste, réduction des animations, langue, pays, rappel quotidien, installation de l'application.
+- **Rappel quotidien via l'agenda du téléphone** : création d'un fichier `.ics` (fonctionne sur Android et iPhone).
+- **Numéro d'urgence selon le pays** (fichier `data/pays.json`, 37 pays et territoires, numéros à vérifier).
+- **Messages du jour** bienveillants (fichier `data/messages-du-jour.json`, 20 messages en français et en anglais).
+- **Langues** : français et anglais (fichiers `i18n/`). Structure prête pour d'autres langues, y compris de droite à gauche.
+- **Écrans** : Accueil, Mode poussée (version de base), Confidentialité, À propos (mission et avertissement médical), page introuvable.
+- **Menus** de Suivi, Santé, Ressources et Profil, avec les sections à venir marquées « Bientôt ».
+- **Stockage local** (IndexedDB) des réglages. Rien n'est envoyé sur internet.
+- **PWA** : application installable (manifeste et icônes) et utilisable hors connexion (service worker).
+- **Accessibilité** : lien d'évitement, focus sur le titre à chaque écran, focus visible, zones tactiles ≥ 48 px, contrastes AA vérifiés, lecteurs d'écran (rôles et états).
+- **Documentation** : README.md et CHANGELOG.md.
+
+### Corrigé pendant les tests
+- Le mode hors connexion ne s'activait pas toujours (enregistrement du service worker trop tardif).
+- Quand on changeait d'écran très vite, un écran lent pouvait en remplacer un plus récent.
+- Typographie française : espaces insécables avant « ? ! : » et dans les guillemets.
+
+### Vérifié
+- Contrôle automatique d'accessibilité (axe-core, règles WCAG 2.1 A et AA) : **0 erreur** sur tous les écrans, en clair, en sombre, en fort contraste et en très grand texte.
+- Aucune erreur dans la console du navigateur.
+- Fonctionnement hors connexion et conservation des réglages après rechargement.

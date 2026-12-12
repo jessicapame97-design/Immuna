@@ -1,0 +1,298 @@
+/* =====================================================================
+   COMPOSANTS – les « pièces » réutilisées partout
+   Règle d'or : toute zone cliquable mesure au moins 48 × 48 px.
+   ===================================================================== */
+
+/* ---------- Cartes ---------- */
+.carte {
+  background: var(--surface);
+  border: 1px solid var(--bord);
+  border-radius: 16px;
+  padding: 16px;
+  margin-bottom: 14px;
+  box-shadow: var(--ombre);
+}
+.carte.douce { background: var(--doux); border-color: transparent; box-shadow: none; }
+.carte > :last-child { margin-bottom: 0; }
+.carte-titre { font-size: 1.05rem; margin: 0 0 0.4em; }
+
+.texte-secondaire { color: var(--texte-2); }
+.petit { font-size: 0.9rem; }
+
+/* ---------- Boutons ---------- */
+.bouton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 52px;
+  padding: 12px 20px;
+  border-radius: 28px;
+  border: 2px solid var(--principal);
+  background: var(--principal);
+  color: var(--sur-principal);
+  font: inherit;
+  font-size: 1.05rem;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+.bouton:active { transform: scale(0.98); }
+.bouton + .bouton { margin-top: 10px; }
+.bouton.secondaire { background: transparent; color: var(--principal); }
+.bouton.poussee { background: transparent; color: var(--accent); border-color: var(--accent); }
+.bouton.discret { background: transparent; border-color: transparent; color: var(--principal); text-decoration: underline; }
+.bouton[disabled] { opacity: 0.55; cursor: not-allowed; }
+.bouton .emoji { font-size: 1.3em; line-height: 1; }
+
+.boutons-ligne { display: flex; gap: 10px; margin-top: 20px; }
+.boutons-ligne .bouton { margin-top: 0; }
+
+/* Lien « Retour » en haut des sous-pages */
+.lien-retour {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 48px;
+  min-width: 48px;
+  font-weight: 600;
+  text-decoration: none;
+}
+[dir="rtl"] .lien-retour .fleche { transform: scaleX(-1); display: inline-block; }
+
+/* ---------- Liste de menu (sections d'un onglet) ---------- */
+.menu-liste { list-style: none; margin: 0 0 14px; padding: 0; background: var(--surface);
+  border: 1px solid var(--bord); border-radius: 16px; overflow: hidden; box-shadow: var(--ombre); }
+.menu-liste li + li { border-top: 1px solid var(--bord); }
+.menu-element {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 64px;
+  padding: 10px 16px;
+  color: var(--texte);
+  text-decoration: none;
+}
+a.menu-element:hover { background: var(--doux); }
+.menu-element .emoji { font-size: 1.5rem; width: 36px; text-align: center; flex-shrink: 0; }
+.menu-element .menu-texte { flex: 1; }
+.menu-element .menu-titre { display: block; font-weight: 600; }
+.menu-element .menu-aide { display: block; font-size: 0.9rem; color: var(--texte-2); }
+.menu-element .chevron { color: var(--texte-2); }
+[dir="rtl"] .menu-element .chevron { transform: scaleX(-1); }
+
+/* Étiquette « Bientôt » */
+.badge {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 10px;
+  border: 1px solid var(--bord-controle);
+  color: var(--texte-2);
+  white-space: nowrap;
+}
+
+/* ---------- Champs de formulaire ---------- */
+.champ { margin-bottom: 16px; }
+.champ > label, .libelle { display: block; font-weight: 600; margin-bottom: 6px; }
+.aide { display: block; font-size: 0.9rem; color: var(--texte-2); margin-top: 4px; }
+
+select, input[type="time"], input[type="text"], input[type="search"], input[type="tel"], textarea {
+  width: 100%;
+  min-height: 48px;
+  padding: 8px 12px;
+  border: 2px solid var(--bord-controle);
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--texte);
+  font: inherit;
+}
+
+/* ---------- Choix unique (boutons radio en forme de pastilles) ---------- */
+fieldset.choix-groupe { border: none; margin: 0 0 16px; padding: 0; min-width: 0; }
+fieldset.choix-groupe legend { font-weight: 600; margin-bottom: 6px; padding: 0; }
+.choix-options { display: flex; flex-wrap: wrap; gap: 8px; }
+.choix { position: relative; flex: 1 1 auto; }
+.choix input {
+  /* Le vrai bouton radio est caché visuellement mais reste utilisable
+     au clavier (flèches) et par les lecteurs d'écran. */
+  position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer;
+}
+.choix span {
+  display: flex; align-items: center; justify-content: center; gap: 6px;
+  min-height: 48px; min-width: 48px; padding: 8px 14px;
+  border: 2px solid var(--bord-controle);
+  border-radius: 14px;
+  background: var(--surface);
+  color: var(--texte);
+  text-align: center;
+}
+.choix input:checked + span {
+  border-color: var(--principal);
+  background: var(--doux);
+  font-weight: 700;
+  box-shadow: inset 0 0 0 1px var(--principal);
+}
+/* La coche ✓ rend la sélection visible sans dépendre de la couleur */
+.choix input:checked + span::before { content: "✓"; }
+.choix input:focus-visible + span { outline: 3px solid var(--focus); outline-offset: 3px; }
+
+/* ---------- Interrupteur oui / non ---------- */
+.ligne-interrupteur {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 56px;
+  margin-bottom: 12px;
+}
+.ligne-interrupteur .ligne-texte { flex: 1; }
+.ligne-interrupteur .libelle { margin-bottom: 0; }
+.interrupteur {
+  position: relative;
+  flex-shrink: 0;
+  width: 68px;
+  height: 48px;               /* zone tactile de 48 px */
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+.interrupteur::before {        /* le rail */
+  content: "";
+  position: absolute;
+  inset-inline-start: 2px;
+  top: 7px;
+  width: 64px;
+  height: 34px;
+  border-radius: 17px;
+  border: 2px solid var(--bord-controle);
+  background: var(--surface);
+}
+.interrupteur::after {         /* le bouton rond */
+  content: "";
+  position: absolute;
+  top: 12px;
+  inset-inline-start: 8px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--bord-controle);
+  transition: inset-inline-start 0.2s ease;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 0.8rem; font-weight: 700;
+}
+.interrupteur[aria-checked="true"]::before { background: var(--principal); border-color: var(--principal); }
+.interrupteur[aria-checked="true"]::after {
+  inset-inline-start: 38px;
+  background: var(--sur-principal);
+  content: "✓";
+  color: var(--principal);
+}
+
+/* ---------- Avertissement médical ---------- */
+.avertissement {
+  font-size: 0.9rem;
+  color: var(--texte-2);
+  border-inline-start: 4px solid var(--accent);
+  padding-block: 4px;
+  padding-inline: 12px 0;
+  margin: 24px 0 0;
+}
+.avertissement strong { color: var(--texte); }
+.avertissement p { margin-bottom: 0.2em; }
+.avertissement a { display: inline-flex; align-items: center; min-height: 48px; font-weight: 600; }
+
+/* ---------- Message du jour ---------- */
+.message-jour { font-size: 1.15rem; margin: 0.3em 0 0; }
+
+/* ---------- Barre de navigation en bas ---------- */
+.onglets {
+  position: fixed;
+  bottom: 0; left: 0; right: 0;
+  z-index: 10;
+  background: var(--surface);
+  border-top: 1px solid var(--bord-controle);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+.onglets[hidden] { display: none; }
+.onglets ul { list-style: none; margin: 0 auto; padding: 0; display: flex; max-width: 560px; }
+.onglets li { flex: 1; min-width: 0; }
+.onglets a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  min-height: 64px;
+  padding: 6px 2px;
+  color: var(--texte-2);
+  text-decoration: none;
+  font-size: 0.75rem;
+  overflow-wrap: anywhere;
+  text-align: center;
+}
+.onglets .icone { font-size: 1.35rem; line-height: 30px; width: 56px; border-radius: 16px; text-align: center; }
+.onglets a[aria-current="page"] { color: var(--principal); font-weight: 700; }
+.onglets a[aria-current="page"] .icone { background: var(--doux); }
+html[data-contraste="fort"] .onglets a[aria-current="page"] .icone { outline: 2px solid var(--principal); }
+/* En très grande taille de texte, on garde la barre lisible */
+html[data-taille="3"] .onglets a { font-size: 0.65rem; }
+
+/* ---------- Premier lancement ---------- */
+.etape-progression { display: flex; gap: 6px; margin: 4px 0 12px; }
+.etape-progression span { flex: 1; height: 6px; border-radius: 3px; background: var(--bord); }
+.etape-progression span.faite { background: var(--principal); }
+.etape-compteur { font-size: 0.9rem; color: var(--texte-2); margin: 0; }
+.logo-grand { display: flex; justify-content: center; margin: 8px 0 4px; }
+.liste-atouts { list-style: none; padding: 0; margin: 0 0 16px; }
+.liste-atouts li { display: flex; gap: 12px; align-items: flex-start; padding: 8px 0; }
+.liste-atouts .emoji { font-size: 1.5rem; line-height: 1.2; }
+
+.apercu-texte { padding: 12px; border: 2px dashed var(--bord-controle); border-radius: 12px; }
+
+/* ---------- Listes de cartes ---------- */
+.liste-simple { list-style: none; margin: 0; padding: 0; }
+
+/* Mention des textes à faire valider */
+.a-valider { font-size: 0.8rem; font-weight: 700; color: var(--accent); margin-top: 12px; }
+
+/* ---------- Numéros d'urgence ---------- */
+.urgence-titre { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 12px; margin: 0 0 0.4em; }
+.urgence-numero { font-size: 1.6rem; font-weight: 800; color: var(--accent); line-height: 1; }
+.carte-urgence.importante { border: 2px solid var(--accent); }
+.carte-urgence.importante .urgence-numero { font-size: 2.2rem; }
+.urgence-nom { font-size: 1.05rem; }
+
+/* ---------- Liens vers d'autres sites ---------- */
+.lien-externe { display: inline-flex; align-items: center; gap: 4px; min-height: 48px; font-weight: 600; }
+
+/* ---------- Formulaires : obligatoire, erreurs ---------- */
+.obligatoire { font-weight: 400; font-size: 0.9rem; color: var(--accent); }
+.erreur { display: block; margin-top: 6px; font-weight: 600; color: var(--accent); }
+[aria-invalid="true"] { border-color: var(--accent); border-width: 3px; }
+.resume-erreurs { border: 3px solid var(--accent); border-radius: 12px; padding: 12px 16px; margin-bottom: 16px; background: var(--surface); }
+.resume-erreurs ul { margin: 0; padding-inline-start: 20px; }
+.resume-erreurs a { display: inline-flex; min-height: 48px; align-items: center; color: var(--accent); font-weight: 600; }
+textarea { resize: vertical; }
+
+/* Bouton de suppression (contour couleur « accent ») */
+.bouton.bouton-danger { color: var(--accent); border-color: var(--accent); }
+.bouton.danger { background: var(--accent); border-color: var(--accent); color: var(--surface); }
+html[data-contraste="fort"] .bouton.danger { color: #000; }
+
+/* ---------- Fenêtre de confirmation ---------- */
+.dialogue {
+  border: 2px solid var(--bord-controle);
+  border-radius: 20px;
+  padding: 20px;
+  width: min(92vw, 440px);
+  background: var(--surface);
+  color: var(--texte);
+}
+.dialogue::backdrop { background: rgba(26, 21, 34, 0.6); }
+.dialogue h2 { margin-top: 0; }

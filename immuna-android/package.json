@@ -1,0 +1,20 @@
+{
+  "name": "immuna-android",
+  "version": "0.3.0",
+  "private": true,
+  "description": "Application Android d'Immuna (enveloppe Capacitor autour de l'application web du dossier ../immuna)",
+  "scripts": {
+    "copier": "node scripts/copier-web.mjs",
+    "synchroniser": "npm run copier && npx cap sync android",
+    "ouvrir": "npx cap open android",
+    "apk": "npm run synchroniser && cd android && ./gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/core": "^9.2.0",
+    "@capacitor/local-notifications": "^9.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.0"
+  }
+}
