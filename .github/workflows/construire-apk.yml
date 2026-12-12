@@ -21,18 +21,20 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Récupérer le code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Installer Node.js 24
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v5
         with:
           node-version: 24
 
       - name: Installer Java 21
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: 21
+          # Garde les téléchargements Gradle d'une construction à l'autre
+          cache: gradle
 
       - name: Installer Capacitor et copier l'application web
         working-directory: immuna-android
@@ -42,9 +44,16 @@ jobs:
 
       - name: Fabriquer l'APK (version de test)
         working-directory: immuna-android/android
+        # Les serveurs de bibliothèques sont parfois saturés (erreur 429) :
+        # on réessaie jusqu'à 3 fois, en attendant un peu entre chaque essai.
         run: |
           chmod +x gradlew
-          ./gradlew assembleDebug
+          for essai in 1 2 3; do
+            ./gradlew assembleDebug --no-daemon && exit 0
+            echo "Essai $essai échoué, nouvel essai dans 60 secondes…"
+            sleep 60
+          done
+          exit 1
 
       - name: Mettre l'APK à disposition
         uses: actions/upload-artifact@v4
