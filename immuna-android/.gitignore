@@ -8,3 +8,6 @@ android/local.properties
 android/app/src/main/assets/public/
 *.keystore
 *.jks
+
+# Clé de la version de test (pas secrète, voir android/app/build.gradle)
+!android/app/cle-test.keystore
