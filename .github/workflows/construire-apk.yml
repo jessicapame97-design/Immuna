@@ -7,7 +7,8 @@
 # À chaque envoi de code, GitHub fabrique le fichier .apk tout seul,
 # gratuitement, sur ses propres ordinateurs (qui ont déjà le SDK Android).
 # Le fichier se télécharge ensuite dans l'onglet « Actions » du dépôt,
-# rubrique « Artifacts » → « immuna-apk ».
+# rubrique « Artifacts » → « immuna-apk », et surtout par le lien direct :
+# https://github.com/jessicapame97-design/Immuna/releases/download/appli/immuna.apk
 # =====================================================================
 name: Construire l'APK Android
 
@@ -15,6 +16,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch: {}   # bouton « Run workflow » pour lancer à la main
+
+# Autorisation d'écrire dans le dépôt : nécessaire pour publier l'APK
+# dans la page « Releases » (lien de téléchargement direct).
+permissions:
+  contents: write
 
 jobs:
   apk:
@@ -60,3 +66,19 @@ jobs:
         with:
           name: immuna-apk
           path: immuna-android/android/app/build/outputs/apk/debug/app-debug.apk
+
+      - name: Publier l'APK avec un lien de téléchargement direct
+        # Lien fixe, toujours à jour :
+        # https://github.com/<compte>/<dépôt>/releases/download/appli/immuna.apk
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp immuna-android/android/app/build/outputs/apk/debug/app-debug.apk immuna.apk
+          VERSION=$(node -p "require('./immuna-android/package.json').version")
+          NOTES="Immuna $VERSION – version de test. Sur Android : télécharger immuna.apk puis l'ouvrir pour l'installer."
+          if gh release view appli > /dev/null 2>&1; then
+            gh release upload appli immuna.apk --clobber
+            gh release edit appli --title "Immuna $VERSION (Android)" --notes "$NOTES"
+          else
+            gh release create appli immuna.apk --title "Immuna $VERSION (Android)" --notes "$NOTES" --target "$GITHUB_SHA"
+          fi
